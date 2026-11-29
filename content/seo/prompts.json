@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-29",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -965,6 +965,46 @@
       "status": "new",
       "addedAt": "2026-11-22",
       "note": "Sunday ideation 2026-11-22. ZH pair for 'AI readiness assessment for teams'；grows the underweight ZH feed。别先做全公司成熟度审计——挑一个真实工作流先跑，看是否有可衡量收益再谈推广；以 SEI/Accenture、MIT CISR 等原始框架为准，不编造数字。"
+    },
+    {
+      "prompt": "What are good AI use cases for an IT team?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. Pairs with the new 'AI use cases for IT teams' department exemplar. Answer from documented M365-Copilot IT scenarios (ticket/email drafting, change summaries, device/app guidance, security & compliance summaries) + start-with-one-measurable-task; ground in Microsoft Copilot Scenario Library — IT + Issue #001, no invented numbers."
+    },
+    {
+      "prompt": "Will AI agents replace my job?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. Pairs with the new 'will AI agents replace jobs' keyword. Honest augment-not-replace answer grounded in Genpact 2026-11-12 (~92% of agent-running orgs kept or expanded headcount) + CFA-Institute human-judgment finding; which tasks automate vs which stay human, no doom/hype, no invented displacement stats."
+    },
+    {
+      "prompt": "My team runs too many AI tools and agents — how do we manage them?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. Pairs with the new 'AI tool sprawl at work' + 'AI agent supervision for teams' keywords. Inventory/de-dupe/consolidate/assign-owners answer grounded in Nudge Security 2026-11-17 (7+ agents per org, multi-platform, employee identities) + WRITER (36% no formal supervision plan); distinct from shadow-AI, no invented averages."
+    },
+    {
+      "prompt": "AI agent 会取代我的工作吗？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. ZH pair for 'will AI agents replace jobs'；grows the underweight ZH feed。诚实回答：agent 替代的是重复性环节而非岗位——以 Genpact 2026-11-12（跑 agent 的企业约 92% 维持或扩编）等可链接来源为准，讲清哪些任务被自动化、哪些仍需人判断，不编造失业率数字。"
+    },
+    {
+      "prompt": "法务团队有哪些 AI 使用场景？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. ZH pair for 'AI use cases for legal teams'；grows the underweight ZH feed。从合同比对、条款初稿、法规摘要、事项分流等高频任务起步，全部保留人工复核与保密/准确性提醒；以 Microsoft Copilot 场景库（法务）+ 站内 lawyers hub 为准，不编造数字。"
     }
   ]
 }
