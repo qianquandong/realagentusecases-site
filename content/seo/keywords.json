@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-29",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1584,6 +1584,66 @@
       "status": "new",
       "addedAt": "2026-11-22",
       "note": "Sunday ideation 2026-11-22. The high-intent rollout buyer question (which to deploy to a team), serving the rollout cluster (Copilot-rollout 10-20, ChatGPT-rollout 10-27). DISTINCT from 'Claude vs ChatGPT for work automation' + 'ChatGPT Enterprise vs Claude Enterprise' (both new). Ground in Microsoft 365 Copilot + OpenAI ChatGPT Enterprise first-party pages at write time; match-the-tool-to-where-your-work-already-lives angle (Copilot = inside M365, ChatGPT = general assistant), no vendor-war hype, no invented benchmark numbers. NOTE: stays a product comparison, NOT an 'AI training' topic (aimanjack.com owns that)."
+    },
+    {
+      "term": "AI use cases for IT teams",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. The next per-department everyday-tasks exemplar under the department-use-cases hub (11-17), continuing the marketing (11-19) / customer-service (11-24) / operations-HR-finance (queued) series. DISTINCT from the agent-tool industry hub 'AI agents for IT helpdesk' (that maps named helpdesk agents; this maps an IT team's own documented M365-Copilot tasks — ticket/email drafting, change summaries, device & app guidance, security/compliance summaries). Ground at write time in Microsoft Copilot Scenario Library — Information Technology (adoption.microsoft.com/scenario-library/information-technology) + OpenAI 'Identifying and Scaling AI Use Cases' + the on-site it-helpdesk / support-triage / Issue #001 builds; start-with-one-measurable-high-volume-task framing, no invented adoption/ROI numbers. Slug carries no tool/role CTA token -> training-cta maps to the hub."
+    },
+    {
+      "term": "AI use cases for legal teams",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. Per-department everyday-tasks exemplar under the department-use-cases hub (11-17). DISTINCT from the industry hub 'AI agents for lawyers' (named legal-research/drafting agents like Harvey/CoCounsel); this maps an in-house legal/ops team's documented Copilot tasks — contract review & comparison, first-draft clauses, regulation summaries, matter intake triage — each behind human sign-off (the judgment-stays-human line). Ground at write time in Microsoft Copilot Scenario Library — Legal (adoption.microsoft.com/scenario-library/legal, incl. 'A day in the life of a Corporate Counsel' + contract-comparison prompts) + the on-site lawyers hub (08-02 family) + Issue #001; no invented numbers, keep the privilege/accuracy caveat explicit."
+    },
+    {
+      "term": "AI tool sprawl at work",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. FRESH off Nudge Security's 2026-11-17 research (nudgesecurity.com/press/ai-adoption-in-practice-nov-2026): among orgs using AI agents, ~half run 7+ and >4-in-10 run 10+, often across multiple platforms and under employees' own identities. The proliferation/consolidation problem as teams accumulate overlapping AI tools and agents — inventory, de-dupe, consolidate, assign owners. DISTINCT from 'managing shadow AI at work' (unsanctioned/ungoverned tools) and 'managing multiple AI agents at work' (a manager's oversight of agents mid-workflow); this is the sprawl/rationalization angle. Ground at write time in the Nudge report + a second primary inventory source (e.g. Microsoft/WRITER governance) + the on-site guardrails (08-29) / shadow-AI builds; no invented tool-count averages beyond what a named report states."
+    },
+    {
+      "term": "will AI agents replace jobs",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. The honest augment-not-replace answer to the question every professional actually types. Ground at write time in Genpact's 2026-11-12 enterprise-AI poll (among orgs running agents, ~92% maintained or expanded their human workforce; ~2,000+ executives) + the CFA-Institute 'Growing Demand for Human Judgment' finding already used in the financial-analysts hub + the site's automate-the-work-not-the-judgment throughline (why-agents-fail 09-23, human-in-the-loop 08-13). Frame = which tasks get automated vs which stay human, and what to do about it on your own desk — NOT doom, NOT hype, no invented displacement percentages. TOFU answer-engine target; distinct from the industry hubs. Slug carries no CTA token -> training-cta maps to the hub."
+    },
+    {
+      "term": "AI coworker",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "comparison",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. The Q4-2026 'Coworker'-branded product wave: Salesforce Agentforce Coworker, Microsoft Copilot Cowork, Adobe CX Enterprise Coworker all shipped under the coworker label (Nov 2026 launches surfaced this run). Plain-English explainer: what a 'coworker'-branded agent actually is vs an ordinary AI agent, and what the branding changes (persistent context + role + its own identity/permissions) vs what it doesn't. DISTINCT from the 'AI employees' term piece (headcount/digital-worker framing) — this is the product-branding angle. Ground at write time in the vendors' own launch pages (verify names/claims; no unverified user-count or price figures like the unconfirmed 185k/$50 Agentforce number) + the on-site ai-agent-vs-chatbot (08-12) explainer; same what-it-really-is honesty."
+    },
+    {
+      "term": "AI agent supervision for teams",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-11-29",
+      "note": "Sunday ideation 2026-11-29. The team-level supervision PLAN as a group runs many agents: who owns which agent, under what identity/permissions, what gets reviewed and how often. Grounded off WRITER's enterprise-AI-adoption-2026 finding (~36% of companies have no formal plan for supervising AI agents) + Nudge Security 2026-11-17 (agents running under employees' own identities, 7+ per org). DISTINCT from 'how to manage AI agents as a manager' (delegate ONE agent like a new hire behind a review gate) — this is the scale/accountability layer once there are many. Ground at write time in the WRITER + Nudge reports + the on-site guardrails (08-29) / human-in-the-loop (08-13) / IAM (10-01) builds; a checklist a manager can run, no invented governance stats."
     }
   ]
 }
