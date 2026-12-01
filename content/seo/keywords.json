@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1591,9 +1591,9 @@
       "funnel": "TOFU",
       "cluster": "team-adoption",
       "locale": "both",
-      "status": "new",
+      "status": "used",
       "addedAt": "2026-11-29",
-      "note": "Sunday ideation 2026-11-29. The next per-department everyday-tasks exemplar under the department-use-cases hub (11-17), continuing the marketing (11-19) / customer-service (11-24) / operations-HR-finance (queued) series. DISTINCT from the agent-tool industry hub 'AI agents for IT helpdesk' (that maps named helpdesk agents; this maps an IT team's own documented M365-Copilot tasks — ticket/email drafting, change summaries, device & app guidance, security/compliance summaries). Ground at write time in Microsoft Copilot Scenario Library — Information Technology (adoption.microsoft.com/scenario-library/information-technology) + OpenAI 'Identifying and Scaling AI Use Cases' + the on-site it-helpdesk / support-triage / Issue #001 builds; start-with-one-measurable-high-volume-task framing, no invented adoption/ROI numbers. Slug carries no tool/role CTA token -> training-cta maps to the hub."
+      "note": "Used 2026-12-01 -> content/news/2026-12-01-ai-use-cases-for-it-teams (en+zh), title \"AI Use Cases for IT Teams: Where to Start\". Team-adoption department exemplar continuing marketing (11-19)/customer-service (11-24). Tasks: ticket triage & categorization, routine service-desk self-service (password/access), incident summaries + post-incident write-up, security-alert triage. triage-vs-act boundary: gate any change to access/config/remediation/production behind human approval. Sourced: ServiceNow ITSM AI agents (MTTR aim), Atlassian Jira Service Management virtual service agent (supervised vs autonomous mode, Slack/Teams/help center), Microsoft Security Copilot agents Mar-24-2025 (Phishing Triage Agent in Defender verbatim + Intune Vulnerability Remediation + Entra Conditional Access agents), OpenAI use-case guide; wove inbound IT row into department map (11-17 en+zh). No invented numbers. Slug has no CTA token -> training hub."
     },
     {
       "term": "AI use cases for legal teams",
