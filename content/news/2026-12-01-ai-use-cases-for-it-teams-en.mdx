@@ -1,0 +1,53 @@
+---
+title: "AI Use Cases for IT Teams: Where to Start"
+date: "2026-12-01"
+excerpt: "Where an IT team starts with AI: ticket triage, service-desk self-service, incident summaries, and alert triage — a person approves each system change."
+---
+
+AI use cases for an IT team are the everyday tasks a person can hand to AI today: classify and triage incoming tickets, answer routine service-desk requests like password and access questions, summarize an incident and draft the post-incident notes, and triage security alerts. AI does the first pass; a person approves anything that changes access, configuration, or production.
+
+IT is a strange case on the [department map](/en/news/2026-11-17-department-ai-use-cases/): it's the team that *rolls out* AI for everyone else, which makes it easy to skip past IT's own starting tasks. But the service desk and the SOC are exactly the kind of high-volume, repeatable queue where assisted AI pays off first — as long as the rule stays "AI drafts and triages, a person approves the action."
+
+## The everyday tasks to start with
+
+Every ITSM and security vendor that ships AI lands on the same short list, and it's some version of *triage it, summarize it, answer it*. Here's the starting set, each tied to where it's documented.
+
+- **Triage and categorize tickets.** Classify an incoming request, set priority, and route it to the right queue the first time. ServiceNow's [AI agents for IT Service Management](https://newsroom.servicenow.com/press-releases/details/2024/ServiceNow-to-unlock-247-productivity-at-massive-scale-with-AI-agents-for-IT-Customer-Service-Procurement-HR-Software-Development-and-more-09-10-2024-traffic/default.aspx) were announced to cover exactly this — incident triage, investigation, and change-request planning — with the stated aim of reducing mean-time-to-resolution. Triage is the lowest-risk entry: sorting a ticket changes nothing a user's systems depend on.
+- **Answer routine service-desk requests.** Password resets, "how do I get access to X," and common how-to questions are the bulk of a help desk. Atlassian's [virtual service agent](https://www.atlassian.com/software/jira/service-management/features/itsm/virtual-agent) in Jira Service Management handles these conversationally from a connected knowledge base, and — this is the important part — it runs in a *supervised mode* where a human approves actions, or an autonomous mode for qualifying requests, reachable from Slack, Microsoft Teams, or the help center.
+- **Summarize an incident and draft the write-up.** Pulling a long incident thread into a sentence for a handoff, and drafting the post-incident review, is a documentation chore AI is good at and that changes nothing live. ServiceNow lists post-incident reporting among its ITSM agent workflows; it's the same *summarize, don't decide* move the site covers for [meeting notes](/en/news/2026-08-05-ai-agent-for-meeting-notes/).
+- **Triage security alerts.** In the SOC, the first-pass sort is the time sink. Microsoft's [Security Copilot agents](https://www.microsoft.com/en-us/security/blog/2025/03/24/microsoft-unveils-microsoft-security-copilot-agents-and-new-protections-for-ai/), announced March 2025, include a Phishing Triage Agent in Microsoft Defender that "triages phishing alerts with accuracy to identify real cyberthreats and false alarms" and "provides easy-to-understand explanations for its decisions," plus a Vulnerability Remediation Agent in Microsoft Intune and a Conditional Access Optimization Agent in Microsoft Entra. This is the [AI agents for security operations](/en/news/2026-09-18-ai-agents-for-security-operations/) pattern: the agent recommends, an analyst decides.
+
+Notice what's shared: the task differs, the shape doesn't. AI does the triage, the summary, the first draft — a person keeps the decision that actually touches a system.
+
+## What stays a human's job: triage vs. act
+
+IT's version of the line is sharper than most departments', because IT's actions are the ones that break things. A wrong reply to a customer is a bad day; a wrong `Conditional Access` change, an auto-approved access grant, or an unattended patch push can lock out a workforce or open a hole. So the boundary is *triage vs. act*: let AI sort, summarize, and recommend freely, and gate anything that resets access, changes configuration, remediates a vulnerability, or touches production behind a human approval.
+
+That's not a hand-brake bolted on afterward — it's how the vendors ship it. Atlassian's supervised mode exists so an agent proposes and a person approves; Microsoft frames its security agents as triage and recommendation, with the analyst in the loop. The site's general version of this is [human-in-the-loop](/en/news/2026-08-13-human-in-the-loop-ai-agents/) and [guardrails for business agents](/en/news/2026-08-29-ai-agent-guardrails-for-business/): decide up front which actions are reversible enough to automate and which need a name on them before they run.
+
+## Turn it into one measurable start
+
+A list of capabilities is not a rollout. Pick **one** — usually ticket triage (most measurable) or incident summaries (lowest risk) — and run it like a small [AI pilot](/en/news/2026-11-05-how-to-run-an-ai-pilot-at-work/): set a baseline from your current numbers, give it a few weeks, and decide whether it earned a place. Then [measure whether it's actually used](/en/news/2026-10-22-how-to-measure-ai-adoption-at-work/), not whether the license was provisioned.
+
+IT has an advantage here: the metrics already live in the ticketing system — mean-time-to-resolution, first-contact resolution, ticket backlog, alert dwell time. For the desk-level version of this same pattern on an ordinary inbox, see the [Gmail triage agent in Issue #001](/en/posts/2026-05-13-gmail-ai-agent/); for the pattern behind every team's version, [AI agents for work](/en/news/2026-08-04-ai-agents-for-work/); and if you're new to the terms, the [agent basics](/en/agent-101/) primer.
+
+## FAQ
+
+**What are good AI use cases for an IT team?**
+The everyday ones: triaging and categorizing incoming tickets so they route correctly the first time; answering routine service-desk requests like password resets and access how-tos from a knowledge base; summarizing a long incident and drafting the post-incident review; and triaging security alerts such as user-reported phishing. ServiceNow's ITSM AI agents, Atlassian's Jira Service Management virtual agent, and Microsoft's Security Copilot agents all organize the work this way. The common thread is that AI does the triage or draft, and a person approves anything that changes a system.
+
+**Where should an IT team start with AI?**
+Ticket triage or incident summaries. Triage is the most measurable — mean-time-to-resolution and first-contact resolution are already in your ticketing tool — and summaries are the lowest risk because they change nothing live. Pick one, run it as a short pilot against your own numbers, and add the next only once the first clearly helps.
+
+**Should an AI agent resolve IT tickets or remediate issues on its own?**
+Not as a starting point. Let AI triage, summarize, and recommend freely, but gate anything that resets access, changes configuration, remediates a vulnerability, or touches production behind a human approval. This is why Atlassian ships a supervised mode and Microsoft frames its security agents as triage and recommendation — autonomous action is a later, carefully-scoped step, not where a team begins.
+
+**Is this different from buying an AIOps or ITSM AI platform?**
+Mostly it's the same tools, used conservatively. Platforms like ServiceNow, Jira Service Management, and Microsoft Security Copilot ship these agents; the choice that matters isn't which vendor but which actions you let run unattended. Begin with assisted triage and drafting inside whatever stack you already own, and turn on autonomous resolution only when a specific, reversible workflow justifies it — and [deploys to production](/en/news/2026-08-26-how-to-deploy-ai-agents-in-production/) have a rollback.
+
+**Where do these use cases come from?**
+Vendors' own documentation — [ServiceNow's ITSM AI agents](https://newsroom.servicenow.com/press-releases/details/2024/ServiceNow-to-unlock-247-productivity-at-massive-scale-with-AI-agents-for-IT-Customer-Service-Procurement-HR-Software-Development-and-more-09-10-2024-traffic/default.aspx), [Atlassian's Jira Service Management virtual agent](https://www.atlassian.com/software/jira/service-management/features/itsm/virtual-agent), and [Microsoft's Security Copilot agents](https://www.microsoft.com/en-us/security/blog/2025/03/24/microsoft-unveils-microsoft-security-copilot-agents-and-new-protections-for-ai/) — cross-checked against this site's own [security operations](/en/news/2026-09-18-ai-agents-for-security-operations/) breakdown, so each task is one IT teams are actually running.
+
+---
+
+Every post on this site is one real, documented AI build — the task, the exact setup, and the honest result. Want a new one in your inbox each week? [Subscribe free](/en/).

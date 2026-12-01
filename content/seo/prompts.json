@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -970,9 +970,9 @@
       "prompt": "What are good AI use cases for an IT team?",
       "cluster": "team-adoption",
       "locale": "en",
-      "status": "new",
+      "status": "covered",
       "addedAt": "2026-11-29",
-      "note": "Sunday ideation 2026-11-29. Pairs with the new 'AI use cases for IT teams' department exemplar. Answer from documented M365-Copilot IT scenarios (ticket/email drafting, change summaries, device/app guidance, security & compliance summaries) + start-with-one-measurable-task; ground in Microsoft Copilot Scenario Library — IT + Issue #001, no invented numbers."
+      "note": "Sunday ideation 2026-11-29. Pairs with the new 'AI use cases for IT teams' department exemplar. Answer from documented M365-Copilot IT scenarios (ticket/email drafting, change summaries, device/app guidance, security & compliance summaries) + start-with-one-measurable-task; ground in Microsoft Copilot Scenario Library — IT + Issue #001, no invented numbers. | Probed 2026-12-01: SERP all vendor/analyst (Zapier, HP, Freshworks, IBM, OpenAI, Moveworks, Gartner, TechTarget, NetSuite, ClickUp, BCG), ZERO realagentusecases.com presence (not cited). Shipped 2026-12-01-ai-use-cases-for-it-teams answering this verbatim in FAQ 1."
     },
     {
       "prompt": "Will AI agents replace my job?",
