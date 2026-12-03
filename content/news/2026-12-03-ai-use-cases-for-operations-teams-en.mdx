@@ -1,0 +1,55 @@
+---
+title: "AI Use Cases for Operations Teams: Where to Start"
+date: "2026-12-03"
+excerpt: "Where an operations team starts with AI: status and shift reports, SOP drafts, supplier-RFP summaries, and business-review prep — people approve what commits."
+---
+
+AI use cases for an operations team are the everyday tasks a person can hand to AI today: turn rough notes into a status or shift report, draft and tidy up SOPs and procedure docs, summarize and compare supplier RFPs, and prep a business review from last period's numbers. AI drafts; a person approves anything that commits spend or changes a supplier.
+
+Operations is the team everyone leans on and nobody maps cleanly — it's the reporting, the documentation, the vendor coordination, and the "can you pull the numbers" requests that glue a company together. On the [department map](/en/news/2026-11-17-department-ai-use-cases/), ops is often filed as "everyone's cross-cutting chores." That undersells it. Those chores are mostly *draft it, find it, summarize it* — exactly where assisted AI pays off first, as long as the rule stays "AI prepares, a person commits."
+
+## The everyday tasks to start with
+
+Microsoft's [Copilot Scenario Library](https://adoption.microsoft.com/copilot-scenario-library/operations) publishes a whole Operations section, and it lands on the same handful of tasks every ops team already does by hand. Here's the starting set, each tied to where it's documented.
+
+- **Turn rough notes into a status or shift report.** The scenario for [simplifying tasks for operations employees](https://adoption.microsoft.com/en-us/scenario-library/operations/simplifying-tasks-for-operations-employees/) shows the plainest version: give Copilot a few brief details of what happened on a shift and ask it to turn them into a shift report. Same move for a weekly status update or a handoff note — the person still knows what happened; AI just writes it up.
+- **Draft and clean up SOPs and procedure docs.** The same Microsoft scenario covers finding a maintenance procedure when the manual is missing, and — when the documentation for a new procedure isn't written clearly — asking Copilot to produce a draft in simpler language. Rewriting and summarizing a procedure changes nothing live; a person still owns whether the steps are correct.
+- **Summarize and compare supplier RFPs and vendor info.** Microsoft's [create-a-supplier-RFP scenario](https://adoption.microsoft.com/en-us/scenario-library/operations/create-a-supplier-rfp/) uses Copilot in Word to summarize earlier RFPs and list the required items by category, and in Teams to capture talking points and action items from the review meeting. The draft and the comparison are automatable; the award — who gets the contract and the spend — is not.
+- **Prep a business or ops review.** The [conduct-a-business-review scenario](https://adoption.microsoft.com/scenario-library/operations/conduct-a-business-review/) runs the prep: analyze the prior period's results in Excel, build a summary deck from the key documents, and draft the follow-ups in Outlook. This is the ops cousin of [pulling a plain-English answer out of a spreadsheet](/en/news/2026-08-20-ai-agent-for-data-analysis/) — AI assembles the review, a person reads the trend and makes the call.
+
+Beyond these desk tasks sits the heavier operations-management layer — demand forecasting, predictive maintenance, exception triage, process automation — which IBM catalogs under [AI in operations management](https://www.ibm.com/think/topics/ai-in-operations-management). Those are real, but they're a later, data-and-integration-heavy project. A team gets its first win faster on the drafting and summarizing above, inside tools it already has.
+
+Notice what's shared: the task differs, the shape doesn't. AI does the write-up, the summary, the first comparison — a person keeps the decision that spends money or moves the schedule.
+
+## What stays a human's job: draft vs. commit
+
+Operations is where a wrong AI output costs more than an awkward sentence. A bad shift report is a bad day; an auto-sent purchase order, an unreviewed supplier switch, or a schedule change pushed without a check can cost money, break an SLA, or strand inventory. So the boundary is *draft vs. commit*: let AI draft, summarize, compare, and prepare freely, and gate anything that commits spend, awards or changes a supplier, alters a schedule or inventory level, or goes out to a customer or regulator.
+
+Microsoft frames its own operations scenarios as demonstration content and tells you to validate each one against your own processes and regulatory requirements before relying on it — which is the honest version of the same line. The site's general treatment of where to put that gate is [human-in-the-loop](/en/news/2026-08-13-human-in-the-loop-ai-agents/) and [guardrails for business agents](/en/news/2026-08-29-ai-agent-guardrails-for-business/): decide up front which actions are reversible enough to automate and which need a name on them before they run. For ops, "commits spend or changes a commitment" is a clean dividing line.
+
+## Turn it into one measurable start
+
+A list of tasks is not a rollout. Pick **one** — usually status/shift reports (lowest risk, highest frequency) or RFP-and-vendor summaries (most measurable time saved) — and run it like a small [AI pilot](/en/news/2026-11-05-how-to-run-an-ai-pilot-at-work/): set a baseline from how long it takes today, give it a few weeks, and decide whether it earned a place. Then [measure whether it's actually used](/en/news/2026-10-22-how-to-measure-ai-adoption-at-work/), not whether a license was provisioned — the gap between those two is [why most AI adoption stalls](/en/news/2026-11-26-why-ai-adoption-stalls-at-work/).
+
+OpenAI's guide to [identifying and scaling AI use cases](https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases/) — drawn from more than 600 customer use cases — makes the same point from the other side: don't chase the most impressive, complex workflow; let the people doing the work find the practical task that fits, then scale the winners. For the desk-level version of this pattern on an ordinary inbox, see the [Gmail triage agent in Issue #001](/en/posts/2026-05-13-gmail-ai-agent/); for the shape every team's version shares, [AI agents for work](/en/news/2026-08-04-ai-agents-for-work/); and if the vocabulary is new, the [agent basics](/en/agent-101/) primer.
+
+## FAQ
+
+**What AI use cases should an operations team start with?**
+The everyday, low-risk ones: turning brief notes into a status or shift report; drafting and cleaning up SOPs and procedure documents; summarizing and comparing supplier RFPs and vendor information; and prepping a business review by analyzing last period's numbers and drafting the summary and follow-ups. Microsoft's Copilot Scenario Library organizes its Operations section around exactly these. The common thread is that AI does the drafting and summarizing, and a person approves anything that commits spend or changes a commitment.
+
+**Where should an operations team start with AI?**
+Status and shift reports, or supplier and RFP summaries. Reports are the lowest-risk because they change nothing live, and they're high-frequency, so a small time saving repeats often. RFP and vendor summaries save the most measurable time per task. Pick one, run it as a short pilot against your current turnaround, and add the next only once the first clearly helps.
+
+**Should an AI agent run operations tasks on its own?**
+Not as a starting point. Let AI draft, summarize, compare, and prepare freely, but gate anything that commits spend, awards or changes a supplier, alters a schedule or inventory, or goes out to a customer or regulator behind a human approval. Microsoft ships its operations scenarios as assisted drafting inside Word, Excel, Teams, and Outlook for this reason — autonomous action is a later, carefully-scoped step, not where a team begins.
+
+**Is this different from buying an AIOps or supply-chain AI platform?**
+Yes. Heavier operations-management systems — demand forecasting, predictive maintenance, process automation, the kind IBM catalogs under AI in operations management — are a bigger, data-and-integration-heavy project with its own ROI case. The tasks here are the opposite: assisted drafting and summarizing inside the Office or Google tools an ops team already owns, startable this week with no procurement. Begin there; graduate to a platform when a specific, measurable workflow justifies it.
+
+**Where do these use cases come from?**
+Vendors' own documentation — [Microsoft's Copilot Scenario Library for operations](https://adoption.microsoft.com/copilot-scenario-library/operations) (the shift-report, SOP, supplier-RFP, and business-review scenarios), [OpenAI's guide to identifying and scaling AI use cases](https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases/), and [IBM's AI in operations management](https://www.ibm.com/think/topics/ai-in-operations-management) — cross-checked against this site's own [data-analysis](/en/news/2026-08-20-ai-agent-for-data-analysis/) and [Gmail triage](/en/posts/2026-05-13-gmail-ai-agent/) builds, so each starting task is one ops teams are actually running, not a demo.
+
+---
+
+Every post on this site is one real, documented AI build — the task, the exact setup, and the honest result. Want a new one in your inbox each week? [Subscribe free](/en/).

@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -930,9 +930,9 @@
       "prompt": "What AI use cases should an operations team start with?",
       "cluster": "team-adoption",
       "locale": "en",
-      "status": "new",
+      "status": "covered",
       "addedAt": "2026-11-22",
-      "note": "Sunday ideation 2026-11-22. Pairs with the new 'AI use cases for operations teams' keyword; per-department starting-task picker. Ground in Microsoft Copilot Scenario Library (operations) + OpenAI 'Identifying and Scaling AI Use Cases' + Issue #001."
+      "note": "Covered 2026-12-03 by content/news/2026-12-03-ai-use-cases-for-operations-teams. GEO-probed 2026-12-03 (on-publish baseline, verbatim standard web search): not cited (position null) — SERP owned entirely by vendor/consultancy operations-AI pages with ZERO realagentusecases.com presence: ibm.com (AIOps use cases + AI in operations management), bdo.com (operational AI applications), enterprisedna.co (AI for operations: where to start), adoption.microsoft.com (Copilot scenario library operations), openai.com (identifying and scaling AI use cases), vktr.com, clickup.com, parabola.io, centricconsulting.com, monday.com, dronahq.com, ada.cx. The field is operations-AI listicles + vendor scenario catalogs with no real-professional-desk-build / start-with-one-measurable-task-grounded-in-a-build angle, this site's gap to own. NOTABLY the same SERP independently states the article's own thesis (start narrow with a well-defined reversible task, document the SOP first, keep humans responsible for material financial/customer/compliance decisions) — corroboration for the shipped article, not fabrication. The article answers this prompt verbatim in its first FAQ; re-probe post-index to track lift. Original: Sunday ideation 2026-11-22; pairs with the 'AI use cases for operations teams' keyword."
     },
     {
       "prompt": "How do I know if my company is ready for AI agents?",
