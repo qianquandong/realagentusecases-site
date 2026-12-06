@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-06",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -1005,6 +1005,46 @@
       "status": "new",
       "addedAt": "2026-11-29",
       "note": "Sunday ideation 2026-11-29. ZH pair for 'AI use cases for legal teams'；grows the underweight ZH feed。从合同比对、条款初稿、法规摘要、事项分流等高频任务起步，全部保留人工复核与保密/准确性提醒；以 Microsoft Copilot 场景库（法务）+ 站内 lawyers hub 为准，不编造数字。"
+    },
+    {
+      "prompt": "How do I get a non-technical team to actually use AI?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-06",
+      "note": "Sunday ideation 2026-12-06. Pairs with keyword 'AI adoption for non-technical teams'. The manager's core adoption question; SERP is vendor/consultant adoption guides with no real-desk angle."
+    },
+    {
+      "prompt": "What is an AI Center of Excellence and does my company need one?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-06",
+      "note": "Sunday ideation 2026-12-06. Pairs with keyword 'AI center of excellence'. Buyers ask whether the CoE structure is worth it; answer with the honest when-you-need-it / when-it-stalls line (Gartner, CIO, Oracle)."
+    },
+    {
+      "prompt": "Can Claude edit my Excel spreadsheets?",
+      "cluster": "use-case",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-06",
+      "note": "Sunday ideation 2026-12-06. Pairs with keyword 'Claude for Excel'. Ground in claude.com/docs/office-agents/excel; keep the check-the-output caveat (no published error rate per TechRadar)."
+    },
+    {
+      "prompt": "怎么让不懂技术的团队用起来 AI？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-06",
+      "note": "Sunday ideation 2026-12-06. ZH pair for 'AI adoption for non-technical teams'; grows the underweight ZH prompt feed. 面向没有工程师的销售/运营/HR 团队的落地问题。"
+    },
+    {
+      "prompt": "如何衡量团队用 AI 的效果？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-06",
+      "note": "Sunday ideation 2026-12-06. ZH pair for 'AI productivity metrics for teams'; grows the underweight ZH feed. 衡量产出（省时/周期/质量），而非只看使用率。"
     }
   ]
 }
