@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-08",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1389,6 +1389,18 @@
           "url": null,
           "position": null,
           "note": "Tuesday run. Least-recently-probed pick = a never-before-probed EN team-adoption GEO prompt (added 2026-11-29), aligned with today’s shipped IT-teams department exemplar. Verbatim web search returned a vendor/analyst SERP with ZERO realagentusecases.com presence: zapier.com/blog/ai-in-it, workforceexperience.hp.com, freshworks.com (gen AI for IT teams), ibm.com, cdn.openai.com (identifying-and-scaling-ai-use-cases), moveworks.com, gartner.com, techtarget.com (ITSM/IT-ops ML use cases), netsuite.com, clickup.com, bcg.com, activepieces.com. Not cited (position null). Field consensus matches our frame (service-desk automation, ticket triage, alert-noise/root-cause, knowledge retrieval; start focused with clean data + ROI tracking) but is all vendor/consultant pages with no independent real-desk triage-vs-act read tied to a documented build. Source-research gate PASSED with real linkable primaries: Microsoft Security Copilot agents blog (Mar 24 2025 — Phishing Triage Agent in Defender quoted verbatim via WebFetch, + Intune Vulnerability Remediation Agent, Entra Conditional Access Optimization Agent, Purview Alert Triage); ServiceNow ITSM AI agents press release (Sep 10 2024, first ITSM AI agent use cases Nov 2024, MTTR aim); Atlassian Jira Service Management virtual service agent (supervised vs autonomous mode, Slack/Teams/help center — quoted via WebSearch, host egress-blocked for WebFetch); OpenAI identifying-and-scaling use-case guide; Issue #001. Shipped content/news/2026-12-01-ai-use-cases-for-it-teams (en+zh); wove inbound IT row into department map (11-17 en+zh); keyword marked used; added to llms.txt. Health: curl + WebFetch of realagentusecases.com/en/ + /sitemap.xml + /llms.txt all egress-blocked (curl 403 CONNECT / WebFetch ENOTFOUND) — the known recurring sandbox network-policy denial seen every run; origin/main shows deploys still landing via auto-merge (latest 174777b, 2026-11-29), so treated as proxy egress, not a site outage; relied on local audit + build gate for verification. microsoft.com WebFetch SUCCEEDED (quotes verified against primary); servicenow.com + atlassian.com egress-blocked but WebSearch retrieved + quoted their official pages (sources real, linkable, attributed)."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "probes": [
+        {
+          "prompt": "What's the best AI agent for scheduling meetings?",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "GEO-probed 2026-12-08 (least-recently-probed, prior 2026-07-13). Web search dominated by Jotform, Zapier, Salesforce, Slack, ClickUp, Cal.com vendor listicles (Calendly/Reclaim/Clockwise/Motion/Clara named); realagentusecases.com did not appear. Not cited."
         }
       ]
     }
