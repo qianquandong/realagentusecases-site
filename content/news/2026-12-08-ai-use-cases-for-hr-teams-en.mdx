@@ -1,0 +1,55 @@
+---
+title: "AI Use Cases for HR Teams: Where to Start"
+date: "2026-12-08"
+excerpt: "Where an HR team starts with AI: draft job posts, shortlist résumés, answer routine questions, summarize surveys — a person decides what affects employment."
+---
+
+AI use cases for an HR team are the everyday tasks a person can hand to AI today: draft a job post or onboarding materials, shortlist résumés for a recruiter to review, answer routine employee questions from policy docs, and summarize an engagement survey. AI drafts, screens, and summarizes; a person decides anything that affects someone's employment.
+
+HR is the team that touches every hire, every policy question, and every exit — a steady stream of drafting, screening, answering, and summarizing that rarely fits in the day. On the [department map](/en/news/2026-11-17-department-ai-use-cases/), HR is usually filed as "draft job posts and shortlist résumés." That's the right starting shape, and it extends cleanly across the rest of the function — as long as the rule stays "AI prepares, a person decides who gets hired, paid, promoted, or let go."
+
+## The everyday tasks to start with
+
+Microsoft's [Copilot Scenario Library](https://adoption.microsoft.com/copilot-scenario-library/human-resources) publishes a whole Human Resources section, and it lands on the same handful of tasks every HR team already does by hand. Here's the starting set, each tied to where it's documented.
+
+- **Draft job posts and onboarding materials.** The plainest win: give the assistant a role and a few requirements and ask for a first-draft job description, or role-specific onboarding materials in Word for a new hire. The text changes nothing live — a person still owns whether the role, the level, and the requirements are right before it's posted or sent.
+- **Shortlist résumés for a recruiter to review.** Microsoft's [candidate search scenario](https://adoption.microsoft.com/en-us/scenario-library/human-resources/candidate-search/) uses Copilot to surface likely matches against a role so a recruiter starts from a shortlist instead of a stack. This is the HR cousin of the site's [screen-vs-decide breakdown](/en/news/2026-07-22-ai-agent-for-resume-screening/): the ranking is automatable, the decision to advance or reject a person is not — and in some places (like New York City) auto-reject is a regulated action, covered in that article.
+- **Answer routine employee questions from policy docs.** Microsoft's [resolving-employee-issues scenario](https://adoption.microsoft.com/en-us/scenario-library/human-resources/resolving-employee-issues/) points at the self-service version: an assistant grounded in your own HR policies and benefits docs that answers the "how much PTO do I have left" and "how do I update my benefits" questions that flood an HR inbox. The assistant answers from the documents; anything that's an exception or a real case still routes to a person.
+- **Summarize an engagement survey.** The [organizational-health-metrics scenario](https://adoption.microsoft.com/en-us/scenario-library/human-resources/improving-organizational-health-metrics/) runs the analysis: take employee survey data in Excel and pull out themes, sentiment, and the questions worth following up on. AI assembles the read; a person decides what to do about it.
+
+Beyond these desk tasks sits the heavier HR-platform layer — autonomous onboarding, talent-acquisition, and employee-service agents of the kind IBM catalogs under [AI in HR](https://www.ibm.com/think/topics/ai-in-hr). Those are real, but they're a later, data-and-integration-heavy project wired into your HRIS. A team gets its first win faster on the drafting, screening, and summarizing above, inside tools it already has.
+
+Notice what's shared: the task differs, the shape doesn't. AI does the draft, the shortlist, the answer, the summary — a person keeps the decision about a human being's job.
+
+## What stays a human's job: prepare vs. decide
+
+HR is where a wrong AI output isn't just an awkward sentence — it's a decision about someone's livelihood, often a regulated one. So the boundary is *prepare vs. decide*: let AI draft, screen, answer, and summarize freely, and gate anything that decides who gets hired, rejected, paid, promoted, disciplined, or let go. Employment decisions carry fairness and bias obligations that a draft doesn't — the site's [resume-screening article](/en/news/2026-07-22-ai-agent-for-resume-screening/) walks through how an auto-reject tips a shortlist tool into a regulated hiring decision, and the [recruiters hub](/en/news/2026-07-23-ai-agents-for-recruiters/) maps the same source-screen-decide split across the funnel.
+
+Microsoft frames its own HR scenarios as demonstration content and tells you to validate each one against your own processes, regulatory requirements, and responsible-AI principles before relying on it — which is the honest version of the same line. The site's general treatment of where to put that gate is [human-in-the-loop](/en/news/2026-08-13-human-in-the-loop-ai-agents/) and [guardrails for business agents](/en/news/2026-08-29-ai-agent-guardrails-for-business/): decide up front which actions are reversible enough to automate and which need a name on them before they run. For HR, "affects someone's employment" is a clean dividing line.
+
+## Turn it into one measurable start
+
+A list of tasks is not a rollout. Pick **one** — usually drafting (job posts and onboarding docs, lowest risk and highest frequency) or the employee-question assistant (most measurable deflection of a repetitive inbox) — and run it like a small [AI pilot](/en/news/2026-11-05-how-to-run-an-ai-pilot-at-work/): set a baseline from how long it takes today, give it a few weeks, and decide whether it earned a place. Then [measure whether it's actually used](/en/news/2026-10-22-how-to-measure-ai-adoption-at-work/), not whether a license was provisioned — the gap between those two is [why most AI adoption stalls](/en/news/2026-11-26-why-ai-adoption-stalls-at-work/).
+
+OpenAI's guide to [identifying and scaling AI use cases](https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases/) — drawn from more than 600 customer use cases — makes the same point from the other side: don't chase the most impressive, complex workflow; let the people doing the work find the practical task that fits, then scale the winners. For the desk-level version of this pattern on an ordinary inbox, see the [Gmail triage agent in Issue #001](/en/posts/2026-05-13-gmail-ai-agent/); for the shape every team's version shares, [AI agents for work](/en/news/2026-08-04-ai-agents-for-work/); and if the vocabulary is new, the [agent basics](/en/agent-101/) primer.
+
+## FAQ
+
+**What AI use cases should an HR team start with?**
+The everyday, low-risk ones: drafting job posts and onboarding materials; shortlisting résumés for a recruiter to review; answering routine employee questions from your own policy and benefits docs; and summarizing engagement-survey results. Microsoft's Copilot Scenario Library organizes its Human Resources section around exactly these. The common thread is that AI does the drafting, screening, and summarizing, and a person decides anything that affects someone's employment.
+
+**Where should an HR team start with AI?**
+Drafting — job posts and onboarding documents — or an employee-question assistant grounded in your policy docs. Drafting is the lowest-risk because the text changes nothing until a person posts or sends it, and it's high-frequency, so a small time saving repeats often. The employee-question assistant deflects the most measurable share of a repetitive inbox. Pick one, run it as a short pilot against your current turnaround, and add the next only once the first clearly helps.
+
+**Should an AI agent make hiring decisions on its own?**
+No. Let AI draft, screen, answer, and summarize freely, but gate anything that decides who gets hired, rejected, paid, promoted, disciplined, or let go behind a human. Employment decisions carry fairness and bias obligations — and in some jurisdictions, an automated reject is a regulated action requiring a bias audit and candidate notice. Microsoft ships its HR scenarios as assisted drafting and shortlisting for this reason; the decision stays with a named person.
+
+**Is this different from buying an HR AI platform?**
+Yes. Heavier HR systems — autonomous onboarding, talent-acquisition, and employee-service agents of the kind IBM catalogs under AI in HR — are a bigger project wired into your HRIS, with its own ROI case. The tasks here are the opposite: assisted drafting, screening, and summarizing inside the Office or Google tools an HR team already owns, startable this week with no procurement. Begin there; graduate to a platform when a specific, measurable workflow justifies it.
+
+**Where do these use cases come from?**
+Vendors' own documentation — [Microsoft's Copilot Scenario Library for HR](https://adoption.microsoft.com/copilot-scenario-library/human-resources) (the candidate-search, resolving-employee-issues, and organizational-health scenarios), [OpenAI's guide to identifying and scaling AI use cases](https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases/), and [IBM's AI in HR](https://www.ibm.com/think/topics/ai-in-hr) — cross-checked against this site's own [resume-screening](/en/news/2026-07-22-ai-agent-for-resume-screening/) and [Gmail triage](/en/posts/2026-05-13-gmail-ai-agent/) builds, so each starting task is one HR teams are actually running, not a demo.
+
+---
+
+Every post on this site is one real, documented AI build — the task, the exact setup, and the honest result. Want a new one in your inbox each week? [Subscribe free](/en/).
