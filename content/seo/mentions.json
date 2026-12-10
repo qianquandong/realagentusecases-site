@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1401,6 +1401,18 @@
           "url": null,
           "position": null,
           "note": "GEO-probed 2026-12-08 (least-recently-probed, prior 2026-07-13). Web search dominated by Jotform, Zapier, Salesforce, Slack, ClickUp, Cal.com vendor listicles (Calendly/Reclaim/Clockwise/Motion/Clara named); realagentusecases.com did not appear. Not cited."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "probes": [
+        {
+          "prompt": "What is the Microsoft Agent Framework and how is it different from AutoGen and Semantic Kernel?",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Thursday run (publish day). GEO probe = the least-recently-probed prompt (never probed; earliest-added never-probed, addedAt 2026-10-11). Web search (verbatim, standard mode) returned a SERP owned entirely by Microsoft's own properties + one independent explainer, with ZERO realagentusecases.com presence (position null): devblogs.microsoft.com (Introducing Microsoft Agent Framework), learn.microsoft.com/agent-framework (overview + migration guides from Semantic Kernel and AutoGen), techcommunity.microsoft.com, labs.ai.azure.com, atlan.com, infoworld.com (what's next for Semantic Kernel). Not cited — a developer/framework-architecture query (Agent Framework = OSS successor combining AutoGen's agent abstractions + Semantic Kernel's enterprise layer; adds graph workflows, checkpointing, HITL), outside this site's real-professional-desk-build niche; not a gap to chase. On-topic baseline for today's publish is implicit: today's keyword 'AI use cases for finance teams' (team-adoption TOFU) had no matching prompt in prompts.json to probe. Marked this prompt status new -> covered."
         }
       ]
     }
