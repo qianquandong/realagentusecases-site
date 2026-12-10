@@ -1551,9 +1551,9 @@
       "funnel": "TOFU",
       "cluster": "team-adoption",
       "locale": "both",
-      "status": "new",
+      "status": "used",
       "addedAt": "2026-11-22",
-      "note": "Sunday ideation 2026-11-22. Per-department everyday-tasks exemplar under the department-use-cases hub (11-17). DISTINCT from the agent-tool 'AI agents for finance teams' industry hub (10-18): this is the finance team's everyday tasks (variance-commentary drafts, reconciliation review, report/deck summaries) grounded in Microsoft 365 Copilot Finance scenarios + the accountants hub (07-28) + financial-analysts hub (07-31) + Issue #001. Human sign-off stays on the numbers. No invented stats."
+      "note": "Sunday ideation 2026-11-22. Per-department everyday-tasks exemplar under the department-use-cases hub (11-17). DISTINCT from the agent-tool 'AI agents for finance teams' industry hub (10-18): this is the finance team's everyday tasks (variance-commentary drafts, reconciliation review, report/deck summaries) grounded in Microsoft 365 Copilot Finance scenarios + the accountants hub (07-28) + financial-analysts hub (07-31) + Issue #001. Human sign-off stays on the numbers. No invented stats. | USED 2026-12-10: content/news/2026-12-10-ai-use-cases-for-finance-teams (en+zh). Sixth department exemplar; grounded in Microsoft Copilot Finance scenario library + M365 Copilot Finance docs + IBM financial-reporting + ICAEW + OpenAI; links up to accountants(07-28)/analysts(07-31)/invoice-processing(07-20); inbound link woven into hub Finance row."
     },
     {
       "term": "managing multiple AI agents at work",

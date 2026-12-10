@@ -698,9 +698,9 @@
       "prompt": "What is the Microsoft Agent Framework and how is it different from AutoGen and Semantic Kernel?",
       "cluster": "comparison",
       "locale": "en",
-      "status": "new",
+      "status": "covered",
       "addedAt": "2026-10-11",
-      "note": "Ideated 2026-10-11. Pairs with the 'Microsoft Agent Framework' keyword; existing framework-choice prompt names LangGraph/CrewAI/OpenAI only."
+      "note": "Ideated 2026-10-11. Pairs with the 'Microsoft Agent Framework' keyword; existing framework-choice prompt names LangGraph/CrewAI/OpenAI only. | Probed 2026-12-10 (GEO snapshot): SERP entirely Microsoft-owned + InfoWorld, realagentusecases.com not cited (position null)."
     },
     {
       "prompt": "Which enterprise AI agent platform should I choose — Microsoft Agent 365, Google Gemini Enterprise, or Amazon Bedrock AgentCore?",
