@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI for Everyday Life: Beginner to Advanced · Dallas · Dec 12, 2026</title>
+<meta name="description" content="Slides and copy-ready prompts from Jack Qian's free hands-on workshop in Dallas, Saturday, December 12, 2026.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://realagentusecases.com/everyday-ai/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Same look as the BenQ NSMM deck (Dec 10): white, black rules, blush pink + sage, Archivo 900, JetBrains Mono prompts */
+:root{--black:#0A0A0A;--white:#fff;--pink:#F2D4CF;--green:#E5EDD6;--gray:#F5F5F5;--dg:#333;--stage-bg:#0A0A0A;--slide-bg:#fff;
+--disp:'Archivo',system-ui,'Segoe UI',Helvetica,Arial,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--stage-bg)}
+.deck-viewport{position:fixed;inset:0;overflow:hidden;background:var(--stage-bg)}
+.deck-stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;background:var(--slide-bg)}
+.slide{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;display:block;visibility:hidden;opacity:0;pointer-events:none;background:var(--slide-bg)}
+.slide.active,.slide.visible{visibility:visible;opacity:1;pointer-events:auto;z-index:1}
+img,video,canvas,svg{max-width:100%;max-height:100%}
+@media print{html,body{width:1920px;height:auto;overflow:visible;background:#fff}.deck-viewport{position:static;overflow:visible;background:#fff}.deck-stage{position:static;width:auto;height:auto;transform:none!important;background:none}.slide{position:relative;display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;width:1920px;height:1080px;break-after:page;page-break-after:always}.slide:last-child{break-after:auto;page-break-after:auto}.counter,.navbtn,.fsbtn,.edit-toggle,.edit-hotzone{display:none!important}.slide .frame>*{opacity:1!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.2s!important}}
+/* === SLIDE FRAME === */
+.slide{font-family:var(--disp);color:var(--black);background:var(--white)}
+.slide.soft{background:var(--gray)}
+.frame{position:absolute;inset:0;padding:92px 112px 120px;display:flex;flex-direction:column;gap:44px}
+.notes{display:none}
+.head{display:flex;flex-direction:column;gap:22px}
+.eyebrow{align-self:flex-start;background:var(--black);color:var(--white);font-size:21px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:9px 18px}
+.title{font-size:76px;font-weight:900;line-height:1.04;letter-spacing:-.02em;text-transform:uppercase;max-width:1640px}
+.hero{font-size:112px;font-weight:900;line-height:1.0;letter-spacing:-.03em;text-transform:uppercase}
+.big{font-size:104px;font-weight:900;line-height:1.0;letter-spacing:-.03em;text-transform:uppercase;max-width:1400px}
+.lead{font-size:38px;line-height:1.4;font-weight:500;max-width:1400px}
+.sub{font-size:26px;line-height:1.45;color:var(--dg)}
+.label{font-size:19px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.blue{background:linear-gradient(transparent 58%,var(--green) 58%)}
+.dark .blue{background:none;color:var(--green)}
+b,strong{font-weight:800}
+.row{display:flex;gap:28px;align-items:stretch}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{flex:1;border:3px solid var(--black);background:var(--white);padding:36px 38px;box-shadow:6px 6px 0 var(--black);display:flex;flex-direction:column;gap:12px;position:relative}
+.card.topline:nth-child(3n+1){background:var(--green)}
+.card.topline:nth-child(3n+2){background:var(--pink)}
+.card.fix{background:var(--green)}
+.card .num{font-size:21px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.card h3,.h3{font-size:36px;font-weight:900;line-height:1.12;text-transform:uppercase;letter-spacing:-.01em}
+.card .txt{font-size:27px;line-height:1.45;color:var(--dg)}
+.card ul{font-size:27px;line-height:1.5;padding-left:26px}
+.prompt-box{flex:1;border:3px solid var(--black);background:var(--gray);padding:28px 32px;box-shadow:6px 6px 0 var(--black);position:relative}
+.prompt,.prompt-big{font-family:var(--mono);font-size:24px;line-height:1.5}
+.prompt-box .prompt{font-size:23px;line-height:1.48}
+.prompt-big{font-size:30px}
+.check{flex:none;width:600px;border:3px solid var(--black);background:var(--pink);padding:28px 30px;box-shadow:6px 6px 0 var(--black);position:relative}
+.check .label{display:inline-block;background:var(--black);color:var(--white);padding:6px 12px;margin-bottom:16px;font-size:16px}
+.check ul{font-size:26px;line-height:1.42;padding-left:24px;display:flex;flex-direction:column;gap:8px}
+.note{border:3px solid var(--black);background:var(--green);padding:22px 32px;font-size:28px;line-height:1.45}
+.warn{border:3px solid var(--black);background:var(--pink);padding:22px 32px;font-size:28px;line-height:1.45;font-weight:600}
+.dashed{border:3px dashed var(--black);padding:22px 32px;font-size:28px;line-height:1.45}
+table.grid{border-collapse:collapse;width:100%;font-size:26px;line-height:1.35;background:var(--white)}
+table.grid th{background:var(--black);color:var(--white);text-align:left;padding:16px 24px;font-size:21px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:3px solid var(--black)}
+table.grid td{border:3px solid var(--black);padding:16px 24px;font-weight:500}
+table.grid tr:nth-child(odd) td{background:var(--gray)}
+table.grid td.k{font-weight:800}
+.timeline,.rule-list{border:3px solid var(--black);background:var(--white);box-shadow:6px 6px 0 var(--black)}
+.tl-row{display:flex;gap:24px;padding:16px 28px;align-items:baseline;border-top:3px solid var(--black)}
+.tl-row.first{border-top:none}
+.tl-row.brk{background:repeating-linear-gradient(45deg,var(--pink) 0 8px,var(--white) 8px 16px)}
+.tl-time{font-size:30px;font-weight:900;width:96px}
+.tl-what{font-size:30px;font-weight:900;text-transform:uppercase;flex:1.15}
+.tl-detail{font-size:24px;color:var(--dg);flex:1}
+.steps{display:flex;gap:20px}
+.step{flex:1;border:3px solid var(--black);background:var(--white);padding:28px;box-shadow:4px 4px 0 var(--black);display:flex;flex-direction:column;gap:10px}
+.step:nth-child(odd){background:var(--green)}
+.step .num{font-size:20px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.step h3{font-size:29px;font-weight:900;text-transform:uppercase;line-height:1.15}
+.step .txt{font-size:24px;line-height:1.4;color:var(--dg)}
+.rule{display:flex;gap:40px;padding:26px 40px;border-top:3px solid var(--black);align-items:baseline}
+.rule.first{border-top:none}
+.rn{font-size:52px;font-weight:900;opacity:.3;width:90px}
+.rt{font-size:33px;font-weight:700;line-height:1.35;flex:1}
+.rule-list.tight .rule{padding:18px 40px}.rule-list.tight .rn{font-size:44px}.rule-list.tight .rt{font-size:30px}
+.rt span{display:block;font-size:24px;font-weight:500;color:var(--dg);margin-top:4px}
+.foot-l{position:absolute;bottom:40px;left:112px;font-size:19px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.brandlogo{position:absolute;right:112px;top:44px;line-height:0}.brandlogo svg{width:206px;height:28px;display:block}
+.slide.divider{background:var(--pink)}
+.slide.divider .frame{justify-content:center;gap:40px}
+.secnum{position:absolute;right:60px;bottom:-60px;font-size:620px;font-weight:900;line-height:1;opacity:.13;letter-spacing:-.05em}
+.slide.cover .frame{justify-content:space-between;padding-top:100px;border-left:28px solid var(--black)}
+.slide.dark{background:var(--black);color:var(--white)}
+.slide.dark .frame{justify-content:center}
+.slide.dark .lead,.slide.dark .contact{color:#d9d9d9}
+.slide.dark .eyebrow{background:var(--white);color:var(--black)}
+.contact{font-size:30px;line-height:1.5}
+.qr{border:3px solid var(--black);background:#fff;padding:18px;box-shadow:6px 6px 0 var(--black);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.qr svg{width:230px;height:230px}
+.slide .frame>*{opacity:0;transform:translateY(22px);transition:opacity .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1)}
+.slide.visible .frame>*{opacity:1;transform:none}
+.slide.visible .frame>*:nth-child(2){transition-delay:.08s}
+.slide.visible .frame>*:nth-child(3){transition-delay:.16s}
+.slide.visible .frame>*:nth-child(4){transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.slide .frame>*{transform:none;transition:none}}
+/* === CHROME (outside stage) === */
+.counter{position:fixed;right:18px;bottom:14px;z-index:1000;font:700 13px/1 var(--disp);color:#fff;background:#0A0A0A;border:2px solid #fff;padding:6px 10px;letter-spacing:.06em;cursor:pointer}
+.navbtn{position:fixed;bottom:10px;z-index:1000;width:44px;height:44px;border:2px solid #fff;background:#0A0A0A;color:#fff;font:900 20px var(--disp);cursor:pointer}
+#prev{left:14px}#next{left:64px}
+.edit-hotzone{position:fixed;top:0;left:0;width:80px;height:80px;z-index:10000;cursor:pointer}
+.edit-toggle{position:fixed;top:14px;left:14px;z-index:10001;opacity:0;pointer-events:none;transition:opacity .3s;border:2px solid #fff;background:#0A0A0A;color:#fff;font:800 13px var(--disp);padding:8px 12px;letter-spacing:.06em;text-transform:uppercase}
+.edit-toggle.show,.edit-toggle.active{opacity:1;pointer-events:auto}
+.edit-toggle.active{background:#E5EDD6;color:#0A0A0A}
+body.editing [contenteditable]{outline:2px dashed #F2D4CF;outline-offset:3px}
+.copybtn{position:absolute;top:14px;right:14px;z-index:20;pointer-events:auto;font:800 17px var(--disp);letter-spacing:.08em;text-transform:uppercase;background:#0A0A0A;color:#fff;border:0;padding:9px 16px;cursor:pointer;box-shadow:3px 3px 0 rgba(0,0,0,.25)}
+.copybtn:hover{background:#333}.copybtn.done{background:#2f6b2f}
+.fsbtn{position:fixed;right:18px;bottom:50px;z-index:1000;width:36px;height:36px;display:flex;align-items:center;justify-content:center;background:#0A0A0A;color:#fff;border:2px solid #fff;padding:0;cursor:pointer}
+.fsbtn .fs-off{display:none}.fsbtn.on .fs-on{display:none}.fsbtn.on .fs-off{display:inline}
+.picker{display:none;position:fixed;right:18px;bottom:52px;z-index:2000;width:520px;max-height:72vh;overflow:auto;background:#fff;border:3px solid #0A0A0A;box-shadow:6px 6px 0 #0A0A0A;font-family:var(--disp)}
+body.picking .picker{display:block}
+.picker .ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:3px solid #0A0A0A;background:#F5F5F5;position:sticky;top:0}
+.picker input{width:80px;font:700 16px var(--disp);border:2px solid #0A0A0A;padding:4px 8px}
+.picker ol{list-style:none}
+.picker li{display:flex;gap:12px;padding:9px 16px;border-top:1px solid #ddd;cursor:pointer;font-size:15px;line-height:1.3}
+.picker li:hover,.picker li.cur{background:#E5EDD6}
+.picker .n{font-weight:900;width:28px}.picker .ti{flex:1}.picker .tm{color:#666;font-size:13px;white-space:nowrap}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ajlogo" viewBox="351.5 252.5 1506 205"><path fill="#BD633F" stroke="#BD633F" stroke-width="9" stroke-linejoin="round" fill-rule="evenodd" d="M614,437 L498,270 L494,270 L369,436 L411,437 L494,318 L551,403 L475,404 L457,437 L614,437 Z"/><path fill="#0D2942" stroke="#0D2942" stroke-width="9" stroke-linejoin="round" fill-rule="evenodd" d="M1587,341 C1583.01,344.73 1579.74,349.27 1577,354 C1574.83,357.75 1572.94,361.77 1572,366 C1570.27,373.82 1569.65,382.11 1571,390 C1572.21,397.08 1575.14,403.94 1579,410 C1582.930,416.17 1588.1,421.68 1594,426 C1600.86,431.02 1608.91,434.38 1617,437 C1620.55,438.15 1624.29,438.67 1628,439 C1635.3,439.66 1642.72,439.9 1650,439 C1656.82,438.16 1663.7,436.74 1670,434 C1677.29,430.83 1683.33,425.33 1690,421 L1678,409 C1672,412.67 1666.49,417.28 1660,420 C1656.2,421.59 1652.09,422.5 1648,423 C1642.38,423.69 1636.62,423.75 1631,423 C1627.23,422.5 1623.55,421.36 1620,420 C1617.21,418.94 1614.46,417.69 1612,416 C1607.53,412.92 1603.17,409.41 1600,405 C1596.17,399.67 1593.06,393.48 1592,387 C1590.87,380.06 1591.77,372.67 1594,366 C1595.62,361.18 1598.72,356.89 1602,353 C1604.29,350.29 1606.99,347.87 1610,346 C1615.21,342.77 1621.02,340.36 1627,339 C1632.86,337.67 1639.02,337.43 1645,338 C1650.47,338.52 1655.89,339.97 1661,342 C1666.69,344.26 1671.67,348 1677,351 L1688,341 C1686.67,339.33 1685.62,337.39 1684,336 C1680.49,332.97 1676.24,330.87 1672,329 C1666.89,326.74 1661.51,324.94 1656,324 C1646.46,322.38 1636.61,321.88 1627,323 C1619.45,323.88 1611.92,325.85 1605,329 C1598.44,331.99 1592.27,336.08 1587,341 Z M1444,334 L1452,348 C1455,346.33 1457.81,344.26 1461,343 C1467.39,340.48 1474.18,338.84 1481,338 C1486.96,337.27 1493.04,337.27 1499,338 C1503.09,338.5 1507.28,339.23 1511,341 C1515.51,343.15 1519.99,346.01 1523,350 C1525.8,353.7 1527.41,358.4 1528,363 C1528.39,365.99 1527.33,369 1527,372 C1518,370.33 1509.11,367.84 1500,367 C1493.69,366.42 1487.31,366.45 1481,367 C1475.27,367.5 1469.5,368.32 1464,370 C1457.72,371.92 1451.41,374.28 1446,378 C1442.89,380.14 1440.08,382.85 1438,386 C1436.02,389 1434.68,392.47 1434,396 C1433.05,400.91 1433.2,406.06 1434,411 C1434.34,413.08 1434.97,415.16 1436,417 C1438.53,421.55 1441.88,425.81 1446,429 C1451.54,433.29 1458.19,436.34 1465,438 C1473.75,440.14 1483.05,440 1492,439 C1497.14,438.42 1502.27,437.1 1507,435 C1514.27,431.77 1520.33,426.33 1527,422 L1528,437 L1549,437 C1549,411.67 1549,386.33 1549,361 C1549,356.15 1547.29,351.28 1545,347 C1542.33,341.99 1538.41,337.57 1534,334 C1530.18,330.9 1525.61,328.72 1521,327 C1515.24,324.86 1509.12,323.57 1503,323 C1493.37,322.11 1483.52,322.29 1474,324 C1463.63,325.87 1454,330.67 1444,334 Z M1455,398 C1455.51,395.82 1456.61,393.75 1458,392 C1459.62,389.96 1461.72,388.25 1464,387 C1469.83,383.81 1476.42,381.9 1483,381 C1492.58,379.69 1502.46,380.38 1512,382 C1517.51,382.94 1522.67,385.33 1528,387 C1528,390.33 1528.58,393.72 1528,397 C1527.32,400.84 1526.18,404.77 1524,408 C1521.49,411.72 1517.88,414.74 1514,417 C1507.62,420.71 1500.31,423.01 1493,424 C1486.72,424.85 1480.16,424.51 1474,423 C1470.09,422.04 1466.18,420.47 1463,418 C1459.63,415.38 1457.67,411.33 1455,408 C1455,404.67 1454.23,401.24 1455,398 Z M1119,325 L1119,437 L1141,437 C1141,412.67 1141,388.33 1141,364 C1141,359.97 1143.71,356.31 1146,353 C1147.88,350.29 1150.37,347.99 1153,346 C1155.74,343.93 1158.8,342.23 1162,341 C1166.15,339.4 1170.58,338.5 1175,338 C1178.31,337.62 1181.69,337.59 1185,338 C1189.09,338.5 1193.31,339.17 1197,341 C1202.74,343.84 1208.22,347.83 1212,353 C1214.74,356.75 1217,361.36 1217,366 C1217,389.67 1217,413.33 1217,437 L1238,437 C1238,412.67 1238,388.33 1238,364 C1238,357.68 1235.05,351.54 1232,346 C1229.71,341.85 1226.73,337.93 1223,335 C1216.32,329.75 1208.25,326.04 1200,324 C1191.58,321.92 1182.6,321.84 1174,323 C1167.42,323.89 1160.87,325.9 1155,329 C1149.75,331.77 1145.67,336.33 1141,340 L1140,325 L1119,325 Z M986,334 L994,348 C1002,345 1009.59,340.52 1018,339 C1027.18,337.33 1036.89,336.98 1046,339 C1051.39,340.2 1056.84,342.37 1061,346 C1065.18,349.65 1067,355.33 1070,360 L1069,373 C1062.33,371.33 1055.8,368.98 1049,368 C1040.74,366.82 1032.32,366.48 1024,367 C1017.93,367.38 1011.8,368.18 1006,370 C999.31,372.1 992.38,374.5 987,379 C982.6,382.68 978.91,387.59 977,393 C975.11,398.35 975.09,404.4 976,410 C976.58,413.54 978.11,416.95 980,420 C982.11,423.41 984.76,426.62 988,429 C993.89,433.33 1000.88,436.33 1008,438 C1016.77,440.05 1026.05,440 1035,439 C1040.14,438.42 1045.16,436.83 1050,435 C1053.49,433.68 1056.91,432.09 1060,430 C1063.32,427.75 1066,424.67 1069,422 L1070,437 L1091,437 C1091,411 1091,385 1091,359 C1091,353.61 1087.83,348.58 1085,344 C1082.89,340.59 1080.11,337.54 1077,335 C1073.42,332.07 1069.3,329.72 1065,328 C1058.32,325.32 1051.16,323.71 1044,323 C1034.71,322.08 1025.19,322.34 1016,324 C1005.63,325.87 996,330.67 986,334 Z M997,399 C997.34,397.24 998.01,395.5 999,394 C1000.82,391.25 1003.18,388.71 1006,387 C1011.68,383.55 1018.44,382.01 1025,381 C1031.59,379.98 1038.38,380.22 1045,381 C1053.51,382.01 1061.67,385 1070,387 C1070,391 1070.92,395.11 1070,399 C1068.97,403.35 1066.96,407.65 1064,411 C1060.02,415.51 1054.5,418.57 1049,421 C1045.23,422.67 1041.09,423.5 1037,424 C1031.71,424.65 1026.27,424.79 1021,424 C1016.52,423.33 1011.96,422.21 1008,420 C1004.91,418.27 1002.17,415.8 1000,413 C998.63,411.23 997.51,409.18 997,407 C996.39,404.4 996.5,401.62 997,399 Z M1410,278 L1389,278 C1389,313.33 1389,348.67 1389,384 C1389,391.28 1386.53,398.63 1383,405 C1380.83,408.92 1377.51,412.21 1374,415 C1371.32,417.14 1368.28,419 1365,420 C1357.64,422.25 1349.61,423.13 1342,422 C1334.9,420.95 1327.91,418.08 1322,414 C1317.54,410.92 1314.67,406 1311,402 L1296,413 C1296.33,414 1296.43,415.11 1297,416 C1300.45,421.35 1305.63,425.57 1311,429 C1317.68,433.26 1325.25,436.33 1333,438 C1342.13,439.97 1351.71,439.98 1361,439 C1366.47,438.43 1371.87,436.99 1377,435 C1381.59,433.22 1386.11,431.02 1390,428 C1394.66,424.39 1398.93,420.04 1402,415 C1406.06,408.34 1410,400.8 1410,393 C1410,354.67 1410,316.33 1410,278 Z M756,278 L757,437 L778,437 L777,316 L779,315 L852,398 L927,315 L928,437 L949,437 L949,278 L934,278 L853,369 L773,278 L756,278 Z M642,278 L642,437 L669,437 L669,278 L642,278 Z M1711,271 L1711,437 L1732,437 L1732,400 L1753,383 L1755,383 L1808,437 L1839,437 L1770,370 L1826,325 L1796,325 L1733,377 L1732,271 L1711,271 Z"/></symbol></svg>
+<div class="deck-viewport"><main class="deck-stage" id="deckStage">
+
+<!-- 1 -->
+<section class="slide soft active visible" data-id="welcome" data-t="1:15–1:30"><div class="frame"><div class="head">
+<p class="eyebrow">AI for Everyday Life · Saturday, Dec 12, 2026</p>
+<h2 class="title">Welcome. Open ChatGPT or Claude.</h2>
+</div>
+<div style="display:flex;gap:28px;align-items:stretch">
+<div class="grid3" style="flex:1">
+<div class="card topline"><p class="num">Laptop</p><h3>Charged and online</h3><p class="txt">A phone works too. Ask us if you need the Wi-Fi.</p></div>
+<div class="card topline"><p class="num">Sign in</p><h3>ChatGPT or Claude</h3><p class="txt">The free version is fine. Start a new chat.</p></div>
+<div class="card topline"><p class="num">Bring</p><h3>One real thing to handle</h3><p class="txt">An email to answer, a document to read, or a decision you’re still weighing.</p></div>
+</div>
+<div class="qr" style="flex:0 0 310px"><p class="label">Today’s slides + prompts</p><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code for realagentusecases.com/everyday-ai" viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#0a0a0a" d="M2 2.5h7m3 0h2m1 0h2m2 0h1m4 0h7m-29 1h1m5 0h1m1 0h2m1 0h1m5 0h2m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h5m1 0h3m5 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m4 0h1m2 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h2m1 0h1m3 0h1m3 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h4m2 0h1m4 0h1m-20 1h1m5 0h1m1 0h1m2 0h3m2 0h2m3 0h2m2 0h3m-28 1h2m2 0h1m2 0h2m1 0h1m2 0h3m3 0h1m3 0h2m1 0h2m-24 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h2m2 0h1m-25 1h1m1 0h2m1 0h1m5 0h1m2 0h2m4 0h2m1 0h1m1 0h1m-25 1h1m2 0h3m1 0h5m2 0h1m2 0h3m1 0h2m4 0h1m-28 1h2m2 0h1m3 0h2m1 0h1m2 0h6m1 0h3m2 0h2m-29 1h3m3 0h1m1 0h1m1 0h3m2 0h3m2 0h1m2 0h4m-26 1h3m3 0h1m1 0h1m8 0h4m2 0h1m1 0h1m1 0h1m-25 1h3m1 0h1m1 0h2m1 0h3m1 0h1m2 0h1m4 0h2m-27 1h1m1 0h1m4 0h2m4 0h1m1 0h2m1 0h3m1 0h3m1 0h3m-29 1h3m1 0h1m1 0h2m1 0h8m1 0h2m2 0h1m1 0h2m2 0h1m-29 1h1m2 0h1m3 0h1m1 0h4m1 0h3m3 0h2m1 0h2m-25 1h1m1 0h1m1 0h4m3 0h1m1 0h1m1 0h3m2 0h5m1 0h3m-21 1h1m3 0h4m1 0h4m3 0h2m-26 1h7m2 0h1m2 0h6m1 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m2 0h1m4 0h1m1 0h1m2 0h2m3 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h5m2 0h7m1 0h1m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h4m2 0h1m3 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h6m2 0h1m1 0h7m-28 1h1m5 0h1m2 0h4m1 0h2m3 0h1m1 0h1m3 0h2m1 0h1m-29 1h7m1 0h3m1 0h1m4 0h3m1 0h2m1 0h3"/></svg><p style="font-size:21px;font-weight:800;line-height:1.3">realagentusecases.com<br>/everyday-ai</p></div>
+</div>
+<p class="note">Every prompt today has a <b>Copy</b> button on this page. Open it on your laptop and follow along.</p>
+<aside class="notes">[1:15–1:30] On screen while people arrive. Walk the room: is everyone signed in to ChatGPT or Claude? Help anyone who still needs an account (free sign-up with email or Google). Point people to the QR code so they have the copy buttons on their own laptop.</aside></div><p class="foot-l">Welcome</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 2 -->
+<section class="slide cover" data-id="cover" data-t="1:30–1:33"><div class="frame"><p class="eyebrow">Free workshop · Dallas · Saturday, Dec 12, 2026</p>
+<div class="head" style="gap:44px">
+<h1 class="hero">AI for<br><span class="blue">everyday life</span></h1>
+<p class="lead">Beginner to advanced. Hands-on the whole way, on your own emails, documents and to-dos. You’ll leave with prompts and templates you can use tomorrow.</p>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end">
+<p style="font-size:28px;font-weight:700;letter-spacing:2px;text-transform:uppercase">Jack Qian · AI Man <span class="blue">Jack</span></p>
+<p class="sub" style="font-size:24px">jack@aimanjack.com · aimanjack.com</p>
+</div>
+<aside class="notes">[1:30–1:33, 3 min] Thank everyone for spending a Saturday afternoon here. Quick show of hands: who has never used AI? Who uses it every week? Promise: by 4:00 everyone has used every step on something real of their own.</aside></div><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 3 -->
+<section class="slide soft" data-id="agenda" data-t="1:33–1:35"><div class="frame"><div class="head">
+<p class="eyebrow">Today · 1:30 to 4:00</p>
+<h2 class="title">The plan for the afternoon</h2>
+</div>
+<div class="timeline">
+<div class="tl-row first"><p class="tl-time">1:30</p><p class="tl-what">Welcome</p><p class="tl-detail">What to paste in, and what never to</p></div>
+<div class="tl-row"><p class="tl-time">1:40</p><p class="tl-what">The basics</p><p class="tl-detail">What AI is good at, and the tools</p></div>
+<div class="tl-row"><p class="tl-time">1:48</p><p class="tl-what">Part 1 · Beginner</p><p class="tl-detail">Emails, long documents, decisions, to-do lists</p></div>
+<div class="tl-row"><p class="tl-time">2:50</p><p class="tl-what">Share</p><p class="tl-detail">What worked for you</p></div>
+<div class="tl-row brk"><p class="tl-time">2:55</p><p class="tl-what">Break</p><p class="tl-detail">10 minutes</p></div>
+<div class="tl-row"><p class="tl-time">3:05</p><p class="tl-what">Part 2 · Advanced</p><p class="tl-detail">The formula, memory, templates, spotting mistakes</p></div>
+<div class="tl-row"><p class="tl-time">3:52</p><p class="tl-what">Wrap-up</p><p class="tl-detail">Your kit, one thing to try, Q&amp;A</p></div>
+</div>
+<aside class="notes">[1:33–1:35, 2 min] Mostly hands-on. I show each step once, then you do it on your own thing. If you get stuck, raise a hand; if you finish early, try the same prompt on a second task.</aside></div><p class="foot-l">Agenda</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 4 -->
+<section class="slide" data-id="data-rules" data-t="1:35–1:40"><div class="frame"><div class="head">
+<p class="eyebrow">Before we start · Privacy</p>
+<h2 class="title">What goes into AI today</h2>
+</div>
+<div class="grid3">
+<div class="card topline"><p class="num">Go</p><h3>Everyday stuff</h3><p class="txt">Messages, to-do lists, public documents, your own notes. Cut out names if you like.</p></div>
+<div class="card topline"><p class="num">Think first</p><h3>Work files</h3><p class="txt">Only if your employer allows it, and only in a tool they approve.</p></div>
+<div class="card topline"><p class="num">Never</p><h3>Passwords, SSNs, bank and card numbers</h3><p class="txt">Not today, not ever. The same goes for other people’s private details.</p></div>
+</div>
+<p class="warn">AI writes the first draft. You check it, and the decision stays yours.</p>
+<aside class="notes">[1:35–1:40, 5 min] This is the theme of the whole afternoon. We come back to “what never to paste” in Part 2 with the full list.</aside></div><p class="foot-l">Welcome</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 5 -->
+<section class="slide soft" data-id="what-is" data-t="1:40–1:43"><div class="frame"><div class="head">
+<p class="eyebrow">The basics</p>
+<h2 class="title">A fast helper who has read everything</h2>
+</div>
+<div class="grid3">
+<div class="card topline"><p class="num">01</p><h3>Reads and writes in seconds</h3><p class="txt">A first draft of almost anything with words or numbers in it.</p></div>
+<div class="card topline"><p class="num">02</p><h3>Knows a lot, but not you</h3><p class="txt">It doesn’t know your situation, your family or your job unless you tell it.</p></div>
+<div class="card topline"><p class="num">03</p><h3>Guesses when it doesn’t know</h3><p class="txt">It sounds just as sure when it’s wrong.</p></div>
+</div>
+<p class="note">Tell it what you need. Check what it gives you. Then it saves you the legwork.</p>
+<aside class="notes">[1:40–1:43, 3 min] Keep it short. The one idea: fast and well-read, but it guesses. Everything later builds on “tell it, check it, you decide.”</aside></div><p class="foot-l">The basics</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 6 -->
+<section class="slide" data-id="tools" data-t="1:43–1:48"><div class="frame"><div class="head">
+<p class="eyebrow">The basics · As of December 2026</p>
+<h2 class="title">The tools you’ve probably heard of</h2>
+</div>
+<table class="grid">
+<tr><th style="width:24%">Tool</th><th style="width:20%">Made by</th><th>Models inside</th></tr>
+<tr><td class="k">ChatGPT</td><td>OpenAI</td><td>GPT-6 models: Luna (free), Sol, Astra</td></tr>
+<tr><td class="k">Claude</td><td>Anthropic</td><td>Claude Sonnet 5.5, Opus 5.5, Fable 5.2</td></tr>
+<tr><td class="k">Gemini</td><td>Google</td><td>Gemini 4 Hydrogen, Neon, Carbon</td></tr>
+<tr><td class="k">Copilot</td><td>Microsoft</td><td>OpenAI GPT and Anthropic Claude models</td></tr>
+</table>
+<p class="note">All of them have a free version, and today’s prompts work in any of them. Paid plans add more use and newer models.</p>
+<aside class="notes">[1:43–1:48, 5 min] Same list as the BenQ deck (checked Dec 7–8, 2026). Don’t spend long here: the habits matter more than the tool. Most people today will use ChatGPT or Claude free.</aside></div><p class="foot-l">The basics</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 7 -->
+<section class="slide divider" data-id="part1" data-t="1:48"><div class="frame">
+<p class="eyebrow">Part 1 · Beginner</p>
+<h2 class="big">Four everyday jobs</h2>
+<p class="lead">Emails · Long documents · Decisions · To-do lists. One prompt each, used on something of your own.</p>
+<p class="secnum">01</p>
+<aside class="notes">[1:48] For each one: I show it for about 2 minutes, then 10 or so minutes on your own thing. Copy the prompt from the page, fill in the [brackets].</aside></div><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 8 -->
+<section class="slide soft" data-id="ex-email" data-t="1:48–2:05"><div class="frame"><div class="head">
+<p class="eyebrow">Part 1 · Exercise 1 · 15 minutes</p>
+<h2 class="title">Write emails and reply to messages</h2>
+</div>
+<div class="row">
+<div class="prompt-box"><button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt">I need to reply to the message below.<br>It’s from: [my boss / a neighbor / my landlord / a customer]<br>What I want to say: [yes / no / I need more time… in a few words]<br>Tone: [warm / short and polite / firm]<br><br>Write a reply under 120 words. Then give me a shorter version.<br><br>Message:<br>[paste the message]</p></div>
+<div class="check"><p class="label">Check before you send</p><ul><li>Does it say what you meant?</li><li>Did it promise anything you didn’t?</li><li>Are names, dates and amounts right?</li><li>Does it sound like you? If not, say “Make it sound more like me: shorter, less formal.”</li></ul></div>
+</div>
+<p class="dashed"><b>No message to answer?</b> Ask it to write one you’ve been putting off: a thank-you, a complaint, a request.</p>
+<aside class="notes">[1:48–2:05] Demo with a made-up message from a landlord about a rent increase. Show the follow-up: “Make it shorter” and “Make it firmer.” The point: the first answer is a draft; you keep talking to it.</aside></div><p class="foot-l">Part 1 · Beginner</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 9 -->
+<section class="slide" data-id="ex-doc" data-t="2:05–2:22"><div class="frame"><div class="head">
+<p class="eyebrow">Part 1 · Exercise 2 · 15 minutes</p>
+<h2 class="title">Read long documents and pull out what matters</h2>
+</div>
+<div class="row">
+<div class="prompt-box"><button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt">Read the document I’m attaching. I’m [a tenant / a parent / a new employee / a buyer].<br>1. Summarize it in 5 bullet points in plain English.<br>2. List every date, deadline, fee or amount, and where it appears.<br>3. List what I’m agreeing to or giving up.<br>4. Give me 3 questions to ask before I sign or act.<br>If something isn’t in the document, say so. Don’t guess.</p></div>
+<div class="check"><p class="label">Check before you rely on it</p><ul><li>Open the parts it points to and read them yourself</li><li>Match every amount and date to the original</li><li>“Not in the document” is a good answer, not a failure</li><li>For a lease, loan or legal contract, ask a professional too</li></ul></div>
+</div>
+<p class="note">Use the paperclip or “+” button to attach a PDF or Word file, or paste the text in.</p>
+<aside class="notes">[2:05–2:22] Good things to try: a lease, a school handbook, a phone plan’s terms, an insurance letter, an HOA notice. Remind people: AI reads fast, but it can miss or invent a detail; the original document wins.</aside></div><p class="foot-l">Part 1 · Beginner</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 10 -->
+<section class="slide soft" data-id="ex-decide" data-t="2:22–2:37"><div class="frame"><div class="head">
+<p class="eyebrow">Part 1 · Exercise 3 · 15 minutes</p>
+<h2 class="title">Compare two options and decide</h2>
+</div>
+<div class="row">
+<div class="prompt-box"><button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt">Help me decide between [option A] and [option B].<br>What matters to me, most important first: [budget under $…, time, quality, …]<br>My situation: [two or three sentences]<br><br>Before you answer, ask me up to 3 questions if you need more information.<br>Then make a table comparing both options on each point, tell me which you’d pick for me and why, and what would change your answer.</p></div>
+<div class="check"><p class="label">Check before you decide</p><ul><li>Prices, specs and rules: confirm on the official site</li><li>Did it weigh what matters most to you?</li><li>Push back: “What am I missing?”</li><li>It’s advice. The decision is yours.</li></ul></div>
+</div>
+<p class="dashed"><b>Ideas:</b> two phones, two summer camps, lease or buy, two job offers, two vacation plans.</p>
+<aside class="notes">[2:22–2:37] The trick here is “ask me questions first”: it turns a generic answer into one about you. Show how the answer changes once it knows your budget and priorities.</aside></div><p class="foot-l">Part 1 · Beginner</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 11 -->
+<section class="slide" data-id="ex-todo" data-t="2:37–2:50"><div class="frame"><div class="head">
+<p class="eyebrow">Part 1 · Exercise 4 · 13 minutes</p>
+<h2 class="title">Turn a messy to-do list into a plan</h2>
+</div>
+<div class="row">
+<div class="prompt-box"><button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt">Here’s my messy to-do list for [this week]. I have about [X hours] free, mostly [evenings / Saturday morning].<br><br>1. Sort it into: do first, schedule, ask someone else, or drop.<br>2. Make a day-by-day plan with a time estimate for each task. Anything with a deadline goes first.<br>3. Point out anything that looks unrealistic.<br><br>My list:<br>[paste or type it, in any order]</p></div>
+<div class="check"><p class="label">Check before you commit</p><ul><li>Are the time estimates realistic for you?</li><li>Did it keep every deadline?</li><li>Anything it dropped that you need to keep?</li><li>Tell it what changed: “Thursday is busy now.”</li></ul></div>
+</div>
+<p class="note">Voice works too: in the ChatGPT or Claude app, tap the microphone and just talk through your list.</p>
+<aside class="notes">[2:37–2:50] Typing a messy brain-dump is fine; that is the point. Show the voice option on a phone. Then: “Now put it in a format I can paste into my calendar or notes.”</aside></div><p class="foot-l">Part 1 · Beginner</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 12 -->
+<section class="slide soft" data-id="share" data-t="2:50–2:55"><div class="frame"><div class="head">
+<p class="eyebrow">Share · 5 minutes</p>
+<h2 class="title">What worked for you?</h2>
+</div>
+<div class="grid3">
+<div class="card topline"><p class="num">01</p><h3>One thing that saved you time</h3><p class="txt">Which of the four jobs, and on what?</p></div>
+<div class="card topline"><p class="num">02</p><h3>One answer that was wrong</h3><p class="txt">How did you notice? What did you change?</p></div>
+<div class="card topline"><p class="num">03</p><h3>One follow-up that helped</h3><p class="txt">“Shorter”, “firmer”, “ask me first”…</p></div>
+</div>
+<aside class="notes">[2:50–2:55] Take three or four volunteers. Write the wrong answers on the board: they set up Part 2 (spotting mistakes).</aside></div><p class="foot-l">Part 1 · Beginner</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 13 -->
+<section class="slide dark" data-id="break" data-t="2:55–3:05"><div class="frame">
+<p class="eyebrow">Break</p>
+<h2 class="big">10 minutes</h2>
+<p class="lead">Back at 3:05 for Part 2. Keep your chats open: we build on them.</p>
+<aside class="notes">[2:55–3:05] Help anyone who fell behind on Part 1.</aside></div><div class="brandlogo" style="filter:invert(1) grayscale(1)"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 14 -->
+<section class="slide divider" data-id="part2" data-t="3:05"><div class="frame">
+<p class="eyebrow">Part 2 · Advanced</p>
+<h2 class="big">Habits that make it work better</h2>
+<p class="lead">A question formula · Memory · Reusable templates · Spotting mistakes · What never to paste</p>
+<p class="secnum">02</p>
+<aside class="notes">[3:05] Part 1 was “what AI can do.” Part 2 is how to get good answers every time, with less typing.</aside></div><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 15 -->
+<section class="slide soft" data-id="formula" data-t="3:05–3:20"><div class="frame"><div class="head">
+<p class="eyebrow">Part 2 · The formula · 15 minutes</p>
+<h2 class="title">Give it the details you’d give a smart new helper</h2>
+</div>
+<div class="row">
+<div class="card" style="flex:none;width:520px">
+<p class="label" style="color:#5c6066">What most people type</p>
+<p class="prompt-big">Write an email to my landlord.</p>
+<p class="txt">You get a generic letter that doesn’t know your situation.</p>
+</div>
+<div class="card fix">
+<p class="label">Goal · Background · Format · Check</p>
+<button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt"><b>Goal:</b> I want my landlord to fix the AC this week.<br><b>Background:</b> it broke on Monday, I reported it by text on Tuesday, no reply yet. I’ve rented here 3 years and always paid on time.<br><b>Format:</b> a polite but firm email, under 150 words, with a clear ask and a date.<br><b>Check:</b> don’t invent facts I didn’t give you. If something’s missing, ask me.</p>
+</div>
+</div>
+<p class="dashed"><b>The four parts:</b> what you want · what it needs to know · what it should look like · how to keep it honest</p>
+<aside class="notes">[3:05–3:20, 15 min] Run the short and four-part versions side by side, 60 seconds. Then everyone rewrites their Part 1 prompt with the four parts and compares the answers.</aside></div><p class="foot-l">Part 2 · Advanced</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 16 -->
+<section class="slide" data-id="memory" data-t="3:20–3:32"><div class="frame"><div class="head">
+<p class="eyebrow">Part 2 · Memory · 12 minutes</p>
+<h2 class="title">Get AI to remember your background</h2>
+</div>
+<div class="row">
+<div class="prompt-box"><button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt">Interview me to write a short “About me” profile you can use in future chats. Ask one question at a time, up to 8 questions: what I do, what I use AI for most, how I like answers (length, tone, language), and anything else that would help.<br><br>Then write the profile in under 150 words, in the first person.</p></div>
+<div class="check"><p class="label">Then paste it in once</p><ul><li><b>ChatGPT:</b> Settings → Personalization → Custom instructions</li><li><b>Claude:</b> Settings → Profile → personal preferences</li><li>Now every new chat starts knowing you</li><li>No addresses, IDs or account numbers in it</li></ul></div>
+</div>
+<p class="note">Menu names move around between updates. If you can’t find it, ask the AI: “Where do I set custom instructions?”</p>
+<aside class="notes">[3:20–3:32] Everyone does the interview now, then pastes it into settings. Test: open a brand-new chat and ask “What do you know about how I like answers?” Mention ChatGPT’s Memory and Claude’s Projects as the next step, but the profile is the 80% win.</aside></div><p class="foot-l">Part 2 · Advanced</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 17 -->
+<section class="slide soft" data-id="templates" data-t="3:32–3:44"><div class="frame"><div class="head">
+<p class="eyebrow">Part 2 · Templates · 12 minutes</p>
+<h2 class="title">Turn tasks you repeat into templates</h2>
+</div>
+<div class="row">
+<div class="prompt-box"><button class="copybtn" type="button" contenteditable="false" title="Copy this prompt">Copy</button><p class="prompt">Turn the prompt I used earlier in this chat into a reusable template.<br>Replace the specific details with [brackets], keep the parts that made the answer good, and add one line at the top saying when to use it.<br>Keep it under 120 words.</p></div>
+<div class="check"><p class="label">Where to keep them</p><ul><li>Your phone’s Notes app, one note called “AI templates”</li><li>Or a Project in ChatGPT or Claude</li><li>Name them by the job: “Reply to landlord”, “Read a contract”</li><li>Improve one each time it misses</li></ul></div>
+</div>
+<p class="dashed"><b>Good candidates:</b> weekly meal plan · reply to a school email · summarize a bill · plan the weekend · a thank-you note</p>
+<aside class="notes">[3:32–3:44] Everyone makes at least two templates from their Part 1 work. The four exercise prompts on this page are already templates: that is why they have brackets.</aside></div><p class="foot-l">Part 2 · Advanced</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 18 -->
+<section class="slide" data-id="made-up" data-t="3:44–3:49"><div class="frame"><div class="head">
+<p class="eyebrow">Part 2 · Spot the mistakes</p>
+<h2 class="title">When AI is making things up</h2>
+</div>
+<div class="grid2">
+<div class="card" style="background:var(--pink)"><p class="num">Be suspicious when you see</p><ul><li>Exact numbers, quotes or links with no source</li><li>Laws, medical, tax or money facts</li><li>Recent news or today’s prices</li><li>An answer that’s exactly what you hoped</li></ul></div>
+<div class="card fix"><p class="num">What to do</p><ul><li>Ask: “Where did that come from? Quote the line.”</li><li>Ask: “What are you unsure about here?”</li><li>Check the original or an official site</li><li>For big decisions, ask a real person too</li></ul></div>
+</div>
+<p class="warn">It sounds just as confident when it’s wrong. Confidence isn’t evidence.</p>
+<aside class="notes">[3:44–3:49] Use the wrong answers from the share-out at 2:50 as live examples.</aside></div><p class="foot-l">Part 2 · Advanced</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 19 -->
+<section class="slide soft" data-id="never" data-t="3:49–3:52"><div class="frame"><div class="head">
+<p class="eyebrow">Part 2 · Privacy</p>
+<h2 class="title">What never to paste in</h2>
+</div>
+<div class="rule-list tight">
+<div class="rule first"><p class="rn">01</p><p class="rt">Passwords and one-time codes<span>No chatbot ever needs them.</span></p></div>
+<div class="rule"><p class="rn">02</p><p class="rt">Social Security, bank, card and ID numbers<span>Cut them out or replace with XXXX before you paste.</span></p></div>
+<div class="rule"><p class="rn">03</p><p class="rt">Other people’s private details<span>Health, money or family matters that aren’t yours to share.</span></p></div>
+<div class="rule"><p class="rn">04</p><p class="rt">Confidential work files<span>Unless your employer allows it, in a tool they approve.</span></p></div>
+</div>
+<p class="note">Also look in your settings for data controls, such as whether your chats are used to train future models.</p>
+<aside class="notes">[3:49–3:52] Don’t name exact menu paths here; they change. Encourage people to open Settings tonight and read the data/privacy section once.</aside></div><p class="foot-l">Part 2 · Advanced</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 20 -->
+<section class="slide" data-id="kit" data-t="3:52–3:56"><div class="frame"><div class="head">
+<p class="eyebrow">Wrap-up</p>
+<h2 class="title">Your kit, ready for tomorrow</h2>
+</div>
+<div class="steps">
+<div class="step"><p class="num">01</p><h3>Four prompts</h3><p class="txt">Emails, documents, decisions, to-do lists. All on this page.</p></div>
+<div class="step"><p class="num">02</p><h3>The formula</h3><p class="txt">Goal · Background · Format · Check</p></div>
+<div class="step"><p class="num">03</p><h3>Your profile</h3><p class="txt">Saved in settings, so AI knows you.</p></div>
+<div class="step"><p class="num">04</p><h3>Your templates</h3><p class="txt">At least two, in Notes or a Project.</p></div>
+</div>
+<p class="warn" style="font-size:32px"><b>One thing to try this week:</b> pick the one job that saved you the most time today and do it again on Monday.</p>
+<aside class="notes">[3:52–3:56] Ask people to say out loud which job they will do on Monday. Saying it makes it more likely.</aside></div><p class="foot-l">Wrap-up</p><div class="brandlogo"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+<!-- 21 -->
+<section class="slide dark" data-id="qa" data-t="3:56–4:00"><div class="frame">
+<p class="eyebrow">Questions</p>
+<h2 class="big">Thank you.<br><span class="blue">Questions?</span></h2>
+<div style="display:flex;gap:80px;align-items:flex-end">
+<p class="contact">Jack Qian · AI Man Jack<br>jack@aimanjack.com · (832) 888-6016<br>aimanjack.com</p>
+<p class="contact">Slides and prompts:<br><b style="color:#fff">realagentusecases.com/everyday-ai</b></p>
+</div>
+<aside class="notes">[3:56–4:00] Thank the venue and everyone for coming. Mention the next free event and that teams can book a workshop at aimanjack.com. Stay after for one-on-one questions.</aside></div><div class="brandlogo" style="filter:invert(1) grayscale(1)"><svg role="img" aria-label="AI Man Jack"><use href="#ajlogo"/></svg></div></section>
+
+</main></div>
+<div class="edit-hotzone" aria-hidden="true"></div><button class="edit-toggle" id="editToggle" type="button">Edit</button>
+<button class="navbtn" id="prev" type="button" aria-label="Previous slide">‹</button><button class="navbtn" id="next" type="button" aria-label="Next slide">›</button>
+<div class="counter" id="counter" role="button" tabindex="0">1 / 1</div>
+<button class="fsbtn" id="fsbtn" type="button" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="fs-on" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.6"/><path class="fs-off" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button>
+<script>
+{
+class SlidePresentation{
+ constructor(){this.slides=[...document.querySelectorAll('.slide')];this.cur=0;this.stage=document.getElementById('deckStage');this.counter=document.getElementById('counter');
+  this.scale();addEventListener('resize',()=>this.scale());this.keys();this.touch();this.wheel();
+  document.getElementById('prev').addEventListener('click',e=>{e.stopPropagation();this.prev()});document.getElementById('next').addEventListener('click',e=>{e.stopPropagation();this.next()});
+  const fromHash=()=>{const h=parseInt((location.hash||'').replace('#s',''),10);return isNaN(h)?null:h-1};
+  addEventListener('hashchange',()=>{const n=fromHash();if(n!==null&&n!==this.cur)this.show(n)});
+  const h0=fromHash();this.show(h0===null?0:h0)}
+ scale(){const f=Math.min(innerWidth/1920,innerHeight/1080),x=(innerWidth-1920*f)/2,y=(innerHeight-1080*f)/2;this.stage.style.transform=`translate(${x}px,${y}px) scale(${f})`}
+ next(){this.show(this.cur+1)}
+ prev(){this.show(this.cur-1)}
+ show(i){this.cur=Math.max(0,Math.min(i,this.slides.length-1));this.slides.forEach((s,k)=>{const on=k===this.cur;s.classList.toggle('active',on);s.classList.toggle('visible',on)});this.counter.textContent=(this.cur+1)+' / '+this.slides.length+(this.slides[this.cur].dataset.t?'  ·  '+this.slides[this.cur].dataset.t:'');try{history.replaceState(null,'','#s'+(this.cur+1))}catch(e){}}
+ keys(){document.addEventListener('keydown',e=>{if(e.target.isContentEditable||document.body.classList.contains('picking'))return;if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();this.next()}else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();this.prev()}else if(e.key==='Home')this.show(0);else if(e.key==='End')this.show(this.slides.length-1)})}
+ touch(){let x0=null;addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)(dx<0?this.next():this.prev());x0=null})}
+ wheel(){let t=0;addEventListener('wheel',e=>{if(document.body.classList.contains('picking'))return;const n=Date.now();if(n-t<600||Math.abs(e.deltaY)<20)return;t=n;e.deltaY>0?this.next():this.prev()},{passive:true})}
+}
+const deck=new SlidePresentation();
+(()=>{
+ const slides=[...document.querySelectorAll('.slide')];
+ const titleOf=s=>{const h=s.querySelector('.frame :is(h1,h2)');let t=s.dataset.id||'';if(h){const d=document.createElement('div');d.innerHTML=h.innerHTML.replace(/<br\s*\/?>/gi,' ');t=d.textContent.replace(/\s+/g,' ').trim()}return t.length>58?t.slice(0,56)+'…':t};
+ const box=document.createElement('div');box.className='picker';box.setAttribute('role','dialog');box.setAttribute('aria-label','Go to slide');
+ box.innerHTML='<div class="ph"><b>Go to slide</b><input type="number" min="1" max="'+slides.length+'" placeholder="#" aria-label="Slide number"></div><ol></ol>';
+ const list=box.querySelector('ol'),inp=box.querySelector('input');
+ slides.forEach((s,i)=>{const li=document.createElement('li');li.innerHTML='<span class="n">'+(i+1)+'</span><span class="ti"></span><span class="tm"></span>';li.querySelector('.ti').textContent=titleOf(s);li.querySelector('.tm').textContent=s.dataset.t||'';li.addEventListener('click',()=>{deck.show(i);close()});list.appendChild(li)});
+ document.body.appendChild(box);
+ const items=[...list.children];
+ const open=()=>{document.body.classList.add('picking');items.forEach((li,k)=>li.classList.toggle('cur',k===deck.cur));items[deck.cur].scrollIntoView({block:'center'});inp.value='';setTimeout(()=>inp.focus(),0)};
+ const close=()=>{document.body.classList.remove('picking');inp.blur()};
+ const toggle=()=>document.body.classList.contains('picking')?close():open();
+ const counter=document.getElementById('counter');counter.title='Go to slide (G)';counter.addEventListener('click',e=>{e.stopPropagation();toggle()});
+ inp.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'){const n=parseInt(inp.value,10);if(n>=1&&n<=slides.length){deck.show(n-1);close()}}else if(e.key==='Escape')close()});
+ box.addEventListener('wheel',e=>e.stopPropagation(),{passive:true});
+ box.addEventListener('click',e=>e.stopPropagation());
+ document.addEventListener('click',()=>{if(document.body.classList.contains('picking'))close()});
+ document.addEventListener('keydown',e=>{if(e.target.isContentEditable||e.target===inp)return;if(e.key==='g'||e.key==='G'){e.preventDefault();toggle()}else if(e.key==='Escape')close()},true);
+})();
+const KEY='everyday-ai-1212-edits-v1',targets=()=>document.querySelectorAll('.frame :is(h1,h2,h3,p,li,td,th)');
+const hsh=t=>{let x=0;for(let i=0;i<t.length;i++)x=(x*31+t.charCodeAt(i))|0;return (x>>>0).toString(36)};
+const ORIG=new Map();[...document.querySelectorAll('.slide')].forEach(sl=>{sl.querySelectorAll('.frame :is(h1,h2,h3,p,li,td,th)').forEach((el,i)=>ORIG.set(el,{k:sl.dataset.id+':'+i+':'+hsh(el.innerHTML),h:el.innerHTML}))});
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'{}');ORIG.forEach((o,el)=>{if(saved[o.k]!=null)el.innerHTML=saved[o.k]})}catch(e){}
+const editor={isActive:false,toggle(){this.isActive=!this.isActive;document.body.classList.toggle('editing',this.isActive);btn.classList.toggle('active',this.isActive);btn.textContent=this.isActive?'Done editing':'Edit';targets().forEach(el=>{if(this.isActive)el.setAttribute('contenteditable','true');else el.removeAttribute('contenteditable')});if(!this.isActive)this.save()},
+ save(){try{const o={};ORIG.forEach((v,el)=>{if(el.innerHTML!==v.h)o[v.k]=el.innerHTML});localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}};
+const btn=document.getElementById('editToggle'),hz=document.querySelector('.edit-hotzone');let ht=null;
+btn.addEventListener('click',()=>editor.toggle());hz.addEventListener('click',()=>editor.toggle());
+hz.addEventListener('mouseenter',()=>{clearTimeout(ht);btn.classList.add('show')});
+hz.addEventListener('mouseleave',()=>{ht=setTimeout(()=>{if(!editor.isActive)btn.classList.remove('show')},400)});
+btn.addEventListener('mouseenter',()=>clearTimeout(ht));
+btn.addEventListener('mouseleave',()=>{ht=setTimeout(()=>{if(!editor.isActive)btn.classList.remove('show')},400)});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if((e.key==='e'||e.key==='E')&&!e.target.isContentEditable)editor.toggle();if((e.ctrlKey||e.metaKey)&&e.key==='s'){e.preventDefault();editor.save()}});
+}
+</script>
+<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t).catch(function(){fb(t)})}fb(t);return Promise.resolve()}function fb(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+['pointerdown','mousedown','touchstart'].forEach(function(ev){window.addEventListener(ev,function(e){if(e.target.closest&&e.target.closest('.copybtn'))e.stopPropagation()},true)});
+window.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.copybtn');if(!b)return;e.preventDefault();e.stopPropagation();var p=b.nextElementSibling;if(!p)return;var t=p.innerText.replace(/\n{3,}/g,'\n\n').trim();Promise.resolve(cp(t)).then(function(){b.textContent='Copied';b.classList.add('done');setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},1600)})},true)})();</script>
+<script>(function(){var d=document,b=d.getElementById('fsbtn'),el=d.documentElement;var can=d.fullscreenEnabled||d.webkitFullscreenEnabled;if(!can){b.style.display='none';return}function isFs(){return !!(d.fullscreenElement||d.webkitFullscreenElement)}function tog(){if(isFs()){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}else{var r=(el.requestFullscreen||el.webkitRequestFullscreen);if(r)try{var p=r.call(el);if(p&&p.catch)p.catch(function(){})}catch(e){}}}function sync(){b.classList.toggle('on',isFs());b.title=isFs()?'Exit full screen (F)':'Full screen (F)'}d.addEventListener('fullscreenchange',sync);d.addEventListener('webkitfullscreenchange',sync);['pointerdown','mousedown','touchstart'].forEach(function(ev){b.addEventListener(ev,function(e){e.stopPropagation()})});b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();tog()});d.addEventListener('keydown',function(e){if(e.key!=='f'&&e.key!=='F')return;if(e.metaKey||e.ctrlKey||e.altKey)return;var a=d.activeElement;if(a&&(a.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return;if(d.body.classList.contains('editing'))return;e.preventDefault();tog()})})();</script>
+</body>
+</html>
