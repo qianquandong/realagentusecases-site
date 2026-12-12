@@ -100,6 +100,8 @@ h1 em{font-style:normal;color:var(--mint)}
 .nums{display:grid;gap:1.75rem;margin-top:2rem}.dol{font-size:4.5rem;font-weight:700;letter-spacing:-.05em;line-height:1.1;display:flex;align-items:baseline}.dol span{flex:1;min-width:2ch;border-bottom:4px solid var(--soft);margin-left:.1em;outline:0;min-height:1.1em}.dol span:focus{border-color:#fff}.real .dol{color:var(--mint)}.real .dol span{border-color:var(--mint)}.nums p+p{color:var(--soft);margin-top:.6rem;font-size:1.1rem}
 .ln3{margin-top:1.25rem}.ln3 li{border-top:1px solid var(--line);padding:.9rem 0;font-size:1.2rem;font-weight:550;line-height:1.3}
 .never{display:grid;gap:1.5rem;margin-top:2rem}.never li{padding-left:2.4rem;position:relative}.never li::before{content:"";position:absolute;left:0;top:.15rem;width:1.3rem;height:1.3rem;background:linear-gradient(45deg,transparent 43%,#fff 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,#fff 43% 57%,transparent 57%)}.never p{color:var(--soft);margin-top:.35rem}
+.ways{display:grid;gap:.7rem;margin-top:1.25rem}.ways li{border-top:1px solid var(--line);padding-top:.7rem;color:var(--text)}.ways strong{display:block;color:var(--mint)}.say p+.mini{margin-top:1.25rem}.say p strong{color:var(--text)}
+.own .n small{display:block;font-weight:450;font-size:.85em;margin-top:.2rem}
 .white .in{text-align:center}.white h2{font-size:5rem}
 .contact{margin-top:2.5rem}.contact h3{margin-top:1.4rem}.contact p{color:var(--soft);margin-top:.35rem}
 footer{padding:3rem 1.25rem 6rem;color:var(--soft);text-align:center;font-size:.95rem}.eps{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:center;margin:.75rem 0 2rem}
@@ -144,6 +146,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 #connect .pic{min-height:10rem;margin:0 0 1rem}#connect .key,#local .key{margin-top:1.75rem}#connect .src,#local .src{margin-top:.9rem}
 .flow .fl{min-height:0}.flow .n{font-size:1.2rem;padding:.5rem .9rem}.flow .fl .n+.n{margin-top:.9rem}.flow .fl .n+.n::before{top:-.95rem;height:.9rem}.leg{margin-top:1.5rem}
 #local .duo{margin-top:2rem}#local .pic{min-height:7.5rem;margin:.75rem 0}#local .duo>div>p{font-size:1.3rem}#local .cap{color:#fff}
+#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
 .dbody,.dbody pre{font-size:1.25rem}.dbar{font-size:1.4rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -172,7 +175,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <h2>Today</h2>
 <div class="plan">
 <div><p class="ph"><strong>Part 1: Beginner</strong><span>1:40</span></p><ol start="1"><li><a href="#s1">Write emails and reply to messages</a><a class="g" href="#reverse">Reverse prompting</a></li><li><a href="#s2">Read long documents and contracts</a><a class="g" href="#token">What is a token?</a></li><li><a href="#s3">Compare two options and decide</a><a class="g" href="#index">Which AI is smartest?</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a><a class="g" href="#agent">Chatbot or agent?</a></li></ol></div>
-<div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a><a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#local">Cloud or local?</a></li></ol></div>
+<div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a><a class="g" href="#voice">Talk, don't type</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#local">Cloud or local?</a></li></ol></div>
 </div>
 <p class="foot"><span class="sw k"></span>Black slides: you practice <span class="sw gr"></span>Green slides: a new idea in plain English</p>
 </div></section>
@@ -286,12 +289,42 @@ Then make the plan.</pre><button class="copy" type="button">Copy</button></div><
 Data: <mark>[paste or attach it]</mark> Things you can't know: <mark>[my budget / my rules / who's who]</mark>
 Output: <mark>[a table / an email under 150 words / one page]</mark>
 Check: <mark>[show the totals / quote the source]</mark>. If something isn't in what I gave you, say so. Don't guess.</pre><button class="copy" type="button">Copy</button></div></div></div></section>
+<section class="slide green" id="voice"><div class="in two">
+<div class="lead"><h2>Don't type.<br>Talk.</h2><div class="say"><p>Talking is easier, so you tell AI more. It doesn't need to be tidy.</p><ul class="ways"><li><strong>Phone</strong>Tap the microphone on your keyboard</li><li><strong>Mac</strong>Press the microphone key, or choose Edit, Start Dictation</li><li><strong>Windows</strong>Press Windows key + H</li></ul></div><p class="src">How to: <a href="https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios" rel="noopener">iPhone</a>, <a href="https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac" rel="noopener">Mac</a>, <a href="https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f" rel="noopener">Windows</a></p></div>
+<div class="card"><div class="pane"><h3>Paste this, then start talking</h3><pre>I'm going to talk out loud, so this will be messy. Ignore the ums, repeats and wrong words.
+First, tell me in 3 bullets what you think I mean. If a name, date or number looks wrong, ask me.
+Then <mark>[write the email / make the list / plan the day]</mark>.
+
+Here goes: <mark>[talk for a minute]</mark></pre><button class="copy" type="button">Copy</button></div></div>
+</div></section>
 <section class="slide" id="s6"><div class="in two">
-<div class="lead"><p class="when"><span>Part 2</span><span>3:07</span></p><p class="num">6</p><h2>Get AI to remember your background</h2><div class="say"><ol class="mini"><li>Let the AI interview you. Skip anything private.</li><li>Paste the result into settings.<br><strong>ChatGPT:</strong> Personalization, custom instructions<br><strong>Claude:</strong> Profile, personal preferences</li><li>Open a new chat and ask: "What do you know about how I like answers?"</li></ol></div></div>
-<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Interview me</button><button type="button" aria-pressed="false">Keep it fresh</button></div><div class="pane"><pre>Interview me to write my Master Profile: a short file I'll give AI tools so they know who I am and how I like answers.
-Ask me one question at a time, up to 20 questions. Cover: what I do, my household and schedule, the tasks I'd most like help with, the tools and apps I use, words or abbreviations I use that you might not know, and how I want answers (length, tone, format, language).
+<div class="lead"><p class="when"><span>Part 2</span><span>3:07</span></p><p class="num">6</p><h2>Get AI to remember your background</h2><div class="say"><p>Make a <strong>Master Profile</strong>: one file about you that any AI can read.</p><ol class="mini"><li>Do the short version now. Do the long one at home.</li><li>Answer by voice. Skip anything private.</li><li>Save the result in a file. Next slide shows where.</li></ol></div></div>
+<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Short version</button><button type="button" aria-pressed="false">Long version</button><button type="button" aria-pressed="false">Keep it fresh</button></div><div class="pane"><pre>Interview me to write the short version of my Master Profile: a file I'll give any AI tool so it knows who I am.
+Ask me 5 questions, one at a time: what I do, who I live or work with, what I want help with most, which apps I use, and how I like answers (length, tone, language).
 Let me skip any question.
-When we're done, write the profile in the first person, under 400 words, with headings. Leave out addresses, ID numbers and account numbers.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Here's my Master Profile. Here's what changed: <mark>[say it]</mark>. Update it, keep it under 400 words, and tell me what you changed.</pre><button class="copy" type="button">Copy</button></div></div>
+Then write it in the first person, under 120 words, as plain text. Leave out addresses, ID numbers and account numbers.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre class="long">Interview me to write the long version of my Master Profile: a file I'll give any AI tool so it knows me well.
+Ask me one question at a time, up to 20 questions. Let me skip any question. If an answer is vague, ask for an example.
+
+Cover:
+1. My work, and what a normal week looks like
+2. My household and schedule
+3. My goals for the next 12 months
+4. Tasks I repeat, and the ones I'd most like help with
+5. The tools and apps I use
+6. Names and words I use that you might not know
+7. How I make decisions, and what I never want you to do
+8. How I want answers: length, tone, format, language
+
+Then write it in the first person, under 800 words, as plain text with headings. Leave out addresses, ID numbers and account numbers.
+Last, give me a short version under 120 words.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Here's my Master Profile: <mark>[paste or attach it]</mark>
+Here's what changed: <mark>[say it]</mark>
+
+Update it and keep the same headings. Tell me what you changed. Then give me the full new version to save over my old file.</pre><button class="copy" type="button">Copy</button></div></div>
+</div></section>
+<section class="slide" id="one-file"><div class="in">
+<h2>Keep it in one place you own</h2><p class="say">Not inside one AI app. When you switch tools, your file comes with you.</p>
+<div class="pic hub own"><span class="n m">Master Profile<small>Google Drive, iCloud or OneDrive</small></span><span class="ln"></span><span class="st"><span class="n">ChatGPT</span><span class="n">Claude</span><span class="n">Gemini</span><span class="n">Whatever comes next</span></span></div>
+<ol class="big3"><li><h3>Save the file</h3><p>One document called "Master Profile", in a folder you already use.</p></li><li><h3>Give AI a copy</h3><p><strong>Short:</strong> paste it into the AI's settings, under custom instructions or preferences.<br><strong>Long:</strong> attach it to a chat when the job needs it.</p></li><li><h3>Change the file first</h3><p>Then paste the new copy into each AI you use.</p></li></ol>
 </div></section>
 <section class="slide green" id="connect"><div class="in">
 <h2>How AI reaches your other apps</h2><p class="say">AI can't see your calendar or files until something connects them. Three names you'll hear:</p>
