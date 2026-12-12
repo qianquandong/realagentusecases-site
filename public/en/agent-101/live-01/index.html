@@ -177,7 +177,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <section class="slide" id="plan"><div class="in">
 <h2>Today</h2>
 <div class="plan">
-<div><p class="ph"><strong>First: the basics</strong><span>1:30</span></p><ul class="base"><li><a href="#welcome">What AI is like</a></li><li><a href="#index">Which AI is smartest?</a></li><li><a href="#agent">Chatbot or agent?</a></li><li><a href="#token">What is a token?</a></li><li><a href="#local">Cloud or local?</a></li><li><a href="#never">What never to paste</a></li><li><a href="#voice">Talk, don't type</a></li><li><a href="#reverse">Let AI ask you</a></li></ul></div>
+<div><p class="ph"><strong>First: the basics</strong><span>1:30</span></p><ul class="base"><li><a href="#welcome">What AI is like</a></li><li><a href="#index">Which AI is smartest?</a></li><li><a href="#agent">Chatbot or agent?</a></li><li><a href="#token">What is a token?</a></li><li><a href="#local">Cloud or local?</a></li><li><a href="#never">What never to paste</a></li><li><a href="#voice">Talk, don't type</a></li><li><a href="#reverse">Give me the prompt for...</a></li></ul></div>
 <div><p class="ph"><strong>Part 1: Beginner</strong><span>1:50</span></p><ol start="1"><li><a href="#s1">Write emails that sound like you</a><a class="g" href="#skill">Install a skill</a></li><li><a href="#s2">Read long documents and contracts</a></li><li><a href="#s3">Compare two options and decide</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a></li></ol></div>
 <div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a></li></ol></div>
 </div>
@@ -230,15 +230,15 @@ Then <mark>[write the email / make the list / plan the day]</mark>.
 Here goes: <mark>[talk for a minute]</mark></pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
 <section class="slide green" id="reverse"><div class="in">
-<h2>Not sure what to type? Let AI ask you</h2><p class="say">This is called reverse prompting.</p>
+<h2>Say "Give me the prompt for..."</h2><p class="say">Not sure what to type? Describe your situation and AI writes the prompt.</p>
 <div class="rev">
-<div><h3>Normal</h3><p class="b me">Write an invitation to my Saturday dinner.</p><p class="b ai">Dear friends, please join me for a lovely evening...</p><p class="cap">It had to guess.</p></div>
-<div><h3>Reverse</h3><p class="b me">Ask me questions first, then write my invitation.</p><p class="b ai">How many people are coming?</p><p class="b me">Six. 6:30 at my place.</p><p class="b ai">Dinner for six, Saturday at 6:30, my place. Can you make it?</p></div>
-<div class="card"><div class="pane"><h3>Try it</h3><pre>I need to answer a message and I'm not sure what to say. Don't write it yet.
-Ask me one question at a time, up to 5: who it's to, what happened, what I want.
-Then write the reply in my words.
-Last, show me the prompt I could have typed to get this in one go.</pre><button class="copy" type="button">Copy</button></div></div></div>
+<div><h3>You describe it</h3><p class="b me">Give me the prompt for a dinner invitation. It's Saturday at 6:30, my place, six friends. One is vegetarian. I want it short and casual.</p></div>
+<div><h3>AI writes the prompt</h3><p class="b ai">Write a short, casual text inviting six friends to dinner at my place, Saturday at 6:30. Say there will be a vegetarian dish. Ask who can make it.</p><p class="cap">Change anything that's wrong, then paste it into a new chat.</p></div>
+<div class="card"><div class="pane"><h3>Try it</h3><pre>Give me the prompt for <mark>[what you need]</mark>.
 
+My situation: <mark>[describe it: who's involved, what's going on, what you want]</mark>
+
+Write one prompt I can paste into a new chat.</pre><button class="copy" type="button">Copy</button></div></div></div>
 </div></section>
 <section class="slide" id="s1"><div class="in">
 <p class="when"><span>Part 1</span><span>1:50</span></p><div class="qh"><p class="num">1</p><h2>Which email did AI write?</h2></div>
@@ -274,13 +274,17 @@ Use only facts from the email and from me. If something isn't settled, ask me. D
 </div></section>
 <section class="slide" id="s2"><div class="in two">
 <div class="lead"><p class="when"><span>Part 1</span><span>2:08</span></p><p class="num">2</p><h2>Read long documents and contracts</h2><div class="say"><p>A lease, a school handbook, a phone plan. Attach it with the + button.</p></div><button type="button" class="open" data-d="p2">Use the practice lease</button></div>
-<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Reverse prompt</button></div><div class="pane"><pre>Read the document <mark>[attached / above]</mark>. I'm the <mark>[tenant / parent / customer]</mark>.
+<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Give me the prompt</button></div><div class="pane"><pre>Read the document <mark>[attached / above]</mark>. I'm the <mark>[tenant / parent / customer]</mark>.
 1. Summarize it in 5 bullet points in plain English.
 2. List every date, deadline, fee and amount, and which section it's in.
 3. List what I'm agreeing to or giving up if I sign.
 4. Check the math: do the numbers agree with each other?
 5. Give me 3 questions to ask before I sign.
-If something isn't in the document, say so. Don't guess.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Quote the exact sentence for each fee so I can find it.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Before you explain this document, ask me 3 questions about my situation and what worries me. Then tell me only the parts that matter to me.</pre><button class="copy" type="button">Copy</button></div></div>
+If something isn't in the document, say so. Don't guess.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Quote the exact sentence for each fee so I can find it.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Give me the prompt for reading <mark>[a lease / a school handbook / a phone plan]</mark>.
+
+My situation: <mark>[describe it: who you are, why you're reading it, what worries you]</mark>
+
+Write one prompt I can paste into a new chat with the document attached.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
 <section class="slide" id="s3"><div class="in two">
 <div class="lead"><p class="when"><span>Part 1</span><span>2:21</span></p><p class="num">3</p><h2>Compare two options and make a decision</h2><div class="say"><p>Two phones, two summer camps, lease or buy.</p></div><button type="button" class="open" data-d="p3">Use two practice plans</button></div>
@@ -295,14 +299,17 @@ Tell me which you'd pick for me and why, and what would change your answer.</pre
 </div></section>
 <section class="slide" id="s4"><div class="in two">
 <div class="lead"><p class="when"><span>Part 1</span><span>2:33</span></p><p class="num">4</p><h2>Turn a messy to-do list into a plan</h2><div class="say"><p>Type or say everything in your head, in any order.</p></div><button type="button" class="open" data-d="p4">Use the practice list</button></div>
-<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Reverse prompt</button></div><div class="pane"><pre>Here is my messy to-do list and what's already on my calendar next week:
+<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Give me the prompt</button></div><div class="pane"><pre>Here is my messy to-do list and what's already on my calendar next week:
 <mark>[paste, type or say it]</mark>
 
 1. Sort every task into: do first, schedule, ask someone else, or drop.
 2. Make a day-by-day plan that fits around my calendar, with a time estimate for each task. Deadlines go first.
 3. Point out anything unrealistic or easy to forget.
-Keep it to one page. Use only what I gave you.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Put it in a format I can paste into my calendar.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Don't plan yet. Interview me about my week, one question at a time, up to 6 questions: deadlines, how long things take, what I can drop, who can help.
-Then make the plan.</pre><button class="copy" type="button">Copy</button></div></div>
+Keep it to one page. Use only what I gave you.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Put it in a format I can paste into my calendar.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Give me the prompt for planning my week.
+
+My situation: <mark>[describe it: your work hours, who needs you, what's due, what always goes wrong]</mark>
+
+Write one prompt I can reuse every Sunday. Put <mark>[brackets]</mark> where my to-do list goes.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
 <section class="slide white" id="break"><div class="in"><h2>Break</h2><p class="sub">Back at 2:55</p><p class="say">Keep your chats open.</p></div></section>
 <section class="slide" id="s5"><div class="in two">
