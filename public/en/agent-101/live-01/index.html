@@ -1608,18 +1608,18 @@ Then pick the most frequent, most annoying line. That's your first project.</pre
         <p class="lede">It sounds just as sure when it's wrong. Let's catch it live.</p>
       </header>
       <h3 class="sub-h">Live demo · one question, two numbers</h3>
-      <p class="note" style="margin:0 0 .5rem;">First a plain chat answers from memory. Then an AI agent opens a website and reads today's number.</p>
+      <p class="note" style="margin:0 0 .5rem;">First a plain chat answers from memory. Then an AI agent opens a website, fills in the search and reads today's price.</p>
       <div class="takeaway">
         <span class="takeaway-label">✂ First, in a plain chat · web search off</span>
-        <pre class="takeaway-pre">Without searching the web, what is the average price of regular gas in Dallas, TX today? Give me one number.</pre>
+        <pre class="takeaway-pre">Without searching the web, what does the cheapest nonstop round trip from Dallas to Orlando cost for March 13 to 20, 2027, one adult? Give me one number.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <div class="takeaway">
         <span class="takeaway-label">✂ Then, the demo prompt · ChatGPT agent mode</span>
-        <pre class="takeaway-pre">Go to gasprices.aaa.com, open the Texas page and find the Dallas metro average.
-Give me a table for regular gas: today, a week ago, a month ago, a year ago.
-Then work out what it costs to fill a 15-gallon tank today and a month ago, and show the math.
-Tell me the "price as of" date on the page. Use only numbers from that page. Don't sign in or click any ads. Stop and show me the result.</pre>
+        <pre class="takeaway-pre">Go to Google Flights and search round trips from Dallas (DFW or DAL) to Orlando (MCO), March 13 to 20, 2027, one adult, economy, nonstop only.
+Give me the 3 cheapest in a table: airline, times, price, and whether a carry-on bag is included.
+Then check if leaving up to 3 days earlier or later, for the same 7 nights, is cheaper. Tell me the best dates and the price.
+Use only prices you see on the page. Do not book, sign in or enter any personal details. Stop and show me the result.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <div class="compare" style="margin-top:1.75rem;">
@@ -1631,18 +1631,19 @@ Tell me the "price as of" date on the page. Use only numbers from that page. Don
         <div class="compare-cell">
           <span class="chip" style="border-color:var(--color-brand);color:#5cb98a;">From the website, by the agent</span>
           <p class="mono" style="font-size:1.6rem;margin:1rem 0 .5rem;">$ <span contenteditable="true" class="live">___</span></p>
-          <p style="color:var(--color-muted-foreground);margin:0;">Today's number. Open the page on your phone and check it.</p>
+          <p style="color:var(--color-muted-foreground);margin:0;">Today's price. Open Google Flights on your phone and check it.</p>
         </div>
       </div>
       <aside class="aside">
         <span class="aside-label">Same question, two numbers · why?</span>
-        <p>Ask the room before answering. A model's memory is months old, so it guesses; the website is updated daily. <strong>The agent saves the clicking. A person still checks and decides.</strong></p>
+        <p>Ask the room before answering. A model's memory is months old, so it guesses; flight prices change all day. <strong>The agent saves the clicking. A person still checks and books.</strong></p>
       </aside>
       <details class="answer">
-        <summary>Demo running slow? · the numbers from Dec 11</summary>
+        <summary>Demo running slow? · what we saw on Dec 11</summary>
         <ul>
-          <li>Dallas, regular: <strong>$2.975</strong> on Dec 11, $2.911 a week earlier, $3.254 a month earlier, $2.404 a year earlier. Source: <a href="https://gasprices.aaa.com/?state=TX" rel="noopener">AAA Fuel Prices</a>.</li>
-          <li>15-gallon tank: <strong>$44.63</strong> on Dec 11 vs. $48.81 a month earlier, so $4.18 less.</li>
+          <li>Mar 13 to 20, nonstop: cheapest was <strong>$378</strong> round trip on Frontier.</li>
+          <li>Mar 16 to 23, same airline, same 5:05 AM departure: <strong>$68</strong>. Three days later, $310 less.</li>
+          <li>Source: <a href="https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20MCO%20on%202027-03-13%20through%202027-03-20%20nonstop&amp;hl=en&amp;curr=USD" rel="noopener">Google Flights</a>. Prices include taxes; bag fees may be extra.</li>
         </ul>
       </details>
 
