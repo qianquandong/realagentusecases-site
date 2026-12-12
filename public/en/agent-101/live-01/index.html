@@ -101,6 +101,7 @@ h1 em{font-style:normal;color:var(--mint)}
 .ln3{margin-top:1.25rem}.ln3 li{border-top:1px solid var(--line);padding:.9rem 0;font-size:1.2rem;font-weight:550;line-height:1.3}
 .never{display:grid;gap:1.5rem;margin-top:2rem}.never li{padding-left:2.4rem;position:relative}.never li::before{content:"";position:absolute;left:0;top:.15rem;width:1.3rem;height:1.3rem;background:linear-gradient(45deg,transparent 43%,#fff 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,#fff 43% 57%,transparent 57%)}.never p{color:var(--soft);margin-top:.35rem}
 .ways{display:grid;gap:.7rem;margin-top:1.25rem}.ways li{border-top:1px solid var(--line);padding-top:.7rem;color:var(--text)}.ways strong{display:block;color:var(--mint)}.say p+.mini{margin-top:1.25rem}.say p strong{color:var(--text)}
+.tag{background:var(--mint);color:#0d2a1b;border-radius:.3rem;font-weight:600;padding:.15rem .6rem;margin-bottom:1rem}
 .own .n small{display:block;font-weight:450;font-size:.85em;margin-top:.2rem}
 .white .in{text-align:center}.white h2{font-size:5rem}
 .contact{margin-top:2.5rem}.contact h3{margin-top:1.4rem}.contact p{color:var(--soft);margin-top:.35rem}
@@ -146,7 +147,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 #connect .pic{min-height:10rem;margin:0 0 1rem}#connect .key,#local .key{margin-top:1.75rem}#connect .src,#local .src{margin-top:.9rem}
 .flow .fl{min-height:0}.flow .n{font-size:1.2rem;padding:.5rem .9rem}.flow .fl .n+.n{margin-top:.9rem}.flow .fl .n+.n::before{top:-.95rem;height:.9rem}.leg{margin-top:1.5rem}
 #local .duo{margin-top:2rem}#local .pic{min-height:7.5rem;margin:.75rem 0}#local .duo>div>p{font-size:1.3rem}#local .cap{color:#fff}
-#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
+#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}#p9 ul{margin-bottom:1.5rem}#discuss h2{max-width:56rem}#discuss .big3{margin-top:2.25rem}#discuss .key{margin-top:2rem}#discuss .open{margin-top:1.25rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
 .dbody,.dbody pre{font-size:1.25rem}.dbar{font-size:1.4rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -175,7 +176,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <h2>Today</h2>
 <div class="plan">
 <div><p class="ph"><strong>Part 1: Beginner</strong><span>1:40</span></p><ol start="1"><li><a href="#s1">Write emails and reply to messages</a><a class="g" href="#reverse">Reverse prompting</a></li><li><a href="#s2">Read long documents and contracts</a><a class="g" href="#token">What is a token?</a></li><li><a href="#s3">Compare two options and decide</a><a class="g" href="#index">Which AI is smartest?</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a><a class="g" href="#agent">Chatbot or agent?</a></li></ol></div>
-<div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a><a class="g" href="#voice">Talk, don't type</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#local">Cloud or local?</a></li></ol></div>
+<div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a><a class="g" href="#voice">Talk, don't type</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a> <a class="g" href="#local">Cloud or local?</a></li></ol></div>
 </div>
 <p class="foot"><span class="sw k"></span>Black slides: you practice <span class="sw gr"></span>Green slides: a new idea in plain English</p>
 </div></section>
@@ -373,6 +374,12 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
 <p class="key">The agent saves the clicking. A person still checks and books.</p><button type="button" class="open" data-d="p8">Demo running slow? See Dec 11 prices</button></div></section>
 <section class="slide" id="catch"><div class="in two even"><div><h2>Be suspicious of</h2><ul class="ln3"><li>Exact numbers, quotes or links with no source</li><li>Legal, medical, tax or money facts</li><li>Recent news and today's prices</li><li>An answer that's exactly what you hoped</li></ul></div>
 <div><div class="card"><div class="pane"><h3>Ask this after any answer with numbers</h3><pre>How many rows or items did you read, and what is the total? Show me how you calculated each number, and list anything you couldn't find in what I gave you.</pre><button class="copy" type="button">Copy</button></div></div><p class="say after">Then check the original. Have both ChatGPT and Claude? Ask one to find mistakes in the other's work.</p></div></div></section>
+<section class="slide" id="discuss"><div class="in">
+<p class="when"><span class="tag">Discussion</span></p><h2>How do you check AI's work when you can't do it yourself?</h2>
+<p class="say">Say you want customers in Thailand. AI translates your website into Thai, but you don't read Thai.</p>
+<ul class="big3"><li><h3>Is it correct?</h3><p>Same meaning, same prices, same promises.</p></li><li><h3>Is anything made up?</h3><p>Nothing added, nothing left out.</p></li><li><h3>Does it sound natural?</h3><p>Like a Thai person wrote it.</p></li></ul>
+<p class="key">How would you get AI to check it?</p><button type="button" class="open" data-d="p9">Show some ideas</button>
+</div></section>
 <section class="slide" id="never"><div class="in"><h2>Never paste in</h2><ul class="never"><li><h3>Passwords and one-time codes</h3><p>No chatbot ever needs them.</p></li><li><h3>Social Security, bank, card and ID numbers</h3><p>Cut them out or type XXXX.</p></li><li><h3>Other people's private details</h3><p>Their health, money or family matters.</p></li><li><h3>Confidential work files</h3><p>Unless your employer allows it, in a tool they approve.</p></li></ul></div></section>
 <section class="slide green" id="local"><div class="in">
 <h2>Where do your words go when you press Enter?</h2>
@@ -526,6 +533,22 @@ MY TO-DO LIST (in no order)
           <li>Source: <a href="https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20MCO%20on%202027-03-13%20through%202027-03-20%20nonstop&amp;hl=en&amp;curr=USD" rel="noopener">Google Flights</a>. Prices include taxes; bag fees may be extra.</li>
         </ul>
       </div></dialog>
+<dialog id="p9"><div class="dbar"><strong>Ways to check a Thai website you can't read</strong><button type="button" class="x">Close</button></div><div class="dbody">
+<ul>
+<li><strong>Translate it back.</strong> Give only the Thai to a new chat. Compare its English with your original.</li>
+<li><strong>Get a second AI to find faults.</strong> Ask "Is this good?" and it often just says yes. Ask it to list every problem.</li>
+<li><strong>Compare with real Thai websites</strong> in your business. Do they use the same words?</li>
+<li><strong>Pay a Thai speaker</strong> to read the pages about money, contracts and safety. AI checks lower the risk. They don't prove it's right.</li>
+</ul>
+<div class="takeaway"><span class="takeaway-label">Check 1: new chat, Thai text only</span><pre>Translate this Thai web page into English, line by line. Stay close to the Thai, even if it sounds odd. Don't fix or improve anything.
+<mark>[paste the Thai]</mark></pre><button class="takeaway-copy" type="button">Copy</button></div>
+<div class="takeaway"><span class="takeaway-label">Check 2: a different AI, both versions</span><pre>You are a native Thai editor. Another translator wrote this page, and your job is to find what's wrong with it.
+Make a table: the Thai sentence, the problem in plain English, how serious it is, and your fix.
+Look for: wrong meaning, anything added or left out, changed names, prices or dates, and sentences a Thai person wouldn't write.
+Mark anything you're not sure about, so I can ask a Thai speaker.
+English: <mark>[paste]</mark>
+Thai: <mark>[paste]</mark></pre><button class="takeaway-copy" type="button">Copy</button></div>
+</div></dialog>
 <script>
 (function(){
   var $=function(q,r){return Array.prototype.slice.call((r||document).querySelectorAll(q));};
