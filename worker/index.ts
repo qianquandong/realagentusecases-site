@@ -161,10 +161,44 @@ const GONE_NEWS_SLUGS = new Set([
   "2026-07-27-medical-records-specialists-screenpipe-clinical-coding",
 ]);
 
+// Workshop sign-in (/signin/): saves to Jack's Google Form. Going through the worker keeps visitors'
+// Google cookies out of it; a signed-out Google account on a phone makes Google ask for a login.
+const SIGNIN_FORM =
+  "https://docs.google.com/forms/d/e/1FAIpQLSc_69WrVTU7LJbC6ouUSgS5l8-k41LEm0dQs2Hmhd1puj7b6A/formResponse?hl=en";
+const SIGNIN_FIELDS = {
+  name: "entry.53249",
+  email: "entry.1129448283",
+  phone: "entry.1321598668",
+  company: "entry.1597007679",
+} as const;
+
+async function signIn(request: Request): Promise<Response> {
+  const reply = (status: number) =>
+    Response.json({ ok: status === 200 }, { status, headers: { "Cache-Control": "no-store" } });
+  if (request.method !== "POST") return reply(405);
+  try {
+    const data = await request.formData();
+    const body = new URLSearchParams();
+    for (const [field, entry] of Object.entries(SIGNIN_FIELDS)) {
+      const value = String(data.get(field) ?? "").trim().slice(0, 200);
+      if (!value) return reply(400);
+      body.set(entry, value);
+    }
+    const saved = await fetch(SIGNIN_FORM, { method: "POST", body, signal: AbortSignal.timeout(10000) });
+    // Google answers 200 with this sentence only when the row was stored.
+    const stored = saved.ok && (await saved.text()).includes("response has been recorded");
+    return reply(stored ? 200 : 502);
+  } catch {
+    return reply(502);
+  }
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     const path = url.pathname;
+
+    if (path === "/api/signin") return withSecurityHeaders(await signIn(request), path);
 
     const newsMatch = path.match(/^\/(?:en|zh)\/news\/([^/]+)/);
     if (newsMatch && GONE_NEWS_SLUGS.has(newsMatch[1])) {

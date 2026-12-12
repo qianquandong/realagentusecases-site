@@ -5,9 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sign in · AI for Everyday Life · Dallas, Dec 12</title>
 <meta name="robots" content="noindex">
-<script>location.replace('https://docs.google.com/forms/d/e/1FAIpQLSc_69WrVTU7LJbC6ouUSgS5l8-k41LEm0dQs2Hmhd1puj7b6A/viewform');</script>
-<meta http-equiv="refresh" content="1;url=https://docs.google.com/forms/d/e/1FAIpQLSc_69WrVTU7LJbC6ouUSgS5l8-k41LEm0dQs2Hmhd1puj7b6A/viewform">
-<style>body{background:#0a0a0a;color:#f2f2f2;font-family:system-ui,sans-serif;padding:3rem 1.5rem;font-size:1.25rem}a{color:#9be8bf}</style>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0a0a0a;color:#f4f6f4;font:17px/1.5 -apple-system,"Helvetica Neue",system-ui,sans-serif;padding:2rem 1.25rem 4rem}
+main{max-width:26rem;margin:0 auto}img{height:1.5rem;display:block;margin-bottom:2rem}
+h1{font-size:2.2rem;line-height:1.1;letter-spacing:-.03em;margin:0}p{color:#b9c2bc;margin:.5rem 0 0}
+label{display:block;font-weight:600;margin-top:1.25rem}
+input{display:block;width:100%;height:3.1rem;margin-top:.4rem;padding:0 .9rem;font:inherit;font-weight:400;color:#0a0a0a;background:#fff;border:0;border-radius:.5rem}
+:focus-visible{outline:3px solid #9be8bf;outline-offset:2px}
+button{width:100%;height:3.3rem;margin-top:1.75rem;font:inherit;font-weight:650;color:#fff;background:#2d5e44;border:0;border-radius:.5rem}button:disabled{opacity:.6}
+a{color:#9be8bf}#err{color:#ffb4a8}[hidden]{display:none}
+</style>
 </head>
-<body><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSc_69WrVTU7LJbC6ouUSgS5l8-k41LEm0dQs2Hmhd1puj7b6A/viewform">Open the sign-in form</a></p></body>
+<body><main>
+<img src="/logo/ai-man-jack-white.svg" alt="AI Man Jack" width="1506" height="205" style="width:auto">
+<div id="done" role="status" tabindex="-1" hidden><h1>You're signed in</h1><p>Thanks for coming.</p><p><a href="/en/agent-101/live-01/">Open today's slides</a></p></div>
+<form id="f" method="post" action="/api/signin">
+<h1>Sign in</h1><p>AI for Everyday Life · Dallas, Dec 12</p>
+<label>Name<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>Email<input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" required maxlength="40" autocomplete="tel"></label>
+<label>Company or school<input name="company" required maxlength="150" autocomplete="organization"></label>
+<button>Sign in</button>
+<p id="err" role="alert" hidden>That didn't go through. Try again, or use <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_69WrVTU7LJbC6ouUSgS5l8-k41LEm0dQs2Hmhd1puj7b6A/viewform">this form</a>.</p>
+</form>
+</main>
+<script>
+var f=document.getElementById('f'),b=f.querySelector('button'),err=document.getElementById('err'),done=document.getElementById('done');
+f.addEventListener('submit',function(e){
+  e.preventDefault();if(b.disabled)return;
+  b.disabled=true;b.textContent='Sending...';err.hidden=true;
+  fetch('/api/signin',{method:'POST',body:new URLSearchParams(new FormData(f)),signal:AbortSignal.timeout(15000)})
+    .then(function(r){if(!r.ok)throw 0;f.hidden=true;done.hidden=false;done.focus();scrollTo(0,0);})
+    .catch(function(){err.hidden=false;b.disabled=false;b.textContent='Sign in';});
+});
+</script>
+</body>
 </html>
