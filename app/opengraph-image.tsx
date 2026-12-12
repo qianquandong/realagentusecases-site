@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { LOGO_WHITE } from "@/lib/logo-data";
 
 export const dynamic = "force-static";
 export const alt = "Real Agent Use Cases — How working professionals actually use AI";
@@ -20,9 +21,7 @@ export default function OG() {
           fontFamily: "ui-monospace, SFMono-Regular, monospace",
         }}
       >
-        <div style={{ fontSize: 22, color: "#a3a3a3", letterSpacing: 2 }}>
-          REAL AGENT USE CASES
-        </div>
+        <img src={LOGO_WHITE} alt="" width={338} height={46} />
         <div
           style={{
             display: "flex",
@@ -44,17 +43,6 @@ export default function OG() {
             Weekly podcast + YouTube + written breakdown. Free.
           </div>
         </div>
-        <div
-          style={{
-            position: "absolute",
-            bottom: 80,
-            right: 80,
-            width: 16,
-            height: 16,
-            background: "#2d5e44",
-            borderRadius: 999,
-          }}
-        />
       </div>
     ),
     { ...size },

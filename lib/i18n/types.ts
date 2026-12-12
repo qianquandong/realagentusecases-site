@@ -8,7 +8,7 @@ export interface Dict {
     archive: string;
     events: string;
     news: string;
-    subscribe: string;
+    quote: string;
     languageSwitchAria: string;
   };
   news: {
@@ -18,11 +18,12 @@ export interface Dict {
     tagGuide: string;
     empty: string;
   };
-  // "Train your team" box above the subscribe CTA on news articles → aimanjack.com training pages.
+  // "Train your team" box at the end of every article → aimanjack.com quote and training pages.
   training: {
     eyebrow: string;
     heading: string;
     body: string;
+    cta: string;
     note: string;
     labels: Record<
       "hub" | "workshop" | "sales" | "marketing" | "operations" | "leadership" | "claude" | "chatgpt" | "copilot",
@@ -30,19 +31,9 @@ export interface Dict {
     >;
   };
   post: {
-    ctaHeading: string;
-    ctaBody: string;
-    ctaButton: string;
     notFoundTitle: string;
     notFoundBody: string;
     backHome: string;
-  };
-  email: {
-    placeholder: string;
-    submitting: string;
-    successHeading: string;
-    successBody: string;
-    errorMsg: string;
   };
   home: {
     kicker: string;
@@ -51,7 +42,6 @@ export interface Dict {
     bullets: [string, string, string];
     cta: string;
     finePrint: string;
-    socialProof: (count: number) => string;
     latestPosts: {
       heading: string;
     };
@@ -65,14 +55,8 @@ export interface Dict {
     };
   };
   footer: {
-    copyright: (year: number) => string;
     builtIn: string;
-    nav: {
-      subscribe: string;
-      about: string;
-      archive: string;
-      events: string;
-    };
+    quote: string;
     socialLabels: {
       xiaohongshu: string;
       twitter: string;

@@ -70,13 +70,8 @@
       padding: 0 24px; height: 56px;
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
     }
-    .nav-logo {
-      font-family: var(--mono); font-size: 13px;
-      color: var(--fg); text-decoration: none;
-      letter-spacing: -0.01em; white-space: nowrap;
-      transition: color 0.15s;
-    }
-    .nav-logo:hover { color: var(--brand-h); }
+    .nav-logo { flex-shrink: 0; }
+    .nav-logo img { display: block; height: 22px; width: auto; }
     .nav-links { display: flex; align-items: center; gap: 20px; list-style: none; }
     .nav-links a {
       font-size: 13px; color: var(--muted-fg);
@@ -341,28 +336,11 @@
     .meta-k { font-family: var(--mono); font-size: 11px; color: var(--muted-fg); min-width: 80px; padding-top: 1px; }
     .meta-v { font-size: 14px; color: var(--muted-fg); }
 
+    @media (max-width: 640px) { .xp-period { white-space: normal; } }
+
     /* FINAL CTA */
     .final-cta { max-width: 768px; margin: 0 auto; padding: 72px 24px 96px; text-align: center; }
     .cta-lead { font-size: 15px; color: var(--muted-fg); margin-bottom: 20px; }
-    .sub-form {
-      display: flex; max-width: 400px; margin: 0 auto 12px;
-      border: 1px solid var(--border); border-radius: 8px;
-      overflow: hidden; background: var(--muted);
-    }
-    .sub-input {
-      flex: 1; background: transparent; border: none;
-      padding: 11px 16px; font-size: 14px; font-family: var(--sans);
-      color: var(--fg); outline: none;
-    }
-    .sub-input::placeholder { color: rgba(163,163,163,0.4); }
-    .sub-btn {
-      background: var(--brand); color: #fff; border: none;
-      padding: 11px 18px; font-size: 13px; font-weight: 500;
-      font-family: var(--sans); cursor: pointer; white-space: nowrap;
-      transition: background 0.15s;
-    }
-    .sub-btn:hover { background: var(--brand-h); }
-    .sub-note { font-family: var(--mono); font-size: 11px; color: rgba(163,163,163,0.35); letter-spacing: 0.02em; }
 
     /* FOOTER */
     footer { border-top: 1px solid var(--border); padding: 28px 24px; }
@@ -443,7 +421,7 @@
 
 <header>
   <div class="nav">
-    <a class="nav-logo" href="https://realagentusecases.com">Real Agent Use Cases</a>
+    <a href="https://aimanjack.com/zh/" class="nav-logo" aria-label="AI Man Jack"><img src="/logo/ai-man-jack-white.svg" alt="" width="1506" height="205"></a>
     <ul class="nav-links">
       <li><a href="#xp">经历</a></li>
       <li><a href="#builds">作品</a></li>
@@ -728,7 +706,7 @@
 
 <div class="divider"><hr /></div>
 
-<div class="final-cta" id="subscribe">
+<div class="final-cta" id="contact">
   <p class="cta-lead">如果你在找能进业务现场、也能把系统交付出来的 AI FDE，欢迎聊聊。</p>
   <div class="hero-cta" style="justify-content:center;">
     <a href="mailto:jack@aimanjack.com?subject=AI%20FDE%20conversation" class="btn btn-primary">发邮件给 Jack →</a>

@@ -4,7 +4,7 @@
 // Filename convention (lib/content.ts parser): `{slug}-{en|zh}.mdx`.
 //
 // SEO auto-articles are written to content/news/ (the "news" content stream),
-// kept separate from hand-written newsletter issues in content/posts/.
+// kept separate from hand-written interview issues in content/posts/.
 
 import { writeFile, readdir } from "node:fs/promises";
 import path from "node:path";

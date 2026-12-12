@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getDict } from "@/lib/i18n";
-import { SITE_CONFIG, type Locale } from "@/lib/config";
+import { SITE_CONFIG, quoteUrl, type Locale } from "@/lib/config";
 import {
   GithubIcon,
   LinkedinIcon,
@@ -26,13 +26,23 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="border-t border-(--color-border) mt-24">
       <div className="mx-auto max-w-6xl px-6 py-10 grid gap-8 md:grid-cols-3 md:items-center">
         <p className="text-sm text-(--color-muted-foreground) text-center md:text-left">
-          {t.footer.copyright(year)} · {t.footer.builtIn}
+          © {year}{" "}
+          <Link href={`/${locale}/`} className="hover:text-(--color-brand) transition-colors">
+            {SITE_CONFIG.name}
+          </Link>{" "}
+          · {t.footer.builtIn}
         </p>
 
-        <nav className="flex justify-center gap-5">
-          <Link href={`/${locale}/#subscribe`} className={navLink}>
-            {t.footer.nav.subscribe}
+        <nav className="flex flex-wrap justify-center gap-x-5 gap-y-3">
+          <Link href={locale === "zh" ? "/agent-101/" : "/en/agent-101/"} className={navLink}>
+            Agent 101
           </Link>
+          <Link href={locale === "zh" ? "/zh/jack.html" : "/jack.html"} className={navLink}>
+            Jack
+          </Link>
+          <a href={quoteUrl(locale, "footer")} className={navLink}>
+            {t.footer.quote}
+          </a>
         </nav>
 
         <div className="flex justify-center md:justify-end gap-4">

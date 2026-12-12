@@ -42,7 +42,9 @@
     max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; height: 3.5rem;
     display: flex; align-items: center; justify-content: space-between;
   }
-  .brand-link { font-family: var(--mono); font-size: .8125rem; }
+  .brand-link { flex-shrink: 0; }
+  .brand-link img { display: block; height: 15px; width: auto; }
+  @media (min-width: 640px) { .brand-link img { height: 22px; } }
   .nav-right { display: flex; gap: 1.25rem; align-items: center; }
   .nav-link { font-family: var(--mono); font-size: .8125rem; color: var(--muted-fg); }
   .btn {
@@ -97,11 +99,11 @@
 
 <nav class="topnav">
   <div class="nav-inner">
-    <a class="brand-link" href="/">realagentusecases.com</a>
+    <a href="https://aimanjack.com/zh/" class="brand-link" aria-label="AI Man Jack"><img src="/logo/ai-man-jack-white.svg" alt="" width="1506" height="205"></a>
     <div class="nav-right">
       <a class="nav-link" href="/agent-101/03-ai-tools-workflows/">工作流</a>
       <a class="nav-link" href="https://github.com/qianquandong/real-agent-workflows" rel="noopener" target="_blank">GitHub</a>
-      <a class="btn" href="https://realagentusecases.com">Subscribe</a>
+      <a class="btn" href="https://aimanjack.com/zh/contact/quote/?utm_source=realagentusecases&amp;utm_medium=referral&amp;utm_campaign=get_quote&amp;utm_content=follow-nav">获取报价</a>
     </div>
   </div>
 </nav>

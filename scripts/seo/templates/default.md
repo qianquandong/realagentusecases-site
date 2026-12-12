@@ -86,7 +86,7 @@ top. The FAQ answers must also stand alone. Keep claims clear, specific, and cit
 ## Related Workflows
 [Internal links to related Real Agent Use Cases articles, with descriptive anchor text.]
 
-[Closing CTA: one real AI agent a week, straight to your inbox. Free, no upsell.]
+[Closing CTA: the training quote line from CLAUDE.md, content rule 7. Never a subscribe prompt.]
 ```
 
 Notes:

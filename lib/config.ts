@@ -4,15 +4,6 @@ export const SITE_CONFIG = {
   domain: "realagentusecases.com",
   defaultLocale: "en" as const,
   locales: ["en", "zh"] as const,
-  // Substack publication base URL — works for both <sub>.substack.com
-  // and custom domains (e.g. newsletter.realagentusecases.com).
-  // Form posts to <url>/api/v1/free; on failure (CORS / 4xx / network),
-  // falls back to redirecting to <url>/subscribe with email prefilled.
-  // No trailing slash.
-  // Default to the live publication: the production build had no env var set, so every form
-  // fell back to /subscribe (a redirect home) and the email was dropped (found 2026-10-17).
-  substackUrl: process.env.NEXT_PUBLIC_SUBSTACK_URL || "https://newsletter.realagentusecases.com",
-  subscriberCount: 0,
   social: {
     xiaohongshu: "",
     twitter: "https://x.com/AIManJack_",
@@ -24,3 +15,11 @@ export const SITE_CONFIG = {
 } as const;
 
 export type Locale = (typeof SITE_CONFIG.locales)[number];
+
+/** Training quote page on aimanjack.com, in the reader's language and tagged with where they clicked. */
+export function quoteUrl(locale: Locale, placement: string): string {
+  return (
+    `https://aimanjack.com${locale === "zh" ? "/zh" : ""}/contact/quote/` +
+    `?utm_source=realagentusecases&utm_medium=referral&utm_campaign=get_quote&utm_content=${encodeURIComponent(placement)}`
+  );
+}

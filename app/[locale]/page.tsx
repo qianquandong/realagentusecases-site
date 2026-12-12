@@ -3,8 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getDict, type Dict } from "@/lib/i18n";
 import { SITE_CONFIG, type Locale } from "@/lib/config";
-import { SubscribeForm } from "@/components/subscribe-form";
-import { SubscribeButton } from "@/components/subscribe-button";
+import { QuoteButton } from "@/components/quote-button";
 import { LatestPosts } from "@/components/latest-posts";
 
 export async function generateMetadata({
@@ -47,13 +46,13 @@ export default async function HomePage({
 
   return (
     <>
-      <Hero dict={dict} />
+      <Hero dict={dict} locale={typed} />
       <Featured locale={typed} />
       <LatestPosts locale={typed} />
       <Divider />
       <About dict={dict} locale={typed} />
       <Divider />
-      <FinalCta dict={dict} />
+      <FinalCta dict={dict} locale={typed} />
     </>
   );
 }
@@ -154,7 +153,7 @@ function Featured({ locale }: { locale: Locale }) {
   );
 }
 
-function Hero({ dict }: { dict: Dict }) {
+function Hero({ dict, locale }: { dict: Dict; locale: Locale }) {
   const t = dict.home;
   return (
     <section className="mx-auto max-w-3xl px-6 pt-16 pb-28 sm:pt-24 sm:pb-36 text-center">
@@ -182,22 +181,12 @@ function Hero({ dict }: { dict: Dict }) {
         ))}
       </ul>
 
-      <div className="mt-8 scroll-mt-24" id="subscribe">
-        <SubscribeForm
-          size="lg"
-          cta={t.cta.replace(/\s*→\s*$/, "")}
-          placeholder={dict.email.placeholder}
-          submitting={dict.email.submitting}
-          finePrint={t.finePrint}
-          successHeading={dict.email.successHeading}
-          successBody={dict.email.successBody}
-          errorMsg={dict.email.errorMsg}
-        />
+      <div className="mt-9">
+        <QuoteButton locale={locale} placement="home-hero">
+          {t.cta}
+        </QuoteButton>
       </div>
-
-      <p className="mt-10 font-mono text-[11px] uppercase tracking-[0.18em] text-(--color-muted-foreground)/70">
-        {t.socialProof(SITE_CONFIG.subscriberCount)}
-      </p>
+      <p className="mt-4 text-sm text-(--color-muted-foreground) text-balance">{t.finePrint}</p>
     </section>
   );
 }
@@ -229,18 +218,16 @@ function About({ dict, locale }: { dict: Dict; locale: Locale }) {
   );
 }
 
-function FinalCta({ dict }: { dict: Dict }) {
+function FinalCta({ dict, locale }: { dict: Dict; locale: Locale }) {
   const t = dict.home;
-  // Don't repeat the email field — that reads as redundant on a short page.
-  // Repeat the promise + send the visitor back to the hero form anchor.
   return (
     <section className="mx-auto max-w-3xl px-6 py-24 sm:py-28 text-center">
       <p className="text-2xl sm:text-3xl font-semibold tracking-tight text-balance mb-8">
         {t.finalCta.lead}
       </p>
-      <SubscribeButton size="lg" href="#subscribe">
+      <QuoteButton locale={locale} placement="home-bottom">
         {t.finalCta.cta}
-      </SubscribeButton>
+      </QuoteButton>
     </section>
   );
 }

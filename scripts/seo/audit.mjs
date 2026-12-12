@@ -5,6 +5,7 @@
 //   - weak title / meta (length + presence vs seo.config.json thresholds)
 //   - image alt text    (images with empty alt in the MDX body)
 //   - internal links    (count of in-site links vs the configured minimum)
+//   - sign-up prompts   (the site has no newsletter; articles end with the quote line)
 //
 // Usage:
 //   node scripts/seo/audit.mjs           # human-readable report
@@ -114,6 +115,15 @@ async function auditFile(type, dir, filename, cfg) {
       level: "warn",
       code: "internal-links-low",
       msg: `${links} internal link(s); target at least ${minLinks}`,
+    });
+  }
+
+  // No newsletter: link text asking to subscribe, or an "in your inbox" promise
+  if (/\[(?:Subscribe|免费订阅|订阅)[^\]]*\]\(|straight to your inbox|(?:直接发到|直接送到|直达)你的?邮箱/i.test(content)) {
+    issues.push({
+      level: "error",
+      code: "subscribe-prompt",
+      msg: "asks readers to subscribe; use the training quote line instead (CLAUDE.md, content rule 7)",
     });
   }
 

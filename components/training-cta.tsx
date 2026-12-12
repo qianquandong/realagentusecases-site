@@ -1,10 +1,11 @@
 import { getDict } from "@/lib/i18n";
 import type { Dict } from "@/lib/i18n";
 import type { Locale } from "@/lib/config";
+import { QuoteButton } from "./quote-button";
 
-// "Train your team" box on news articles (2026-10-17). The site's readers include the people who
-// buy team training; this sends them to the matching page on aimanjack.com (Jack's training business),
-// tagged with UTM so the referral shows up in aimanjack's analytics.
+// "Train your team" box at the end of every article. The site's readers include the people who
+// buy team training; the button asks for a quote and the link opens the matching training page on aimanjack.com,
+// both tagged with UTM so the referral shows up in aimanjack's analytics.
 type Target = keyof Dict["training"]["labels"];
 
 const PATHS: Record<Target, string> = {
@@ -49,12 +50,15 @@ export function TrainingCta({ locale, slug }: { locale: Locale; slug: string }) 
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-(--color-muted-foreground)">{t.eyebrow}</p>
       <p className="mt-3 text-xl sm:text-2xl font-semibold tracking-tight">{t.heading}</p>
       <p className="mt-3 text-(--color-muted-foreground)">{t.body}</p>
-      <p className="mt-5">
-        <a href={href} rel="noopener" className="font-medium text-(--color-brand) underline underline-offset-4">
-          {t.labels[target]} →
+      <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <QuoteButton locale={locale} placement={slug}>
+          {t.cta}
+        </QuoteButton>
+        <a href={href} rel="noopener" className="text-sm underline underline-offset-4 hover:text-(--color-brand) transition-colors">
+          {t.labels[target]}
         </a>
-        <span className="ml-2 text-sm text-(--color-muted-foreground)">{t.note}</span>
-      </p>
+      </div>
+      <p className="mt-4 text-sm text-(--color-muted-foreground)">{t.note}</p>
     </aside>
   );
 }

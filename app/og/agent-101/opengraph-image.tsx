@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { LOGO_WHITE } from "@/lib/logo-data";
 
 export const dynamic = "force-static";
 export const alt =
@@ -96,14 +97,7 @@ export default function OG() {
           }}
         >
           <div>REALAGENTUSECASES.COM / AGENT-101</div>
-          <div
-            style={{
-              width: 16,
-              height: 16,
-              background: "#2d5e44",
-              borderRadius: 999,
-            }}
-          />
+          <img src={LOGO_WHITE} alt="" width={265} height={36} />
         </div>
       </div>
     ),

@@ -60,7 +60,8 @@ rules) before doing anything. Pushing to main auto-deploys via Cloudflare.
      "Research shows"/"Data shows"/"Studies show" without a specific linked source are
      banned) → a "## FAQ" section with 3–5 entries formatted as **Question?** bold line
      followed by the answer paragraph (this exact format auto-generates FAQPage schema) → a
-     natural closing subscribe nudge.
+     closing training quote line (exact EN/ZH wording in CLAUDE.md, content rule 7).
+     Never a subscribe or newsletter prompt.
    - ≥2 internal links in the body (e.g. /en/posts/2026-05-13-gmail-ai-agent/, existing
      /en/news/ articles, /en/agent-101/). ZH version mirrors EN content with /zh/ internal
      links.

@@ -7,7 +7,7 @@ import type { Locale } from "@/lib/config";
 // Show LatestPosts whenever there's at least one post.
 // (Previously held until 3 posts existed to avoid a thin section. Now that
 // Issue #001 is real, surface it from the homepage so visitors have a path
-// in beyond the form.)
+// in.)
 const MIN_POSTS_TO_SHOW = 1;
 
 export async function LatestPosts({ locale }: { locale: Locale }) {

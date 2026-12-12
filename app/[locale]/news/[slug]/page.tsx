@@ -5,7 +5,6 @@ import { getParamsByType, getPost } from "@/lib/content";
 import { getDict } from "@/lib/i18n";
 import { SITE_CONFIG, type Locale } from "@/lib/config";
 import { formatContentDate } from "@/lib/date";
-import { PostCta } from "@/components/post-cta";
 import { TrainingCta } from "@/components/training-cta";
 import { YouTube } from "@/components/mdx/youtube";
 import { JsonLd } from "@/components/json-ld";
@@ -119,7 +118,6 @@ export default async function NewsArticlePage({
       </div>
 
       <TrainingCta locale={typed} slug={slug} />
-      <PostCta locale={typed} />
       </article>
     </>
   );

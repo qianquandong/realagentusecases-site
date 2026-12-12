@@ -51,7 +51,7 @@ function organizationSchema() {
     url: SITE_URL,
     founder: { "@id": PERSON_ID },
     description:
-      "A weekly newsletter, podcast, and YouTube series documenting the AI agents working professionals actually run at work.",
+      "A weekly article, podcast, and YouTube series documenting the AI agents working professionals actually run at work.",
   };
 }
 

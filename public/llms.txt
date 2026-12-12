@@ -6,7 +6,7 @@ Real Agent Use Cases documents real, verified AI agent builds — not demos or h
 
 ## Core pages
 
-- [Home](https://realagentusecases.com/en/): What the series is and how to subscribe
+- [Home](https://realagentusecases.com/en/): What the series is, and how to get AI training for your team
 - [News & guides](https://realagentusecases.com/en/news/): All published interviews and guides, newest first
 
 ## Interviews

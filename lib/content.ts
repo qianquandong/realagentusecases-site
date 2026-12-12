@@ -5,7 +5,7 @@ import readingTime from "reading-time";
 import { SITE_CONFIG, type Locale } from "@/lib/config";
 
 // Two content streams, both rendered through the unified /news hub:
-//   - "issue": hand-written newsletter issues          -> content/posts  -> /[locale]/posts/[slug]
+//   - "issue": hand-written interview issues          -> content/posts  -> /[locale]/posts/[slug]
 //   - "news":  SEO auto-articles (pipeline-generated)   -> content/news   -> /[locale]/news/[slug]
 export type ContentType = "issue" | "news";
 
@@ -98,7 +98,7 @@ export async function getContentByType(
   return (await readType(type, locale)).sort(byDateDesc);
 }
 
-/** Newsletter issues only (content/posts). Back-compat alias. */
+/** Interview issues only (content/posts). Back-compat alias. */
 export async function getAllPosts(locale: Locale): Promise<PostMeta[]> {
   return getContentByType("issue", locale);
 }

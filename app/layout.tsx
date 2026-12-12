@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     : undefined,
 };
 
-const easterEgg = `console.log("%cCurious what powers this site? It's just Next.js + my caffeine.\\nSubscribe so Jack can buy more coffee.", "color:#5fa37c;font-family:ui-monospace,monospace;font-size:12px;line-height:1.6");`;
+const easterEgg = `console.log("%cCurious what powers this site? It's just Next.js + my caffeine.", "color:#5fa37c;font-family:ui-monospace,monospace;font-size:12px;line-height:1.6");`;
 
 const CF_BEACON_TOKEN = "6a6720f6d4944e7784106922f925670d";
 
