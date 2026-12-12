@@ -1,11 +1,12 @@
+import Link from "next/link";
 import type { Locale } from "@/lib/config";
 
-/** AI Man Jack wordmark, top left on every page. Links to Jack's main site. */
+/** AI Man Jack wordmark, top left on every page. Links to this site's home page. */
 export function Logo({ locale }: { locale: Locale }) {
   return (
-    <a
-      href={`https://aimanjack.com${locale === "zh" ? "/zh" : ""}/`}
-      aria-label="AI Man Jack"
+    <Link
+      href={`/${locale}/`}
+      aria-label={locale === "zh" ? "AI Man Jack 首页" : "AI Man Jack home"}
       className="shrink-0"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -16,6 +17,6 @@ export function Logo({ locale }: { locale: Locale }) {
         height={205}
         className="block h-[15px] w-auto sm:h-[22px]"
       />
-    </a>
+    </Link>
   );
 }

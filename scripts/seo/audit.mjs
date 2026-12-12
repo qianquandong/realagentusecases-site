@@ -48,9 +48,9 @@ function imagesWithoutAlt(body) {
   return out;
 }
 
-// In-site links: [text](/en/...) or [text](/zh/...).
+// In-site links: [text](/en/...) or [text](/zh/...). The closing quote link is on every article, so it doesn't count.
 function internalLinkCount(body) {
-  const re = /\]\((\/(?:en|zh)\/[^)]*)\)/g;
+  const re = /\]\((\/(?:en|zh)\/(?!quote\/)[^)]*)\)/g;
   let count = 0;
   while (re.exec(body) !== null) count++;
   return count;
@@ -124,6 +124,14 @@ async function auditFile(type, dir, filename, cfg) {
       level: "error",
       code: "subscribe-prompt",
       msg: "asks readers to subscribe; use the training quote line instead (CLAUDE.md, content rule 7)",
+    });
+  }
+
+  if (/aimanjack\.com\/(?:zh\/)?contact\/quote/.test(content)) {
+    issues.push({
+      level: "error",
+      code: "quote-offsite",
+      msg: `quote link leaves the site; use /${parsed.locale}/quote/ (CLAUDE.md, content rule 7)`,
     });
   }
 

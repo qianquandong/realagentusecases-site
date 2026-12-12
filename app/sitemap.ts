@@ -39,6 +39,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 0.9,
     });
+    urls.push({
+      url: `${baseUrl}/${locale}/quote/`,
+      lastModified: new Date("2026-12-11"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    });
 
     for (const item of items) {
       urls.push({

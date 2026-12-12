@@ -8,6 +8,7 @@ Real Agent Use Cases documents real, verified AI agent builds — not demos or h
 
 - [Home](https://realagentusecases.com/en/): What the series is, and how to get AI training for your team
 - [News & guides](https://realagentusecases.com/en/news/): All published interviews and guides, newest first
+- [Get an AI training quote](https://realagentusecases.com/en/quote/): Request a written scope and price for hands-on AI training for a team, in Dallas–Fort Worth or online
 
 ## Interviews
 

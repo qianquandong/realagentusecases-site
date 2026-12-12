@@ -18,7 +18,38 @@ export interface Dict {
     tagGuide: string;
     empty: string;
   };
-  // "Train your team" box at the end of every article → aimanjack.com quote and training pages.
+  quote: {
+    metaTitle: string;
+    metaDescription: string;
+    heading: string;
+    intro: string;
+    fields: {
+      name: string;
+      email: string;
+      company: string;
+      people: string;
+      format: string;
+      location: string;
+      work: string;
+      workHint: string;
+      timing: string;
+    };
+    choose: string;
+    formats: string[];
+    locations: string[];
+    timings: string[];
+    privacy: string;
+    submit: string;
+    sending: string;
+    /** Followed by the contact email address. */
+    error: string;
+    doneHeading: string;
+    doneBody: string;
+    doneBack: string;
+    nextHeading: string;
+    nextSteps: string[];
+  };
+  // "Train your team" box at the end of every article → the quote page and aimanjack.com training pages.
   training: {
     eyebrow: string;
     heading: string;

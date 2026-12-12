@@ -119,7 +119,7 @@ Hero / About / final CTA copy lives in `lib/i18n/en.ts` and `lib/i18n/zh.ts`. Ch
 This site is a **static export** (`output: 'export'` in next.config.ts) plus a single **Cloudflare Worker** at `worker/index.ts` (declared in `wrangler.jsonc`):
 
 - `/` — Worker reads `Accept-Language` + `NEXT_LOCALE` cookie → 302 to `/en/` or `/zh/`
-- `/subscribe` — legacy URL, 302 to the training quote page on aimanjack.com
+- `/subscribe` — legacy URL, 302 to the training quote page (`/quote` does the same)
 - Everything else — falls through to the static asset binding (`out/` directory)
 
 ### One-time setup
@@ -148,11 +148,11 @@ This site is a **static export** (`output: 'export'` in next.config.ts) plus a s
 
 ### Verify after deploy
 
-- `curl -I https://realagentusecases.com/subscribe` → `302` + `Location: https://aimanjack.com/contact/quote/…` (or `/zh/`)
+- `curl -I https://realagentusecases.com/subscribe` → `302` + `Location: https://realagentusecases.com/en/quote/` (or `/zh/`)
 - `https://realagentusecases.com/sitemap.xml` lists every page
 - `https://realagentusecases.com/opengraph-image` returns a PNG
 - Hit `/` from a Chinese-locale browser → redirects to `/zh/`; from English → `/en/`
-- Click "Get a quote" → the aimanjack.com quote page opens
+- Click "Get a quote" → this site's quote form opens. Requests are emailed to Jack by Formspree (`QUOTE_FORM_URL` in `lib/config.ts`, 50 a month on the free plan)
 - Open in iPhone Safari, Android Chrome, desktop Chrome
 
 ### Future deploys

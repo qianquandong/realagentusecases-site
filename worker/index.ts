@@ -1,7 +1,7 @@
 // Cloudflare Workers entry point.
 // Two dynamic routes; everything else falls through to static assets.
 //   /            → 302 to /en/ or /zh/ (Accept-Language + cookie)
-//   /subscribe   → 302 to the training quote page on aimanjack.com
+//   /subscribe   → 302 to the training quote page (/quote does the same)
 //                 (legacy URL preserved for old social bios)
 
 // Upgrade http→https in redirects (keep localhost for wrangler dev).
@@ -174,12 +174,9 @@ export default {
       });
     }
 
-    if (path === "/subscribe" || path === "/subscribe/") {
+    if (/^\/(?:subscribe|quote)\/?$/.test(path)) {
       const locale = resolveLocale(request);
-      return Response.redirect(
-        `https://aimanjack.com${locale === "zh" ? "/zh" : ""}/contact/quote/?utm_source=realagentusecases&utm_medium=referral&utm_campaign=get_quote&utm_content=subscribe-url`,
-        302,
-      );
+      return Response.redirect(`${secureOrigin(url)}/${locale}/quote/`, 302);
     }
 
     if (path === "/") {

@@ -1,6 +1,6 @@
 # CLAUDE.md — realagentusecases-site
 
-Funnel site for **Real Agent Use Cases** (Jack Qian's weekly interview series about AI agents professionals actually run). Single purpose: turn visitors into AI training quote requests on aimanjack.com. There is no newsletter sign-up anywhere on the site (dropped 2026-12-11). Full SOP: `docs/WORKFLOW.md`.
+Funnel site for **Real Agent Use Cases** (Jack Qian's weekly interview series about AI agents professionals actually run). Single purpose: turn visitors into AI training quote requests through the site's own form (`/en/quote/`, `/zh/quote/`; the logo goes to this site's home, not aimanjack.com). Requests go to Formspree (`QUOTE_FORM_URL` in `lib/config.ts`), which emails Jack. There is no newsletter sign-up anywhere on the site (dropped 2026-12-11). Full SOP: `docs/WORKFLOW.md`.
 
 ## Commands
 
@@ -29,7 +29,7 @@ These encode the site's "expert filter". A violation is a bug, not a style choic
 4. **Internal links:** every article body has ≥2 links to other pages on this site, and at least one existing page must link TO the new article (no orphans).
 5. **Bilingual pairs:** never publish an EN article without its ZH pair (or vice versa) — hreflang asserts both exist.
 6. **Cadence cap:** max 1 new article pair per day, published ONLY by the scheduled job `daily-seo-geo-realagentusecases` after all gates pass. Research comes first: gather 3+ real, linkable sources before writing; if the day's topic can't be honestly supported, SKIP the day and say so. Manual bulk generation stays banned. Circuit-breakers in `docs/WORKFLOW.md` §8.
-7. **One call to action: the training quote.** Never ask readers to subscribe or offer a newsletter. End each article with the quote line, with the article slug as `utm_content` (`audit.mjs` fails on a sign-up prompt):
-   - EN: `Want your team running workflows like this? [Get an AI training quote](https://aimanjack.com/contact/quote/?utm_source=realagentusecases&utm_medium=referral&utm_campaign=get_quote&utm_content=<slug>).`
-   - ZH: `想让你的团队也跑起这样的工作流？[获取 AI 培训报价](https://aimanjack.com/zh/contact/quote/?utm_source=realagentusecases&utm_medium=referral&utm_campaign=get_quote&utm_content=<slug>)。`
+7. **One call to action: the training quote.** Never ask readers to subscribe or offer a newsletter. End each article with the quote line (`audit.mjs` fails on a sign-up prompt, or a quote link to aimanjack.com; the quote link does not count toward rule 4):
+   - EN: `Want your team running workflows like this? [Get an AI training quote](/en/quote/).`
+   - ZH: `想让你的团队也跑起这样的工作流？[获取 AI 培训报价](/zh/quote/)。`
 8. **Pre-commit gate:** `node scripts/seo/audit.mjs` clean + `pnpm build` green. New evergreen pages get added to `public/llms.txt`. Used keywords get marked `used` in the feed.

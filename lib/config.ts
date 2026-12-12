@@ -16,10 +16,13 @@ export const SITE_CONFIG = {
 
 export type Locale = (typeof SITE_CONFIG.locales)[number];
 
-/** Training quote page on aimanjack.com, in the reader's language and tagged with where they clicked. */
-export function quoteUrl(locale: Locale, placement: string): string {
-  return (
-    `https://aimanjack.com${locale === "zh" ? "/zh" : ""}/contact/quote/` +
-    `?utm_source=realagentusecases&utm_medium=referral&utm_campaign=get_quote&utm_content=${encodeURIComponent(placement)}`
-  );
+/** The site's own training quote page. */
+export function quoteUrl(locale: Locale): string {
+  return `/${locale}/quote/`;
 }
+
+/** Receives quote requests and emails them to Jack (Formspree, free plan: 50 a month). */
+export const QUOTE_FORM_URL = "https://formspree.io/f/xkoypjdo";
+
+/** Shown when a request can't be sent. */
+export const CONTACT_EMAIL = "jack@aimanjack.com";

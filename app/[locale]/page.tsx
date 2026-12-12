@@ -182,7 +182,7 @@ function Hero({ dict, locale }: { dict: Dict; locale: Locale }) {
       </ul>
 
       <div className="mt-9">
-        <QuoteButton locale={locale} placement="home-hero">
+        <QuoteButton locale={locale}>
           {t.cta}
         </QuoteButton>
       </div>
@@ -225,7 +225,7 @@ function FinalCta({ dict, locale }: { dict: Dict; locale: Locale }) {
       <p className="text-2xl sm:text-3xl font-semibold tracking-tight text-balance mb-8">
         {t.finalCta.lead}
       </p>
-      <QuoteButton locale={locale} placement="home-bottom">
+      <QuoteButton locale={locale}>
         {t.finalCta.cta}
       </QuoteButton>
     </section>

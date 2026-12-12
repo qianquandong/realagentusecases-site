@@ -33,7 +33,7 @@ export function Header({ locale }: { locale: Locale }) {
             Jack
           </Link>
           <LanguageSwitch locale={locale} />
-          <QuoteButton locale={locale} placement="header" size="sm">
+          <QuoteButton locale={locale} size="sm">
             {t.header.quote}
           </QuoteButton>
         </nav>

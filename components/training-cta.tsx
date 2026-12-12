@@ -4,8 +4,8 @@ import type { Locale } from "@/lib/config";
 import { QuoteButton } from "./quote-button";
 
 // "Train your team" box at the end of every article. The site's readers include the people who
-// buy team training; the button asks for a quote and the link opens the matching training page on aimanjack.com,
-// both tagged with UTM so the referral shows up in aimanjack's analytics.
+// buy team training; the button opens this site's quote page and the link opens the matching training page on
+// aimanjack.com, tagged with UTM so the referral shows up in aimanjack's analytics.
 type Target = keyof Dict["training"]["labels"];
 
 const PATHS: Record<Target, string> = {
@@ -51,7 +51,7 @@ export function TrainingCta({ locale, slug }: { locale: Locale; slug: string }) 
       <p className="mt-3 text-xl sm:text-2xl font-semibold tracking-tight">{t.heading}</p>
       <p className="mt-3 text-(--color-muted-foreground)">{t.body}</p>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
-        <QuoteButton locale={locale} placement={slug}>
+        <QuoteButton locale={locale}>
           {t.cta}
         </QuoteButton>
         <a href={href} rel="noopener" className="text-sm underline underline-offset-4 hover:text-(--color-brand) transition-colors">

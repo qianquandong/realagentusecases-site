@@ -40,7 +40,7 @@ export function Footer({ locale }: { locale: Locale }) {
           <Link href={locale === "zh" ? "/zh/jack.html" : "/jack.html"} className={navLink}>
             Jack
           </Link>
-          <a href={quoteUrl(locale, "footer")} className={navLink}>
+          <a href={quoteUrl(locale)} className={navLink}>
             {t.footer.quote}
           </a>
         </nav>
