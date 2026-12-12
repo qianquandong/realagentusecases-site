@@ -66,7 +66,7 @@ h1 em{font-style:normal;color:var(--mint)}
 .plan{display:grid;gap:2.5rem;margin-top:1.75rem}.ph{display:flex;justify-content:space-between;font-size:1.15rem;padding-bottom:.6rem;border-bottom:2px solid var(--mint)}
 .plan ol{counter-reset:n}.plan li{padding:.8rem 0 .8rem 2.2rem;border-bottom:1px solid var(--line);position:relative}
 .plan ol[start="5"]{counter-reset:n 4}.plan li::before{counter-increment:n;content:counter(n);position:absolute;left:0;color:var(--mint);font-weight:700;font-size:1.2rem;line-height:1.35}
-.plan a{display:block;text-decoration:none;font-size:1.15rem;font-weight:550;line-height:1.35}.plan a:hover{text-decoration:underline}
+.plan .base li{padding-left:0}.plan .base li::before{content:none}.plan a{display:block;text-decoration:none;font-size:1.15rem;font-weight:550;line-height:1.35}.plan a:hover{text-decoration:underline}
 .plan a.g{display:inline-block;background:var(--brand);border-radius:.3rem;font-size:.95rem;font-weight:450;padding:.15rem .55rem;margin-top:.4rem}
 .sw{display:inline-block;width:1em;height:1em;border-radius:.2em;border:1px solid #66726b;vertical-align:-.12em;margin-right:.5em}.sw.gr{background:var(--brand);margin-left:1.2em}
 .steps{counter-reset:n;display:grid;gap:.75rem;margin-top:2rem}.steps li{counter-increment:n;font-size:1.25rem;font-weight:600;line-height:1.25;display:flex;gap:1rem;align-items:center}
@@ -150,7 +150,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 #connect .pic{min-height:10rem;margin:0 0 1rem}#connect .key,#local .key{margin-top:1.75rem}#connect .src,#local .src{margin-top:.9rem}
 .flow .fl{min-height:0}.flow .n{font-size:1.2rem;padding:.5rem .9rem}.flow .fl .n+.n{margin-top:.9rem}.flow .fl .n+.n::before{top:-.95rem;height:.9rem}.leg{margin-top:1.5rem}
 #local .duo{margin-top:2rem}#local .pic{min-height:7.5rem;margin:.75rem 0}#local .duo>div>p{font-size:1.3rem}#local .cap{color:#fff}
-#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}.qh .num{font-size:6rem;margin:0}.ab{grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:1.5rem}.ab .card{font-size:1.45rem;line-height:1.45}.reveal{font-size:1.35rem;margin-top:2rem}#s1 .key{margin-top:1.5rem}#s1 .card{padding:1.5rem 2rem}#s1 .card h3{margin-bottom:.5rem}#s1 .ab{margin-top:1rem}#s1 .qh .num{font-size:5rem}.card .mini{font-size:1.4rem;line-height:1.5}.card .mini li{padding-left:2.4rem}.card .mini li+li{margin-top:1.2rem}.card .cap{font-size:1.1rem;margin-top:1.6rem}#my-style .card pre{font-size:1.25rem}#p9 ul{margin-bottom:1.5rem}#discuss h2{max-width:56rem}#discuss .big3{margin-top:2.25rem}#discuss .key{margin-top:2rem}#discuss .open{margin-top:1.25rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
+#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}.qh .num{font-size:6rem;margin:0}.ab{grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:1.5rem}.ab .card{font-size:1.45rem;line-height:1.45}.reveal{font-size:1.35rem;margin-top:2rem}#s1 .key{margin-top:1.5rem}#s1 .card{padding:1.5rem 2rem}#s1 .card h3{margin-bottom:.5rem}#s1 .ab{margin-top:1rem}#s1 .qh .num{font-size:5rem}.card .mini{font-size:1.4rem;line-height:1.5}.card .mini li{padding-left:2.4rem}.card .mini li+li{margin-top:1.2rem}.card .cap{font-size:1.1rem;margin-top:1.6rem}#my-style .card pre{font-size:1.25rem}.plan{grid-template-columns:.85fr 1fr 1.1fr;gap:3rem}.ph{font-size:1.4rem}.plan a{font-size:1.4rem}.plan li{padding:.85rem 0 .85rem 2.4rem}.plan li::before{font-size:1.6rem}.plan .base li{padding:.62rem 0}.plan .base a{font-size:1.3rem}.plan a.g{font-size:1.05rem}#p9 ul{margin-bottom:1.5rem}#discuss h2{max-width:56rem}#discuss .big3{margin-top:2.25rem}#discuss .key{margin-top:2rem}#discuss .open{margin-top:1.25rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
 .dbody,.dbody pre{font-size:1.25rem}.dbar{font-size:1.4rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -178,8 +178,9 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <section class="slide" id="plan"><div class="in">
 <h2>Today</h2>
 <div class="plan">
-<div><p class="ph"><strong>Part 1: Beginner</strong><span>1:40</span></p><ol start="1"><li><a href="#s1">Write emails that sound like you</a><a class="g" href="#skill">Install a skill</a> <a class="g" href="#reverse">Reverse prompting</a></li><li><a href="#s2">Read long documents and contracts</a><a class="g" href="#token">What is a token?</a></li><li><a href="#s3">Compare two options and decide</a><a class="g" href="#index">Which AI is smartest?</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a><a class="g" href="#agent">Chatbot or agent?</a></li></ol></div>
-<div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a><a class="g" href="#voice">Talk, don't type</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a> <a class="g" href="#local">Cloud or local?</a></li></ol></div>
+<div><p class="ph"><strong>First: the basics</strong><span>1:30</span></p><ul class="base"><li><a href="#welcome">What AI is like</a></li><li><a href="#index">Which AI is smartest?</a></li><li><a href="#agent">Chatbot or agent?</a></li><li><a href="#token">What is a token?</a></li><li><a href="#local">Cloud or local?</a></li><li><a href="#never">What never to paste</a></li><li><a href="#voice">Talk, don't type</a></li><li><a href="#reverse">Let AI ask you</a></li></ul></div>
+<div><p class="ph"><strong>Part 1: Beginner</strong><span>1:50</span></p><ol start="1"><li><a href="#s1">Write emails that sound like you</a><a class="g" href="#skill">Install a skill</a></li><li><a href="#s2">Read long documents and contracts</a></li><li><a href="#s3">Compare two options and decide</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a></li></ol></div>
+<div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a></li></ol></div>
 </div>
 <p class="foot"><span class="sw k"></span>Black slides: you practice <span class="sw gr"></span>Green slides: a new idea in plain English</p>
 </div></section>
@@ -190,14 +191,61 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <li><h3>It doesn't know you</h3><p>Not your family, job, budget or rules, unless you tell it.</p></li>
 <li><h3>It guesses</h3><p>When it doesn't know, it can sound just as sure.</p></li>
 </ul></div></section>
+<section class="slide green" id="index"><div class="in two rankw">
+<div class="lead"><h2>Which AI is the smartest right now?</h2><div class="say"><p>ChatGPT, Claude and Gemini are the cars. These names are the engines inside.</p><p>Each engine gets one score from 9 tests, like a report card.</p></div><p class="key">For everyday emails and lists, pick the app you like using.</p></div>
+<div><ol class="rank"><li><span class="nm">Claude Fable 5.2<small>Anthropic</small></span><span class="bar"><i style="width:100.0%"></i></span><b>65</b></li><li><span class="nm">GPT-6.3 Astra<small>OpenAI</small></span><span class="bar"><i style="width:98.5%"></i></span><b>64</b></li><li><span class="nm">Gemini 4 Neon<small>Google</small></span><span class="bar"><i style="width:95.4%"></i></span><b>62</b></li><li><span class="nm">Gemini 4 Carbon<small>Google</small></span><span class="bar"><i style="width:92.3%"></i></span><b>60</b></li><li><span class="nm">Claude Opus 5.5<small>Anthropic</small></span><span class="bar"><i style="width:90.8%"></i></span><b>59</b></li><li><span class="nm">GPT-6.2 Sol<small>OpenAI</small></span><span class="bar"><i style="width:87.7%"></i></span><b>57</b></li><li><span class="nm">Claude Sonnet 5.5<small>Anthropic</small></span><span class="bar"><i style="width:84.6%"></i></span><b>55</b></li><li><span class="nm">Gemini 4 Hydrogen<small>Google</small></span><span class="bar"><i style="width:83.1%"></i></span><b>54</b></li><li><span class="nm">GPT-6.1 Terra<small>OpenAI</small></span><span class="bar"><i style="width:78.5%"></i></span><b>51</b></li><li><span class="nm">Gemini 4 Argon<small>Google</small></span><span class="bar"><i style="width:78.5%"></i></span><b>51</b></li></ol>
+<p class="src"><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener">Artificial Analysis Intelligence Index</a> v5.0.2, checked Dec 11, 2026. Best score per model at its highest setting. Free plans may use a smaller model or lower setting.</p></div>
+</div></section>
+<section class="slide green" id="agent"><div class="in">
+<h2>A chatbot tells you. An agent does it.</h2><p class="say">You say: "I'm having 6 people over for dinner on Saturday."</p>
+<div class="duo">
+<div><h3>Chatbot</h3><p class="b ai">Here's a menu: dumplings, cucumber salad, fruit. And here's your shopping list...</p><p class="then">Then it waits. You do the shopping.</p></div>
+<div><h3>Agent</h3><ul class="tick"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Opens the store website</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Fills the cart</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Adds dinner to your calendar</li><li class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>Stops and asks you before paying</li></ul></div></div>
+<p class="key">One gives you the recipe. The other goes into the kitchen. ChatGPT can do both: a normal chat, and an agent mode.</p>
+</div></section>
+<section class="slide green" id="token"><div class="in">
+<h2>AI reads in small bites called tokens</h2>
+<div class="tok"><span>Everyone</span><span>loved</span><span>Grandma</span><span>'s</span><span>homemade</span><span>dum</span><span>plings</span><span>.</span></div><p class="cap">5 words, 8 tokens</p>
+<ul class="big3"><li><h3>100 tokens ≈ 75 words</h3><p>So a 300-word email is about 400 tokens.</p></li>
+<li><h3>It can only hold so many</h3><p>Very long chats can lose track of the beginning. New task? Start a new chat.</p></li>
+<li><h3>Tokens are the meter</h3><p>Long files can use up your limit faster. Paste the pages you need, not the whole book.</p></li></ul>
+<p class="src">Split with OpenAI's tokenizer. Sources: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="noopener">OpenAI on tokens</a>, <a href="https://platform.openai.com/tokenizer" rel="noopener">try the tokenizer</a></p>
+</div></section>
+<section class="slide green" id="local"><div class="in">
+<h2>Where do your words go when you press Enter?</h2>
+<div class="duo loc">
+<div><h3>Cloud</h3><div class="pic"><span class="n w">Your laptop</span><span class="ln"></span><span class="n m">AI on the company's computers</span></div><p>ChatGPT, Claude and Gemini. The strongest models, on any device. Needs internet, and the company receives what you type.</p><p class="cap">Like ordering delivery</p></div>
+<div><h3>Local</h3><div class="pic"><span class="n w box">Your laptop<span class="n m">AI runs in here</span></span></div><p>Download a model with a free app such as Ollama or LM Studio. Works offline, and your text stays with you. Needs a strong computer, and is usually less capable.</p><p class="cap">Like cooking at home</p></div></div>
+<p class="key">Just starting? Use the cloud, and keep private things out.</p><p class="src"><a href="https://ollama.com/" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai/" rel="noopener">LM Studio</a>. Ollama also offers cloud models, so check that yours runs on your computer.</p>
+</div></section>
+<section class="slide green" id="never"><div class="in"><h2>Never paste in</h2><ul class="never"><li><h3>Passwords and one-time codes</h3><p>No chatbot ever needs them.</p></li><li><h3>Social Security, bank, card and ID numbers</h3><p>Cut them out or type XXXX.</p></li><li><h3>Other people's private details</h3><p>Their health, money or family matters.</p></li><li><h3>Confidential work files</h3><p>Unless your employer allows it, in a tool they approve.</p></li></ul></div></section>
 <section class="slide" id="how"><div class="in">
 <h2>Every exercise works the same way</h2>
 <ol class="steps"><li>Start a new chat</li><li>Paste your own material</li><li>Paste the prompt</li><li>Ask one follow-up</li><li>Check the answer</li></ol>
 <p class="warn"><strong>Never paste passwords, Social Security, bank or card numbers.</strong> Work files only if your employer allows it.</p>
 <p class="foot">Nothing to use? Each exercise has a made-up practice file.</p>
 </div></section>
+<section class="slide green" id="voice"><div class="in two">
+<div class="lead"><h2>Don't type.<br>Talk.</h2><div class="say"><p>Talking is easier, so you tell AI more. It doesn't need to be tidy.</p><ul class="ways"><li><strong>Phone</strong>Tap the microphone on your keyboard</li><li><strong>Mac</strong>Press the microphone key, or choose Edit, Start Dictation</li><li><strong>Windows</strong>Press Windows key + H</li></ul></div><p class="src">How to: <a href="https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios" rel="noopener">iPhone</a>, <a href="https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac" rel="noopener">Mac</a>, <a href="https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f" rel="noopener">Windows</a></p></div>
+<div class="card"><div class="pane"><h3>Paste this, then start talking</h3><pre>I'm going to talk out loud, so this will be messy. Ignore the ums, repeats and wrong words.
+First, tell me in 3 bullets what you think I mean. If a name, date or number looks wrong, ask me.
+Then <mark>[write the email / make the list / plan the day]</mark>.
+
+Here goes: <mark>[talk for a minute]</mark></pre><button class="copy" type="button">Copy</button></div></div>
+</div></section>
+<section class="slide green" id="reverse"><div class="in">
+<h2>Not sure what to type? Let AI ask you</h2><p class="say">This is called reverse prompting.</p>
+<div class="rev">
+<div><h3>Normal</h3><p class="b me">Write an invitation to my Saturday dinner.</p><p class="b ai">Dear friends, please join me for a lovely evening...</p><p class="cap">It had to guess the details.</p></div>
+<div><h3>Reverse</h3><p class="b me">Ask me questions first, then write my invitation.</p><p class="b ai">How many people are coming?</p><p class="b me">Six. 6:30 at my place.</p><p class="b ai">Dinner for six, Saturday at 6:30, my place. Can you make it?</p></div>
+<div class="card"><div class="pane"><h3>Try it now</h3><pre>I need to answer a message and I'm not sure what to say. Don't write it yet.
+Ask me one question at a time, up to 5: who it's to, what happened, what I want.
+Then write the reply in my words.
+Last, show me the prompt I could have typed to get this in one go.</pre><button class="copy" type="button">Copy</button></div></div></div>
+
+</div></section>
 <section class="slide" id="s1"><div class="in">
-<p class="when"><span>Part 1</span><span>1:40</span></p><div class="qh"><p class="num">1</p><h2>Which email did AI write?</h2></div>
+<p class="when"><span>Part 1</span><span>1:50</span></p><div class="qh"><p class="num">1</p><h2>Which email did AI write?</h2></div>
 <div class="ab">
 <div class="card"><h3>Email A</h3><p>Hi Karen,</p><p>I hope this email finds you well! I wanted to reach out to follow up on our recent conversation. We're thrilled to explore how our innovative powder solutions can seamlessly elevate your finishing operations. Please don't hesitate to let me know if you have any questions.</p><p class="ans" hidden>AI, with no rules</p></div>
 <div class="card"><h3>Email B</h3><p>Hi Karen,</p><p>Good talking Tuesday. You mentioned the gloss on the black is drifting between batches. I can have Sam bring panels from two lots next week so your QC team can compare. Does Wednesday or Thursday work?</p><p class="ans" hidden>Also AI, with real details and a few rules</p></div>
@@ -228,19 +276,8 @@ What I want to say: <mark>[talk it out, messy is fine]</mark>
 Write my reply using my Email Style Guide, then use the humanizer skill on it.
 Use only facts from the email and from me. If something isn't settled, ask me. Don't guess.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide green" id="reverse"><div class="in">
-<h2>Not sure what to type? Let AI ask you</h2><p class="say">This is called reverse prompting.</p>
-<div class="rev">
-<div><h3>Normal</h3><p class="b me">Write an invitation to my Saturday dinner.</p><p class="b ai">Dear friends, please join me for a lovely evening...</p><p class="cap">It had to guess the details.</p></div>
-<div><h3>Reverse</h3><p class="b me">Ask me questions first, then write my invitation.</p><p class="b ai">How many people are coming?</p><p class="b me">Six. 6:30 at my place.</p><p class="b ai">Dinner for six, Saturday at 6:30, my place. Can you make it?</p></div>
-<div class="card"><div class="pane"><h3>Try it now</h3><pre>I need to answer a message and I'm not sure what to say. Don't write it yet.
-Ask me one question at a time, up to 5: who it's to, what happened, what I want.
-Then write the reply in my words.
-Last, show me the prompt I could have typed to get this in one go.</pre><button class="copy" type="button">Copy</button></div></div></div>
-
-</div></section>
 <section class="slide" id="s2"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>1:58</span></p><p class="num">2</p><h2>Read long documents and contracts</h2><div class="say"><p>Pull out the key points from a lease, a school handbook or a phone plan. Attach it with the + or paperclip button.</p><p>Before you sign a legal contract, ask a professional too.</p></div><button type="button" class="open" data-d="p2">Use the practice lease</button></div>
+<div class="lead"><p class="when"><span>Part 1</span><span>2:08</span></p><p class="num">2</p><h2>Read long documents and contracts</h2><div class="say"><p>Pull out the key points from a lease, a school handbook or a phone plan. Attach it with the + or paperclip button.</p><p>Before you sign a legal contract, ask a professional too.</p></div><button type="button" class="open" data-d="p2">Use the practice lease</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Reverse prompt</button></div><div class="pane"><pre>Read the document <mark>[attached / above]</mark>. I'm the <mark>[tenant / parent / customer]</mark>.
 1. Summarize it in 5 bullet points in plain English.
 2. List every date, deadline, fee and amount, and which section it's in.
@@ -249,16 +286,8 @@ Last, show me the prompt I could have typed to get this in one go.</pre><button 
 5. Give me 3 questions to ask before I sign.
 If something isn't in the document, say so. Don't guess.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Quote the exact sentence for each fee so I can find it.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Before you explain this document, ask me 3 questions about my situation and what worries me. Then tell me only the parts that matter to me.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide green" id="token"><div class="in">
-<h2>AI reads in small bites called tokens</h2>
-<div class="tok"><span>Everyone</span><span>loved</span><span>Grandma</span><span>'s</span><span>homemade</span><span>dum</span><span>plings</span><span>.</span></div><p class="cap">5 words, 8 tokens</p>
-<ul class="big3"><li><h3>100 tokens ≈ 75 words</h3><p>So a 300-word email is about 400 tokens.</p></li>
-<li><h3>It can only hold so many</h3><p>Very long chats can lose track of the beginning. New task? Start a new chat.</p></li>
-<li><h3>Tokens are the meter</h3><p>Long files can use up your limit faster. Paste the pages you need, not the whole book.</p></li></ul>
-<p class="src">Split with OpenAI's tokenizer. Sources: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="noopener">OpenAI on tokens</a>, <a href="https://platform.openai.com/tokenizer" rel="noopener">try the tokenizer</a></p>
-</div></section>
 <section class="slide" id="s3"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>2:16</span></p><p class="num">3</p><h2>Compare two options and make a decision</h2><div class="say"><p>Two phones, two summer camps, lease or buy. This prompt makes the AI ask you questions first.</p><p>It gives advice. The decision is yours.</p></div><button type="button" class="open" data-d="p3">Use two practice plans</button></div>
+<div class="lead"><p class="when"><span>Part 1</span><span>2:21</span></p><p class="num">3</p><h2>Compare two options and make a decision</h2><div class="say"><p>Two phones, two summer camps, lease or buy. This prompt makes the AI ask you questions first.</p><p>It gives advice. The decision is yours.</p></div><button type="button" class="open" data-d="p3">Use two practice plans</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button></div><div class="pane"><pre>Help me decide between <mark>[Option A]</mark> and <mark>[Option B]</mark>.
 What I know about them: <mark>[paste details, prices, links]</mark>
 What matters to me, most important first: <mark>[total cost, time, freedom to cancel]</mark>
@@ -268,13 +297,8 @@ Before you answer, ask me up to 3 questions if you need more information.
 Then compare both options in a table, with the total cost and the math.
 Tell me which you'd pick for me and why, and what would change your answer.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Now argue for the other option. What am I missing?</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide green" id="index"><div class="in two rankw">
-<div class="lead"><h2>Which AI is the smartest right now?</h2><div class="say"><p>ChatGPT, Claude and Gemini are the cars. These names are the engines inside.</p><p>Each engine gets one score from 9 tests, like a report card.</p></div><p class="key">For everyday emails and lists, pick the app you like using.</p></div>
-<div><ol class="rank"><li><span class="nm">Claude Fable 5.2<small>Anthropic</small></span><span class="bar"><i style="width:100.0%"></i></span><b>65</b></li><li><span class="nm">GPT-6.3 Astra<small>OpenAI</small></span><span class="bar"><i style="width:98.5%"></i></span><b>64</b></li><li><span class="nm">Gemini 4 Neon<small>Google</small></span><span class="bar"><i style="width:95.4%"></i></span><b>62</b></li><li><span class="nm">Gemini 4 Carbon<small>Google</small></span><span class="bar"><i style="width:92.3%"></i></span><b>60</b></li><li><span class="nm">Claude Opus 5.5<small>Anthropic</small></span><span class="bar"><i style="width:90.8%"></i></span><b>59</b></li><li><span class="nm">GPT-6.2 Sol<small>OpenAI</small></span><span class="bar"><i style="width:87.7%"></i></span><b>57</b></li><li><span class="nm">Claude Sonnet 5.5<small>Anthropic</small></span><span class="bar"><i style="width:84.6%"></i></span><b>55</b></li><li><span class="nm">Gemini 4 Hydrogen<small>Google</small></span><span class="bar"><i style="width:83.1%"></i></span><b>54</b></li><li><span class="nm">GPT-6.1 Terra<small>OpenAI</small></span><span class="bar"><i style="width:78.5%"></i></span><b>51</b></li><li><span class="nm">Gemini 4 Argon<small>Google</small></span><span class="bar"><i style="width:78.5%"></i></span><b>51</b></li></ol>
-<p class="src"><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener">Artificial Analysis Intelligence Index</a> v5.0.2, checked Dec 11, 2026. Best score per model at its highest setting. Free plans may use a smaller model or lower setting.</p></div>
-</div></section>
 <section class="slide" id="s4"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>2:31</span></p><p class="num">4</p><h2>Turn a messy to-do list into a plan</h2><div class="say"><p>Type everything in your head, in any order. Or tap the microphone in the phone app and just talk.</p></div><button type="button" class="open" data-d="p4">Use the practice list</button></div>
+<div class="lead"><p class="when"><span>Part 1</span><span>2:33</span></p><p class="num">4</p><h2>Turn a messy to-do list into a plan</h2><div class="say"><p>Type everything in your head, in any order. Or tap the microphone in the phone app and just talk.</p></div><button type="button" class="open" data-d="p4">Use the practice list</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Reverse prompt</button></div><div class="pane"><pre>Here is my messy to-do list and what's already on my calendar next week:
 <mark>[paste, type or say it]</mark>
 
@@ -283,13 +307,6 @@ Tell me which you'd pick for me and why, and what would change your answer.</pre
 3. Point out anything unrealistic or easy to forget.
 Keep it to one page. Use only what I gave you.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Put it in a format I can paste into my calendar.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Don't plan yet. Interview me about my week, one question at a time, up to 6 questions: deadlines, how long things take, what I can drop, who can help.
 Then make the plan.</pre><button class="copy" type="button">Copy</button></div></div>
-</div></section>
-<section class="slide green" id="agent"><div class="in">
-<h2>A chatbot tells you. An agent does it.</h2><p class="say">You say: "I'm having 6 people over for dinner on Saturday."</p>
-<div class="duo">
-<div><h3>Chatbot</h3><p class="b ai">Here's a menu: dumplings, cucumber salad, fruit. And here's your shopping list...</p><p class="then">Then it waits. You do the shopping.</p></div>
-<div><h3>Agent</h3><ul class="tick"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Opens the store website</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Fills the cart</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Adds dinner to your calendar</li><li class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>Stops and asks you before paying</li></ul></div></div>
-<p class="key">One gives you the recipe. The other goes into the kitchen. ChatGPT can do both: a normal chat, and an agent mode.</p>
 </div></section>
 <section class="slide white" id="break"><div class="in"><h2>Break</h2><p class="sub">Back at 2:55</p><p class="say">Keep your chats open. We build on them in Part 2.</p></div></section>
 <section class="slide" id="s5"><div class="in two">
@@ -304,14 +321,6 @@ Then make the plan.</pre><button class="copy" type="button">Copy</button></div><
 Data: <mark>[paste or attach it]</mark> Things you can't know: <mark>[my budget / my rules / who's who]</mark>
 Output: <mark>[a table / an email under 150 words / one page]</mark>
 Check: <mark>[show the totals / quote the source]</mark>. If something isn't in what I gave you, say so. Don't guess.</pre><button class="copy" type="button">Copy</button></div></div></div></section>
-<section class="slide green" id="voice"><div class="in two">
-<div class="lead"><h2>Don't type.<br>Talk.</h2><div class="say"><p>Talking is easier, so you tell AI more. It doesn't need to be tidy.</p><ul class="ways"><li><strong>Phone</strong>Tap the microphone on your keyboard</li><li><strong>Mac</strong>Press the microphone key, or choose Edit, Start Dictation</li><li><strong>Windows</strong>Press Windows key + H</li></ul></div><p class="src">How to: <a href="https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios" rel="noopener">iPhone</a>, <a href="https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac" rel="noopener">Mac</a>, <a href="https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f" rel="noopener">Windows</a></p></div>
-<div class="card"><div class="pane"><h3>Paste this, then start talking</h3><pre>I'm going to talk out loud, so this will be messy. Ignore the ums, repeats and wrong words.
-First, tell me in 3 bullets what you think I mean. If a name, date or number looks wrong, ask me.
-Then <mark>[write the email / make the list / plan the day]</mark>.
-
-Here goes: <mark>[talk for a minute]</mark></pre><button class="copy" type="button">Copy</button></div></div>
-</div></section>
 <section class="slide" id="s6"><div class="in two">
 <div class="lead"><p class="when"><span>Part 2</span><span>3:07</span></p><p class="num">6</p><h2>Get AI to remember your background</h2><div class="say"><p>Make a <strong>Master Profile</strong>: one file about you that any AI can read.</p><ol class="mini"><li>Do the short version now. Do the long one at home.</li><li>Answer by voice. Skip anything private.</li><li>Save the result in a file. Next slide shows where.</li></ol></div></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Short version</button><button type="button" aria-pressed="false">Long version</button><button type="button" aria-pressed="false">Keep it fresh</button></div><div class="pane"><pre>Interview me to write the short version of my Master Profile: a file I'll give any AI tool so it knows who I am.
@@ -341,16 +350,8 @@ Update it and keep the same headings. Tell me what you changed. Then give me the
 <div class="pic hub own"><span class="n m">Master Profile<small>Google Drive, iCloud or OneDrive</small></span><span class="ln"></span><span class="st"><span class="n">ChatGPT</span><span class="n">Claude</span><span class="n">Gemini</span><span class="n">Whatever comes next</span></span></div>
 <ol class="big3"><li><h3>Save the file</h3><p>One document called "Master Profile", in a folder you already use.</p></li><li><h3>Give AI a copy</h3><p><strong>Short:</strong> paste it into the AI's settings, under custom instructions or preferences.<br><strong>Long:</strong> attach it to a chat when the job needs it.</p></li><li><h3>Change the file first</h3><p>Then paste the new copy into each AI you use.</p></li></ol>
 </div></section>
-<section class="slide green" id="connect"><div class="in">
-<h2>How AI reaches your other apps</h2><p class="say">AI can't see your calendar or files until something connects them. Three names you'll hear:</p>
-<div class="trio">
-<div><div class="pic"><span class="n">Weather app</span><span class="ln"></span><span class="n w">Forecast service</span></div><h3>API</h3><p>One program asks another, like ordering at a drive-through: a set menu, a set way to ask.</p></div>
-<div><div class="pic hub"><span class="n m">Your AI</span><span class="ln"></span><span class="st"><span class="n">Calendar</span><span class="n">Email</span><span class="n">Files</span></span></div><h3>MCP</h3><p>One shared plug for connecting AI to many apps, like USB-C.</p></div>
-<div><div class="pic term"><code>$ rename IMG Dinner *.jpg</code></div><h3>CLI</h3><p>Typing commands instead of clicking. One line can rename 500 photos. Coding agents work this way a lot.</p></div></div>
-<p class="key">You don't build any of these. You click "Connect". First read what it's allowed to do.</p><p class="src">API: application programming interface. MCP: Model Context Protocol. CLI: command-line interface. They often work together. Source: <a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">What is MCP</a></p>
-</div></section>
 <section class="slide" id="s7"><div class="in two">
-<div class="lead"><p class="when"><span>Part 2</span><span>3:21</span></p><p class="num">7</p><h2>Turn tasks you do often into reusable templates</h2><div class="say"><p>Every prompt today is already a template. The <mark>[brackets]</mark> are the parts you change.</p><p>Keep yours in one note called "AI templates", named by the job.</p></div></div>
+<div class="lead"><p class="when"><span>Part 2</span><span>3:18</span></p><p class="num">7</p><h2>Turn tasks you do often into reusable templates</h2><div class="say"><p>Every prompt today is already a template. The <mark>[brackets]</mark> are the parts you change.</p><p>Keep yours in one note called "AI templates", named by the job.</p></div></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Make a template</button><button type="button" aria-pressed="false">Work backward</button><button type="button" aria-pressed="false">Task brief</button><button type="button" aria-pressed="false">Pick a task</button></div><div class="pane"><pre>Turn the prompt I used earlier in this chat into a reusable template.
 Replace the specific details with <mark>[brackets]</mark>, keep the parts that made the answer good, and add one line at the top saying when to use it.
 Keep it under 120 words.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Here is a finished <mark>[email / post / report]</mark> I really like:
@@ -376,6 +377,14 @@ Then pick the most frequent, most annoying line. That's your first project.</pre
 <p class="leg"><span class="n m">AI</span><span class="n w">You</span><span class="n">Automatic</span></p>
 <p class="key">Start with the simplest one that does the job.</p><p class="src">Based on <a href="https://www.anthropic.com/engineering/building-effective-agents" rel="noopener">Anthropic, Building effective agents</a></p>
 </div></section>
+<section class="slide green" id="connect"><div class="in">
+<h2>How AI reaches your other apps</h2><p class="say">AI can't see your calendar or files until something connects them. Three names you'll hear:</p>
+<div class="trio">
+<div><div class="pic"><span class="n">Weather app</span><span class="ln"></span><span class="n w">Forecast service</span></div><h3>API</h3><p>One program asks another, like ordering at a drive-through: a set menu, a set way to ask.</p></div>
+<div><div class="pic hub"><span class="n m">Your AI</span><span class="ln"></span><span class="st"><span class="n">Calendar</span><span class="n">Email</span><span class="n">Files</span></span></div><h3>MCP</h3><p>One shared plug for connecting AI to many apps, like USB-C.</p></div>
+<div><div class="pic term"><code>$ rename IMG Dinner *.jpg</code></div><h3>CLI</h3><p>Typing commands instead of clicking. One line can rename 500 photos. Coding agents work this way a lot.</p></div></div>
+<p class="key">You don't build any of these. You click "Connect". First read what it's allowed to do.</p><p class="src">API: application programming interface. MCP: Model Context Protocol. CLI: command-line interface. They often work together. Source: <a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">What is MCP</a></p>
+</div></section>
 <section class="slide" id="s8"><div class="in two">
 <div class="lead"><p class="when"><span>Part 2</span><span>3:34</span></p><p class="num">8</p><h2>Spot when AI is making things up</h2><div class="say"><p>Live demo: one question, asked two ways. First from memory. Then an agent opens the website and looks.</p></div></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">1. Plain chat</button><button type="button" aria-pressed="false">2. Agent mode</button></div><div class="pane"><pre>Without searching the web, what does the cheapest nonstop round trip from Dallas to Orlando cost for March 13 to 20, 2027, one adult? Give me one number.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Go to Google Flights and search round trips from Dallas (DFW or DAL) to Orlando (MCO), March 13 to 20, 2027, one adult, economy, nonstop only.
@@ -393,14 +402,6 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
 <p class="say">Say you want customers in Thailand. AI translates your website into Thai, but you don't read Thai.</p>
 <ul class="big3"><li><h3>Is it correct?</h3><p>Same meaning, same prices, same promises.</p></li><li><h3>Is anything made up?</h3><p>Nothing added, nothing left out.</p></li><li><h3>Does it sound natural?</h3><p>Like a Thai person wrote it.</p></li></ul>
 <p class="key">How would you get AI to check it?</p><button type="button" class="open" data-d="p9">Show some ideas</button>
-</div></section>
-<section class="slide" id="never"><div class="in"><h2>Never paste in</h2><ul class="never"><li><h3>Passwords and one-time codes</h3><p>No chatbot ever needs them.</p></li><li><h3>Social Security, bank, card and ID numbers</h3><p>Cut them out or type XXXX.</p></li><li><h3>Other people's private details</h3><p>Their health, money or family matters.</p></li><li><h3>Confidential work files</h3><p>Unless your employer allows it, in a tool they approve.</p></li></ul></div></section>
-<section class="slide green" id="local"><div class="in">
-<h2>Where do your words go when you press Enter?</h2>
-<div class="duo loc">
-<div><h3>Cloud</h3><div class="pic"><span class="n w">Your laptop</span><span class="ln"></span><span class="n m">AI on the company's computers</span></div><p>ChatGPT, Claude and Gemini. The strongest models, on any device. Needs internet, and the company receives what you type.</p><p class="cap">Like ordering delivery</p></div>
-<div><h3>Local</h3><div class="pic"><span class="n w box">Your laptop<span class="n m">AI runs in here</span></span></div><p>Download a model with a free app such as Ollama or LM Studio. Works offline, and your text stays with you. Needs a strong computer, and is usually less capable.</p><p class="cap">Like cooking at home</p></div></div>
-<p class="key">Just starting? Use the cloud, and keep private things out.</p><p class="src"><a href="https://ollama.com/" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai/" rel="noopener">LM Studio</a>. Ollama also offers cloud models, so check that yours runs on your computer.</p>
 </div></section>
 <section class="slide" id="wrap"><div class="in"><h2>Use one prompt tomorrow</h2>
 <ul class="big3"><li><h3>Keep private things out</h3><p>No passwords, Social Security, bank or card numbers.</p></li><li><h3>Check every number</h3><p>Dates, prices, totals and names, against the source.</p></li><li><h3>You press the last button</h3><p>Send, pay, book, delete: a person confirms.</p></li></ul>
