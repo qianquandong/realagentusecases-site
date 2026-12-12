@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Agent 101 特别现场版 · 8.22 达拉斯讲座 · 把你工作和生活里最烦的那件事，交给 AI · 由 Real Agent Use Cases 出品">
+<title>Agent 101 · 特别现场版 · 8.22 达拉斯 · Real Agent Use Cases</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://realagentusecases.com/agent-101/live-2026-08-22/">
+<link rel="alternate" hreflang="zh" href="https://realagentusecases.com/agent-101/live-2026-08-22/">
+<link rel="alternate" hreflang="en" href="https://realagentusecases.com/en/agent-101/live-2026-08-22/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Real Agent Use Cases">
+<meta property="og:title" content="Agent 101 · 特别现场版 · 把你工作和生活里最烦的那件事，交给 AI">
+<meta property="og:description" content="8 月 22 日达拉斯线下讲座现场版：从给 AI 发短信开始，到写下你该交给 AI 的那件事。三个认知 + 一份离场作业。">
+<meta property="og:url" content="https://realagentusecases.com/agent-101/live-2026-08-22/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://realagentusecases.com/og/agent-101/opengraph-image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Agent 101 · Special Episode · Live in Dallas 2026.08.22">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agent 101 · 特别现场版 · 8.22 达拉斯">
+<meta name="twitter:description" content="把你工作和生活里最烦的那件事，交给 AI。达拉斯线下讲座现场版。">
+<meta name="twitter:image" content="https://realagentusecases.com/og/agent-101/opengraph-image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&family=Geist+Mono:wght@300..700&family=Source+Serif+4:ital,wght@0,400..700;1,400..700&display=swap">
+<style>
+  /* ==========================================================
+     Tokens — mirrors realagentusecases.com
+     ========================================================== */
+  :root {
+    --color-background: #0a0a0a;
+    --color-foreground: #f2f2f2;
+    --color-muted: #161616;
+    --color-muted-foreground: #a3a3a3;
+    --color-border: #262626;
+    --color-brand: #2d5e44;
+    --color-brand-hover: #387554;
+    --color-brand-foreground: #fff;
+
+    --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    --font-serif: "Source Serif 4", "Songti SC", "STSong", Georgia, "Times New Roman", serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --tracking-tight: -0.025em;
+    --leading-snug: 1.375;
+    --leading-relaxed: 1.625;
+
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+
+    --container-2xl: 42rem; /* 672 — body sections */
+    --container-3xl: 48rem; /* 768 — hero */
+    --container-6xl: 72rem; /* 1152 — nav */
+  }
+
+  /* ==========================================================
+     Reset & base
+     ========================================================== */
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: var(--leading-relaxed);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    color: var(--color-foreground);
+    font-weight: 600;
+    letter-spacing: var(--tracking-tight);
+    line-height: var(--leading-snug);
+    margin: 0;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 1rem; }
+  a {
+    color: var(--color-foreground);
+    text-decoration: none;
+    transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  a:hover { color: var(--color-brand); }
+  ::selection { background: var(--color-brand); color: white; }
+  img, svg { max-width: 100%; display: block; }
+
+  /* ==========================================================
+     Layout primitives
+     ========================================================== */
+  .mx-auto { margin-left: auto; margin-right: auto; }
+  .max-w-6xl { max-width: var(--container-6xl); }
+  .max-w-3xl { max-width: var(--container-3xl); }
+  .max-w-2xl { max-width: var(--container-2xl); }
+  .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+  main { min-height: 100vh; }
+
+  /* ==========================================================
+     Sticky nav (matches parent site)
+     ========================================================== */
+  nav.topnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    border-bottom: 1px solid var(--color-border);
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  @supports (backdrop-filter: blur(12px)) {
+    nav.topnav { background: rgba(10, 10, 10, 0.6); }
+  }
+  .nav-inner {
+    max-width: var(--container-6xl);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: -0.01em;
+    color: var(--color-foreground);
+  }
+  @media (min-width: 640px) { .brand { font-size: 0.875rem; } }
+  .brand:hover { color: var(--color-brand); }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+  @media (min-width: 640px) { .nav-right { gap: 1.5rem; } }
+  .nav-link {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-muted-foreground);
+    letter-spacing: -0.01em;
+    transition: color 0.15s;
+  }
+  @media (min-width: 640px) { .nav-link { font-size: 0.875rem; } }
+  .nav-link:hover { color: var(--color-brand); }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 0.875rem;
+    height: 2.25rem;
+    padding: 0 1rem;
+    background: var(--color-brand);
+    color: var(--color-brand-foreground);
+    transition: background-color 0.15s, transform 0.15s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn:hover {
+    background: var(--color-brand-hover);
+    color: var(--color-brand-foreground);
+    transform: translateY(-1px);
+  }
+  .btn:active { transform: translateY(0); }
+  .btn.btn-lg { height: 3rem; padding: 0 1.5rem; font-size: 1rem; }
+
+  /* ==========================================================
+     Eyebrow (mono uppercase label)
+     ========================================================== */
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-muted-foreground);
+    font-weight: 400;
+  }
+  .eyebrow-lg {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--color-muted-foreground);
+  }
+
+  /* ==========================================================
+     Hero
+     ========================================================== */
+  .hero {
+    max-width: var(--container-3xl);
+    margin: 0 auto;
+    padding: 4rem 1.5rem 7rem;
+    text-align: center;
+  }
+  @media (min-width: 640px) {
+    .hero { padding: 6rem 1.5rem 9rem; }
+  }
+  .hero .eyebrow-lg { display: block; margin-bottom: 1.5rem; }
+  .hero h1 {
+    font-size: 2.25rem;
+    font-weight: 600;
+    letter-spacing: var(--tracking-tight);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  @media (min-width: 640px) { .hero h1 { font-size: 3rem; } }
+  @media (min-width: 768px) { .hero h1 { font-size: 3.75rem; } }
+  .hero h1 .brand-word {
+    color: var(--color-brand);
+  }
+  .hero-sub {
+    margin: 1.25rem auto 0;
+    max-width: var(--container-2xl);
+    font-size: 1.125rem;
+    color: var(--color-muted-foreground);
+    line-height: var(--leading-relaxed);
+    text-wrap: balance;
+  }
+  @media (min-width: 640px) { .hero-sub { font-size: 1.25rem; } }
+
+  .hero-list {
+    margin: 1.75rem auto 0;
+    max-width: 30rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: left;
+    font-size: 0.9375rem;
+    color: var(--color-muted-foreground);
+  }
+  @media (min-width: 640px) { .hero-list { font-size: 0.9375rem; } }
+  .hero-list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .dot {
+    width: 0.25rem;
+    height: 0.25rem;
+    border-radius: 9999px;
+    background: var(--color-brand);
+    flex-shrink: 0;
+    margin-top: 0.6em;
+  }
+  .hero-ctas {
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .hero-foot {
+    margin-top: 2.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: rgba(163, 163, 163, 0.7);
+  }
+
+  /* ==========================================================
+     Section base (essay-style)
+     ========================================================== */
+  section.essay {
+    border-top: 1px solid rgba(38, 38, 38, 0.4);
+  }
+  .essay-inner {
+    max-width: var(--container-2xl);
+    margin: 0 auto;
+    padding: 5rem 1.5rem;
+  }
+  @media (min-width: 640px) {
+    .essay-inner { padding: 6rem 1.5rem; }
+  }
+  .essay-inner.wide {
+    max-width: var(--container-3xl);
+  }
+  .section-head { margin-bottom: 2.5rem; }
+  .section-head .eyebrow { display: block; margin-bottom: 0.75rem; }
+  .section-head h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: var(--tracking-tight);
+    line-height: var(--leading-snug);
+  }
+  @media (min-width: 640px) {
+    .section-head h2 { font-size: 1.875rem; }
+  }
+  .section-head .lede {
+    margin-top: 0.875rem;
+    font-size: 1.0625rem;
+    color: var(--color-muted-foreground);
+    line-height: var(--leading-relaxed);
+  }
+  .essay-body p {
+    color: var(--color-muted-foreground);
+    line-height: var(--leading-relaxed);
+    font-size: 1rem;
+  }
+  .essay-body strong { color: var(--color-foreground); font-weight: 600; }
+
+  /* ==========================================================
+     Item list (matches "Read the latest" article list)
+     ========================================================== */
+  .item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .item {
+    display: block;
+  }
+  .item .item-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-muted-foreground);
+  }
+  .item h3 {
+    margin-top: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: var(--tracking-tight);
+    line-height: var(--leading-snug);
+    color: var(--color-foreground);
+  }
+  @media (min-width: 640px) {
+    .item h3 { font-size: 1.375rem; }
+  }
+  .item p {
+    margin-top: 0.5rem;
+    color: var(--color-muted-foreground);
+    line-height: var(--leading-relaxed);
+  }
+
+  /* ==========================================================
+     Compare table (Chatbot vs Agent) — minimal two-col
+     ========================================================== */
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+  @media (min-width: 640px) {
+    .compare { grid-template-columns: 1fr 1fr; }
+  }
+  .compare-cell {
+    padding: 1.75rem;
+    background: var(--color-muted);
+  }
+  .compare-cell + .compare-cell {
+    border-top: 1px solid var(--color-border);
+  }
+  @media (min-width: 640px) {
+    .compare-cell + .compare-cell {
+      border-top: none;
+      border-left: 1px solid var(--color-border);
+    }
+  }
+  .compare-cell.is-agent { background: rgba(45, 94, 68, 0.08); }
+  .compare-cell .item-eyebrow { display: block; margin-bottom: 0.5rem; }
+  .compare-cell .is-agent-eyebrow { color: var(--color-brand); }
+  .compare-cell h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  .compare-cell > p {
+    color: var(--color-muted-foreground);
+    font-size: 0.9375rem;
+    margin-bottom: 1rem;
+  }
+  .compare-cell ul {
+    list-style: none;
+    padding: 0;
+    margin: 0.75rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .compare-cell li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    font-size: 0.9375rem;
+    color: var(--color-muted-foreground);
+  }
+  .compare-cell li::before {
+    content: "×";
+    color: var(--color-muted-foreground);
+    font-family: var(--font-mono);
+    flex-shrink: 0;
+    margin-top: 0.05em;
+  }
+  .compare-cell.is-agent li::before {
+    content: "✓";
+    color: var(--color-brand);
+  }
+
+  /* ==========================================================
+     Pull-quote / aside (analogy block)
+     ========================================================== */
+  .aside {
+    margin-top: 2rem;
+    padding: 1.75rem;
+    border-left: 2px solid var(--color-brand);
+    background: var(--color-muted);
+    border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  }
+  .aside .aside-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-brand);
+    display: block;
+    margin-bottom: 0.625rem;
+  }
+  .aside p {
+    margin: 0;
+    color: var(--color-foreground);
+    font-family: var(--font-serif);
+    font-size: 1.0625rem;
+    line-height: var(--leading-relaxed);
+    font-style: italic;
+  }
+  .aside p strong { font-style: normal; }
+
+  /* ==========================================================
+     Agent loop (SVG + steps)
+     ========================================================== */
+  .loop-wrap {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+  @media (min-width: 760px) {
+    .loop-wrap { grid-template-columns: 280px 1fr; gap: 3rem; }
+  }
+  .loop-svg { width: 100%; max-width: 280px; margin: 0 auto; }
+  .loop-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .loop-step {
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    gap: 0.875rem;
+    align-items: start;
+  }
+  .loop-step .n {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-brand);
+    letter-spacing: 0.05em;
+    padding-top: 0.125rem;
+  }
+  .loop-step h4 {
+    font-size: 1.0625rem;
+    margin-bottom: 0.25rem;
+  }
+  .loop-step h4 .en {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-muted-foreground);
+    margin-left: 0.5rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+  }
+  .loop-step p { margin: 0; color: var(--color-muted-foreground); font-size: 0.9375rem; }
+
+  /* ==========================================================
+     Use cases — vertical list with mono labels (no flashy cards)
+     ========================================================== */
+  .use-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .use {
+    padding: 2rem 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .use:first-child { border-top: none; padding-top: 0; }
+  .use:last-child { padding-bottom: 0; }
+  .use-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .use-top .use-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-muted-foreground);
+  }
+  .use-top .use-gain {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-brand);
+    letter-spacing: 0.05em;
+  }
+  .use h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.625rem;
+  }
+  @media (min-width: 640px) { .use h3 { font-size: 1.375rem; } }
+  .use p { color: var(--color-muted-foreground); margin-bottom: 0.875rem; }
+  .use-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.875rem;
+  }
+  .chip {
+    display: inline-block;
+    padding: 0.25rem 0.625rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    color: var(--color-muted-foreground);
+    letter-spacing: 0.02em;
+  }
+
+  /* ==========================================================
+     Demo block — mono code-style terminal mock
+     ========================================================== */
+  .demo {
+    margin-top: 2.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--color-border);
+  }
+  .demo:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+  .demo-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.625rem;
+  }
+  .demo-num {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-brand);
+  }
+  .demo-time {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    color: var(--color-muted-foreground);
+    letter-spacing: 0.05em;
+  }
+  .demo h3 {
+    font-size: 1.375rem;
+    margin-bottom: 0.625rem;
+  }
+  .demo > p {
+    color: var(--color-muted-foreground);
+    margin-bottom: 1.25rem;
+  }
+  .demo-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem;
+    counter-reset: step;
+  }
+  .demo-steps li {
+    counter-increment: step;
+    padding: 0.625rem 0 0.625rem 2rem;
+    position: relative;
+    color: var(--color-muted-foreground);
+    font-size: 0.9375rem;
+    line-height: var(--leading-relaxed);
+    border-top: 1px dashed rgba(38, 38, 38, 0.6);
+  }
+  .demo-steps li:first-child { border-top: none; }
+  .demo-steps li::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0.625rem;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    color: var(--color-brand);
+    letter-spacing: 0.05em;
+  }
+  .demo-steps strong { color: var(--color-foreground); font-weight: 600; }
+
+  .terminal {
+    background: var(--color-muted);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    line-height: 1.7;
+    color: var(--color-foreground);
+    overflow: hidden;
+  }
+  .terminal-bar {
+    padding: 0.625rem 0.875rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid var(--color-border);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    color: var(--color-muted-foreground);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .terminal-body { padding: 1.125rem; }
+  .terminal-body .row { padding: 0.05rem 0; }
+  .terminal-body .mu { color: var(--color-muted-foreground); }
+  .terminal-body .ok { color: var(--color-brand); }
+  .terminal-body .label {
+    display: inline-block;
+    color: var(--color-muted-foreground);
+    margin-right: 0.5rem;
+  }
+  .terminal-body .label.user { color: #c2a8ff; }
+  .terminal-body .label.bot { color: var(--color-brand); }
+  .terminal-body .label.tool { color: #d4a657; }
+  .terminal-body .hr {
+    border-top: 1px dashed var(--color-border);
+    margin: 0.5rem 0;
+  }
+  /* Workflow terminal helpers */
+  .terminal-body .step {
+    display: inline-block;
+    min-width: 6.5rem;
+    color: var(--color-foreground);
+    font-weight: 500;
+  }
+  .terminal-body .num {
+    display: inline-block;
+    width: 1.75rem;
+    color: var(--color-brand);
+  }
+  .terminal-body .meta {
+    color: var(--color-brand);
+    font-weight: 500;
+  }
+  .terminal-title-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    margin-right: 0.5rem;
+    background: var(--color-brand);
+    color: var(--color-brand-foreground);
+    border-radius: 3px;
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+  }
+
+  /* Case-list divider: visual separation between "by-job" and "by-scenario" cases */
+  .case-divider {
+    margin: 3rem 0;
+    padding: 2.25rem 1.5rem;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    text-align: center;
+  }
+  .case-divider .eyebrow {
+    display: block;
+    margin-bottom: 0.75rem;
+    color: var(--color-brand);
+  }
+  .case-divider h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.625rem;
+    letter-spacing: var(--tracking-tight);
+  }
+  .case-divider p {
+    color: var(--color-muted-foreground);
+    max-width: 40rem;
+    margin: 0 auto;
+    font-size: 0.9375rem;
+    line-height: var(--leading-relaxed);
+  }
+
+  /* ==========================================================
+     Timeline — minimal vertical list with mono dates
+     ========================================================== */
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .tl {
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--color-border);
+    position: relative;
+  }
+  .tl::before {
+    content: "";
+    position: absolute;
+    left: -0.3125rem;
+    top: 0.4rem;
+    width: 0.5625rem;
+    height: 0.5625rem;
+    border-radius: 9999px;
+    background: var(--color-background);
+    border: 2px solid var(--color-brand);
+  }
+  .tl .tl-week {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-brand);
+    display: block;
+    margin-bottom: 0.375rem;
+  }
+  .tl h3 {
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  .tl p { margin: 0; color: var(--color-muted-foreground); }
+
+  /* ==========================================================
+     Subscribe / CTA
+     ========================================================== */
+  .subscribe {
+    margin: 2.5rem auto 0;
+    max-width: 28rem;
+  }
+  .subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  @media (min-width: 640px) {
+    .subscribe-form { flex-direction: row; }
+  }
+  .subscribe input[type="email"] {
+    flex: 1;
+    min-width: 0;
+    height: 3rem;
+    padding: 0 1rem;
+    border-radius: var(--radius-md);
+    background: var(--color-muted);
+    border: 1px solid rgba(163, 163, 163, 0.3);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    transition: border-color 0.15s;
+  }
+  .subscribe input[type="email"]::placeholder { color: var(--color-muted-foreground); }
+  .subscribe input[type="email"]:focus {
+    outline: none;
+    border-color: var(--color-brand);
+  }
+  .subscribe .btn { flex-shrink: 0; height: 3rem; padding: 0 1.5rem; font-size: 1rem; }
+  .subscribe-note {
+    margin-top: 0.75rem;
+    font-size: 0.75rem;
+    color: var(--color-muted-foreground);
+    text-align: center;
+  }
+
+  /* ==========================================================
+     Footer
+     ========================================================== */
+  footer.site {
+    border-top: 1px solid var(--color-border);
+    padding: 2.5rem 1.5rem;
+    margin-top: 4rem;
+  }
+  .footer-inner {
+    max-width: var(--container-2xl);
+    margin: 0 auto;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-muted-foreground);
+    letter-spacing: 0.05em;
+  }
+  .footer-inner a { color: var(--color-muted-foreground); }
+  .footer-inner a:hover { color: var(--color-brand); }
+  .footer-inner .sep { color: var(--color-border); margin: 0 0.625rem; }
+
+  /* ==========================================================
+     Audience profile chart (donut + legend)
+     ========================================================== */
+  .audience {
+    margin-bottom: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .audience-head { margin-bottom: 2rem; }
+  .audience-head .eyebrow { display: block; margin-bottom: 0.625rem; }
+  .audience-head h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    letter-spacing: var(--tracking-tight);
+  }
+  @media (min-width: 640px) { .audience-head h3 { font-size: 1.375rem; } }
+  .audience-head p { color: var(--color-muted-foreground); margin: 0; }
+
+  .audience-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  @media (min-width: 720px) {
+    .audience-body { grid-template-columns: 260px 1fr; gap: 3rem; }
+  }
+
+  .donut {
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto;
+    aspect-ratio: 1;
+    position: relative;
+  }
+  .donut svg { width: 100%; height: 100%; display: block; }
+  .donut-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    pointer-events: none;
+  }
+  .donut-center .n {
+    font-family: var(--font-mono);
+    font-size: 1.875rem;
+    font-weight: 600;
+    color: var(--color-foreground);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .donut-center .lbl {
+    margin-top: 0.375rem;
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+  }
+
+  .legend {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+  .legend li {
+    display: grid;
+    grid-template-columns: 0.625rem 1fr auto;
+    gap: 0.75rem;
+    align-items: center;
+    padding: 0.625rem 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .legend li:first-child { border-top: none; padding-top: 0; }
+  .legend .swatch {
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 2px;
+  }
+  .legend .name {
+    color: var(--color-foreground);
+    font-size: 0.9375rem;
+    font-weight: 500;
+  }
+  .legend .pct {
+    font-family: var(--font-mono);
+    font-size: 0.9375rem;
+    color: var(--color-muted-foreground);
+    letter-spacing: 0.02em;
+    font-feature-settings: "tnum" 1;
+  }
+
+  /* Sub-bullets inside a use case */
+  .sub-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0.875rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .sub-list li {
+    display: grid;
+    grid-template-columns: 1.5rem 1fr;
+    gap: 0.5rem;
+    color: var(--color-muted-foreground);
+    font-size: 0.9375rem;
+    line-height: var(--leading-relaxed);
+  }
+  .sub-list li::before {
+    content: "→";
+    font-family: var(--font-mono);
+    color: var(--color-brand);
+    margin-top: 0.05em;
+  }
+  .sub-list strong { color: var(--color-foreground); font-weight: 600; }
+
+  /* ==========================================================
+     Utilities
+     ========================================================== */
+  .mono { font-family: var(--font-mono); }
+  .serif { font-family: var(--font-serif); }
+
+  /* ==========================================================
+     Episode tabs — sits between topnav and main on agent-101 pages
+     ========================================================== */
+  .ep-tabs {
+    position: sticky;
+    top: 3.5rem;
+    z-index: 39;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-background);
+  }
+  .ep-tabs-inner {
+    max-width: var(--container-6xl);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: stretch;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ep-tabs-inner::-webkit-scrollbar { display: none; }
+  .ep-tabs-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    padding: 0.875rem 0;
+  }
+  .ep-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0.875rem 0;
+    color: var(--color-muted-foreground);
+    transition: color 0.15s;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+  }
+  .ep-tab:hover { color: var(--color-foreground); text-decoration: none; }
+  .ep-tab.is-current {
+    color: var(--color-foreground);
+    border-bottom-color: var(--color-brand);
+  }
+  .ep-tab-num {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    color: var(--color-brand);
+    font-weight: 600;
+  }
+  .ep-tab-title {
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+  .ep-tab-lang {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    color: var(--color-muted-foreground);
+    margin-left: 0.375rem;
+    padding: 1px 5px;
+    border: 1px solid var(--color-border);
+    border-radius: 3px;
+  }
+  @media (max-width: 640px) {
+    .ep-tab-title { display: none; }
+    .ep-tabs-label { font-size: 0.6875rem; }
+    .ep-tabs-inner { gap: 1rem; }
+  }
+  /* takeaway + flow (special episode) */
+  .takeaway{border:1px solid var(--color-brand);background:rgba(45,94,68,.10);border-radius:.75rem;padding:1.25rem 1.5rem;margin-top:1.75rem}
+  .takeaway-label{display:block;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#5cb98a;margin-bottom:.9rem}
+  .takeaway-pre{font-family:var(--font-mono);font-size:.9rem;line-height:1.7;white-space:pre-wrap;word-break:break-word;margin:0;color:var(--color-foreground)}
+  .takeaway-copy{margin-top:1rem;font-family:var(--font-sans);font-size:.8rem;background:var(--color-brand);color:#fff;border:none;border-radius:.4rem;padding:.5rem 1.1rem;cursor:pointer}
+  .takeaway-copy:hover{background:var(--color-brand-hover)}
+  .takeaway-repo{margin:1rem 0 0;color:var(--color-muted-foreground);line-height:1.7;font-size:.92rem}
+  .takeaway-repo a{color:var(--color-foreground);font-family:var(--font-mono);border-bottom:1px solid var(--color-brand)}
+  .flow{margin-top:1.75rem;max-width:560px}
+  .flow-node{border:1px solid var(--color-border);border-radius:.6rem;padding:.85rem 1.15rem;background:var(--color-muted);line-height:1.5}
+  .flow-node.gate{border-color:var(--color-brand-hover)}
+  .flow-node.win{border-color:var(--color-brand);background:rgba(45,94,68,.16);font-weight:600}
+  .flow-no{color:#d59191;font-family:var(--font-mono);font-size:.82rem}
+  .flow-arrow{padding:.35rem 0 .35rem 1.15rem;font-family:var(--font-mono);font-size:.82rem;color:var(--color-muted-foreground)}
+  /* left chapter rail (scroll-spy) */
+  .chapter-rail{position:fixed;left:1rem;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:.15rem;max-height:82vh;overflow-y:auto;padding:.25rem}
+  .chapter-rail::-webkit-scrollbar{display:none}
+  .chapter-rail{scrollbar-width:none}
+  .chapter-rail-item{display:flex;align-items:center;gap:.6rem;text-decoration:none;padding:.12rem 0;opacity:.55;transition:opacity .15s}
+  .chapter-rail-item:hover{opacity:1}
+  .cr-dot{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;border:1px solid var(--color-border);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:.6rem;color:var(--color-muted-foreground);background:var(--color-background)}
+  .cr-label{font-size:.72rem;color:var(--color-muted-foreground);max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .2s;font-family:var(--font-sans)}
+  .chapter-rail-item.is-current{opacity:1}
+  .chapter-rail-item.is-current .cr-dot{border-color:var(--color-brand);background:var(--color-brand);color:#fff}
+  .chapter-rail-item.is-current .cr-label{color:var(--color-foreground)}
+  .cr-time{font-family:var(--font-mono);font-size:.6rem;color:var(--color-muted-foreground);margin-left:.35rem;white-space:nowrap}
+  .chapter-rail-item.is-current .cr-time{color:var(--color-brand)}
+  @media (max-width:1200px){.chapter-rail{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="nav-inner">
+    <a href="/" class="brand">realagentusecases.com</a>
+    <div class="nav-right">
+      <a href="/zh/news/" class="nav-link">News</a>
+      <a href="/en/agent-101/live-2026-08-22/" class="nav-link">EN</a>
+      <a class="btn" href="#cta">Subscribe</a>
+    </div>
+  </div>
+</nav>
+
+<nav class="ep-tabs" aria-label="Agent 101 episode navigation">
+  <div class="ep-tabs-inner">
+    <span class="ep-tabs-label">Agent 101 ·</span>
+    <a href="/agent-101/live-01/" class="ep-tab">
+      <span class="ep-tab-num">EP ★</span>
+      <span class="ep-tab-title">12.12 达拉斯</span>
+    </a>
+    <a href="/agent-101/" class="ep-tab">
+      <span class="ep-tab-num">EP 01</span>
+      <span class="ep-tab-title">什么是 AI Agent</span>
+    </a>
+    <a href="/agent-101/02-multi-agent/" class="ep-tab">
+      <span class="ep-tab-num">EP 02</span>
+      <span class="ep-tab-title">Multi-agent &amp; Skills</span>
+    </a>
+    <a href="/agent-101/03-ai-tools-workflows/" class="ep-tab">
+      <span class="ep-tab-num">EP 03</span>
+      <span class="ep-tab-title">工具与工作流</span>
+    </a>
+    <a href="/agent-101/04-obsidian-second-brain/" class="ep-tab">
+      <span class="ep-tab-num">EP 04</span>
+      <span class="ep-tab-title">Obsidian 第二大脑</span>
+    </a>
+    <a href="/agent-101/05-talk-to-ai/" class="ep-tab">
+      <span class="ep-tab-num">EP 05</span>
+      <span class="ep-tab-title">与 AI 高效沟通</span>
+    </a>
+    <a href="/agent-101/06-track-ai-trends/" class="ep-tab">
+      <span class="ep-tab-num">EP 06</span>
+      <span class="ep-tab-title">主动了解 AI 趋势</span>
+    </a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ============ HERO ⏱ 0–3min ============ -->
+  <section class="hero">
+    <span class="eyebrow-lg">SPECIAL EPISODE · Live in Dallas · 2026.08.22</span>
+    <h1>
+      把你工作和生活里最<span class="brand-word">烦</span>的那件事，<br>
+      交给 <span class="brand-word">AI</span>。
+    </h1>
+
+    <p class="hero-sub" style="margin-top: 1.5rem;">
+      今天不需要记住 Agent、Workflow、Skill 这些词。<br>
+      90 分钟后，你会带走三样东西：
+    </p>
+
+    <ul class="hero-list">
+      <li class="hero-list-item"><span class="dot"></span><span>一件真正值得交给 AI 的事</span></li>
+      <li class="hero-list-item"><span class="dot"></span><span>一份能直接运行的任务说明</span></li>
+      <li class="hero-list-item"><span class="dot"></span><span>一个已经测试过的第一版结果</span></li>
+    </ul>
+
+    <div style="margin-top:2.25rem;padding:1.5rem 1.75rem;border:1px solid var(--color-brand);border-radius:0.75rem;background:rgba(45,94,68,0.10);">
+      <span class="eyebrow" style="display:block;margin-bottom:0.6rem;">先别听我讲 AI · 拿出手机</span>
+      <a href="sms:+14694254142?body=%E8%AF%BE%E5%95%A5%E6%97%B6%E5%80%99%E5%BC%80%EF%BC%9F" style="font-family:var(--font-mono);font-size:clamp(1.75rem,5.5vw,3rem);font-weight:700;color:var(--color-foreground);text-decoration:none;letter-spacing:-0.02em;">(469) 425-4142</a>
+      <p style="margin:0.75rem 0 0;color:var(--color-muted-foreground);line-height:1.6;">
+        先让它替你做一件事。给这个号码发条短信，问一句<strong style="color:var(--color-foreground);">"课啥时候开？"</strong>，中文英文都行，手机上点号码就能直接发。
+      </p>
+    </div>
+
+    <div class="hero-ctas">
+      <a class="btn btn-lg" href="#sms">开始 →</a>
+    </div>
+
+    <div class="hero-foot">
+      AGENT 101 SERIES · SPECIAL EP · 现场版
+    </div>
+  </section>
+
+  <!-- ============ § 1 先动手 ⏱ 3–8min ============ -->
+  <section id="sms" class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 01 · 先动手，再听讲</span>
+        <h2>给这个号码发一条短信</h2>
+        <p class="lede">
+          拿出手机，给 <strong style="color:var(--color-foreground);font-family:var(--font-mono);">(469) 425-4142</strong> 发条短信，中文英文都行。
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">试试 · 01</span>
+          <h3>问它 9 月课程的任何问题</h3>
+          <p>多少钱、讲什么、早鸟价怎么拿，它都答得上来，而且不会不耐烦。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">试试 · 02</span>
+          <h3>直接跟它约我的时间</h3>
+          <p>说"我想跟 Jack 约个 1 对 1"，它会报出真实的空闲时段，帮你订好，订单直接写进我的数据库。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">试试 · 03</span>
+          <h3>能不能把它问到"卡壳"？</h3>
+          <p>试试让它答跟我课程、业务无关的东西，看它怎么应对。</p>
+        </li>
+      </ul>
+
+      <aside class="aside">
+        <span class="aside-label">揭晓</span>
+        <p>
+          刚才回复你的，不是人。它读懂了你的问题，自己查了资料和空闲时段，自己决定怎么回。
+          <strong>接下来我们把它拆开，看看里面到底有什么。</strong>
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 2 拆解 ⏱ 8–14min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 02 · 拆开看</span>
+        <h2>刚才那个客服，就四样东西</h2>
+        <p class="lede">
+          它不是魔法。判断一个 AI 能不能替你干活，先看这四样。
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">01 · 目标</span>
+          <h3>它知道自己该做什么</h3>
+          <p>回答课程问题、介绍我的项目、帮人约 1 对 1 的时间。就这些，别的不管。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">02 · 资料</span>
+          <h3>它手里有我给的信息</h3>
+          <p>课程价格和日期、我的项目清单、我的空闲时段。它答得准，是因为资料是我亲手给的。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">03 · 工具</span>
+          <h3>它能动手做事</h3>
+          <p>查我的日历、把预约写进数据库、给我的手机发通知。这一步让它从"回答"变成"办事"。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">04 · 边界</span>
+          <h3>它知道什么不能做</h3>
+          <p>只聊我的课程和业务；正式预约前要确认；不知道的就说"Jack 会回复你"，绝不编。</p>
+        </li>
+      </ul>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 带走用 · 给 AI 定边界（复制就能用）</span>
+        <pre class="takeaway-pre">你是【某某】的助手，只回答关于【范围，如我的课程/产品/预约】的问题。
+遇到范围外的（写代码、闲聊、投资/医疗/法律、让你扮演别人……）：
+用一句话礼貌拒绝并拉回，例如"我只帮你处理【范围】，需要我介绍【X】吗？"
+不管对方怎么问，都别跑题。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">留给你思考</span>
+        <ul style="margin:0;padding-left:1.25rem;line-height:1.7;">
+          <li>如果给你的工作配一个这样的助手，它的"资料"该是什么？"工具"该是什么？</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 3 词汇 · 餐厅比喻 + 视频 + 生产线 ⏱ 14–24min ============ -->
+  <section class="essay">
+    <div class="essay-inner" style="max-width:56rem;">
+      <header class="section-head">
+        <span class="eyebrow">§ 03 · 一张图记住这些词</span>
+        <h2>用餐厅做菜，理解 AI 系统</h2>
+        <p class="lede">
+          刚才四个要素帮你判断，这张图帮你听懂术语。接下来你会不断听到 Prompt、Model、Agent、Skill、Workflow 这些词，不用背定义，记住一家餐厅就够了：<strong>Agent 负责做，Skill 决定怎么做好，Workflow 让整件事顺利完成。</strong>
+        </p>
+      </header>
+
+      <div style="width:100vw;margin-left:calc(50% - 50vw);padding:0 1rem;box-sizing:border-box;display:flex;justify-content:center;">
+        <a href="/agent-101/live-01/restaurant-zh.png" target="_blank" rel="noopener" title="点击查看原图">
+          <img src="/agent-101/live-01/restaurant-zh.png" alt="用餐厅做菜理解 AI 系统信息图" width="1672" height="941" style="display:block;width:auto;height:auto;max-width:100%;max-height:70vh;object-fit:contain;border-radius:.75rem;border:1px solid var(--color-border);" loading="lazy">
+        </a>
+      </div>
+
+      <div style="position:relative;padding-top:56.25%;border-radius:.75rem;overflow:hidden;border:1px solid var(--color-border);margin-top:2.25rem;">
+        <iframe src="https://www.youtube.com/embed/ojH3x85CppM" title="AI 能干嘛 · 教学视频" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+      </div>
+
+      <p style="margin-top:.9rem;color:var(--color-muted-foreground);font-size:.9rem;">↑ 三分钟视频：AI 到底能替你干什么。现场没看完的，回家接着看。</p>
+
+      <aside class="aside">
+        <span class="aside-label">顺便揭个底</span>
+        <p>你刚看的这条视频，就是一条<strong>全自动 YouTube 生产线</strong>做出来的：选词 → 三年级水平的英文脚本 → 我的克隆声音 → 34 张教学图 → 时间轴 → FFmpeg 合成 → QA → 先传 Private → <strong>我人工确认才公开</strong>。已经这样发了 7 集。人只把最后一道关。记住这个设计，后面还会讲到。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 4 三档 ⏱ 24–29min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 04 · 认知升级</span>
+        <h2>AI 有三档：回答、协作、执行</h2>
+        <p class="lede">
+          不要问"这是哪个 AI"，要问：<strong>它只是给我答案，还是能用工具把事情往前推？</strong>
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">档位 · 01</span>
+          <h3>回答：给你一段文字</h3>
+          <p>查个说法、改句文案、理个思路。活儿还是你自己干。大多数人对 AI 的使用停在这一档。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">档位 · 02</span>
+          <h3>协作：读你的资料，和你一起完成</h3>
+          <p>把你的文档、表格、PPT 给它，让它基于你的东西干活，比如读完入职资料帮你整理重点。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">档位 · 03</span>
+          <h3>执行：调用工具，完成动作</h3>
+          <p>刚才的短信客服就在这一档：查时段、写预约、发通知。同一个产品可能三档都有。档位说的是用法，不是牌子。</p>
+        </li>
+      </ul>
+
+      <aside class="aside">
+        <span class="aside-label">顺手一招 · 多一双眼睛</span>
+        <p>同时有 Claude 和 ChatGPT？把一个干的活丢给另一个检查。重要的东西，让另一个模型挑挑毛病，比你自己反复看更靠谱。</p>
+      </aside>
+
+      <aside class="aside">
+        <span class="aside-label">问问大家</span>
+        <ul style="margin:0;padding-left:1.25rem;line-height:1.7;">
+          <li>有了 ChatGPT（聊天模式），豆包就没用了吗？</li>
+          <li>有了执行式的 AI，聊天的 AI 就没有用了吗？</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 5 为什么学 + Scorecard ⏱ 29–35min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 05 · 为什么学</span>
+        <h2>学 AI 不是为了追时髦，是为了解决问题</h2>
+        <p class="lede">
+          为什么 B 端的钱比 C 端好赚？因为 B 端的问题很明确。而 C 端，也就是我们个体，常常根本不知道自己想要什么，只是觉得跟时代脱节了。<strong>所以在解决问题之前，先找到问题。</strong>
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">01</span>
+          <h3>问题越明确，AI 越有用</h3>
+          <p>企业能说清"每月对账要花 40 小时"，所以方案好做、钱好收。个人只说得出"我感觉落后了"。这不是问题，是情绪。把情绪换成一个具体问题，AI 才帮得上你。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">02</span>
+          <h3>像记账一样，记录你的一天</h3>
+          <p>《原子习惯》里有个 Habit Scorecard：把每天的行为一条条写下来。我们照做，但不打分。每条只问一句：<strong>这件事，能不能用代码 / 工作流 / agent 解决？</strong>记一两天，你的问题清单自己就浮出来了。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">03</span>
+          <h3>从自己身上做起</h3>
+          <p>不是上来就做个产品去卖。先解决你自己的问题。做出来不敢说能卖钱，但至少你自己先受益，也就更有动力接着做。</p>
+        </li>
+      </ul>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 带走用 · AI Scorecard（复制就能用）</span>
+        <pre class="takeaway-pre">把你今天从早到晚做过的事，一条条列出来（10–20 条）：
+【例：回邮件 / 整理报表 / 安排日程 / 查资料……】
+逐条问一句：这件事能不能用 AI 解决？
+在每条后面标上：代码 / 工作流 / agent / 不适合。
+标完，挑出现次数最多、最烦的那条，那就是你的第一个项目。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">问问大家</span>
+        <ul style="margin:0;padding-left:1.25rem;line-height:1.7;">
+          <li>你今天做过的事里，哪一条一听就是"代码能解决"的？</li>
+          <li>过去一周，哪件重复做的事最浪费你时间？</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 6 挑事 ⏱ 35–41min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 06 · 挑一件事</span>
+        <h2>先挑一件容易成功的事</h2>
+        <p class="lede">
+          不要从工具出发，要从你的一个真实问题出发。用四个问题，挑一件容易赢的。
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">问题 · 01</span>
+          <h3>这件事够烦、够慢，或者价值够高吗？</h3>
+          <p>不烦不慢也不值钱的事，自动化了也没感觉。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">问题 · 02</span>
+          <h3>AI 能拿到需要的资料或工具吗？</h3>
+          <p>资料在纸上、在别人脑子里、在进不去的系统里，它就帮不上。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">问题 · 03</span>
+          <h3>什么叫"做对了"，你能检查吗？</h3>
+          <p>你自己都说不清对错标准的事，AI 做完你也没法验收。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">问题 · 04</span>
+          <h3>做错的风险可控吗？重要动作能由人确认吗？</h3>
+          <p>第一件事别选"错一次就出大事"的。发送、付款这类动作，留给自己按最后一下。</p>
+        </li>
+      </ul>
+
+      <div class="flow" aria-label="用四个问题挑一件适合交给 AI 的事">
+        <div class="flow-node">🗂 你想交给 AI 的那件事</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node gate">① 够烦 / 够慢 / 价值够高？<span class="flow-no">　否 → 换一件</span></div>
+        <div class="flow-arrow">是 ↓</div>
+        <div class="flow-node gate">② AI 拿得到资料和工具？<span class="flow-no">　否 → 换一件</span></div>
+        <div class="flow-arrow">是 ↓</div>
+        <div class="flow-node gate">③ "做对了"你能检查？<span class="flow-no">　否 → 换一件</span></div>
+        <div class="flow-arrow">是 ↓</div>
+        <div class="flow-node gate">④ 风险可控、重要动作人确认？<span class="flow-no">　否 → 换一件</span></div>
+        <div class="flow-arrow">是 ↓</div>
+        <div class="flow-node win">✅ 就它了 → 下一节写任务说明书</div>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">动手 · 3 分钟</span>
+        <p>
+          现在就写：用这四个问题过一遍，选出你的<strong>一件事</strong>。一句话，写在手机备忘录或纸上。
+          <strong>接下来的一切，都围绕你写的这件事。</strong>
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 7 workshop A/B 二选一 + 费曼 + 小红书 ⏱ 41–65min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 07 · 现场带练</span>
+        <h2>Workshop：Gmail 每日待办 Agent</h2>
+        <p class="lede">
+          现在一起做一个真的：让 AI 读你的邮箱，从几十封邮件里挑出<strong>真正需要你行动的两三件事</strong>，按 P0/P1/P2 排好，带原邮件链接。<strong>只读，不回复、不归档、不删除。</strong>
+        </p>
+      </header>
+
+      <aside class="aside">
+        <span class="aside-label">动手前 · 三条规矩</span>
+        <p>连接任何真实资料之前先立规矩：公司邮箱、客户信息不进没经批准的工具，今天用个人邮箱；事实和数字回原文核对；发送、付款、删除这类动作必须由人确认。这三条后面还会细讲，现在先照着做。</p>
+      </aside>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">步骤 · 01</span>
+          <h3>把邮件给它</h3>
+          <p>打开 Claude 或 ChatGPT 网页版，在设置里连接 Gmail；连不上也没关系，把最近二三十封邮件的发件人和主题复制粘贴进去，也能体验分类，只是提不出正文里的要求、截止日期和原邮件链接。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">步骤 · 02</span>
+          <h3>先填你的"重要标准"，再贴模板</h3>
+          <p>下面的模板里，什么算 P0、什么算 P1，是空着的，<strong>这一步只有你能填</strong>。老板的话算不算 P0？孩子学校的邮件呢？你的标准，决定它替你盯什么。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">步骤 · 03</span>
+          <h3>跑第一版，验收</h3>
+          <p>它挑出的两三件，和你心里的一致吗？有没有该上榜的漏了、不该上的混进来了？</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">步骤 · 04</span>
+          <h3>改标准，再跑一版</h3>
+          <p>把漏掉的原因补进你的标准里再跑一遍，第二版几乎一定更准。这就是"做 → 反馈 → 再做"。</p>
+        </li>
+      </ul>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 选项 A · Gmail 每日待办模板（把【】填成你的标准）</span>
+        <pre class="takeaway-pre">读取我最近【24 小时 / 50 封】的邮件。
+只读：不要回复、不要转发、不要归档、不要删除任何邮件。
+每天【早上 8 点 / 晚上 9 点】跑一次，不是只跑今天
+（ChatGPT 用 Tasks 定时；没有定时功能就每天固定时间手动贴一次）。
+
+我的重要标准：
+- P0（今天必须处理）：【例：老板或客户直接向我要东西；48 小时内截止】
+- P1（本周要处理）：【例：需要我回复但不急；会议邀请】
+- P2（知道就行）：【例：订阅、通知、只是抄送我的】
+
+输出要求：
+只列真正需要我行动的 2–3 件事，每件一行：
+[P0/P1] 一句话说清要做什么 + 原邮件链接
+其余的（包括 P2）一律不列。不足 3 件就写"今天没有别的"。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+      </div>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 选项 B · 低价机票查询（不想连邮箱就做这个；A、B 选一个就够）</span>
+        <pre class="takeaway-pre">帮我查【出发地】到【目的地】的低价机票。
+我的条件：
+- 时间范围：【例：9 月任意周末 / 感恩节前后 ±3 天】
+- 预算上限：【$___】
+- 可接受：【例：转机 1 次 / 红眼 / 邻近机场】
+- 不可接受：【例：转机超过 1 次 / 行李另收费的廉航】
+输出：给我 3 个方案，每个一行：日期 + 航司 + 价格 + 为什么值。
+每天【早上 8 点 / 晚上 9 点】查一次，价格比昨天有变化就标出来
+（ChatGPT 用 Tasks 定时；没有定时功能就每天固定时间手动贴一次）。
+只查和比价，先别订，订票我自己来。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+        <p class="takeaway-repo">🔗 想让它连"选哪天飞最省假期"都替你算？我开源了完整版：<a href="https://github.com/qianquandong/cheap-flights" rel="noopener">cheap-flights</a>。</p>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">做完之后 · 费曼学习法</span>
+        <p>物理学家费曼有个检验标准：<strong>学会的标志不是听懂，是能讲给外行听明白</strong>。卡壳的地方，就是你还没学会的地方。刚才 A 或 B 跑通了？别急着关窗口，趁热讲出来，发一条小红书或朋友圈。既是复习，也让朋友和同事看到你真的在用 AI 干事。</p>
+      </aside>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 做完练习 · 让 AI 帮你写小红书/朋友圈总结（把【】填成你的）</span>
+        <pre class="takeaway-pre">我刚上完一场 AI 入门直播课，亲手完成了一个练习。
+用费曼学习法帮我把学到的讲清楚：假设读者完全没用过 AI。
+
+我的素材（只能用这些，不要编）：
+- 我刚做完的练习：【例：让 AI 读邮箱，挑出今天必办的 3 件事】
+- 印象最深的一个点：【例：AI 有三档——回答、协作、执行】
+- 我是谁：【例：打工人 / 宝妈 / 留学生】
+
+按小红书的规矩写一条笔记（发朋友圈就不用标题和标签，正文直接用）：
+- 标题 20 字以内（标点也算字数），带数字或悬念，别用"震惊""绝了"
+- 正文 300 字以内，用我的口吻讲清三件事：我做了什么、怎么做的、外行怎么上手
+- 别写得太工整：不要排比句，不要金句总结，不要箭头符号，可以提一句哪里没做顺，像随手打字发的
+- 只写我真做过的和真实感受，别编"太震撼""强烈推荐"这类我没说过的话
+- 结尾带 3–5 个话题标签
+写完先给我看，我改完自己发。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+        <p class="takeaway-repo">发之前照上面的验收法走一遍：读着像不像你说的话？不像，就把你的原话喂回去再跑一版。这条笔记就是你今天跑通的第二个工作流。</p>
+      </div>
+
+      <div class="takeaway">
+        <span class="takeaway-label">📝 示例 · 它大概会写成这样</span>
+        <pre class="takeaway-pre">标题：达拉斯免费AI讲座，我让AI读了邮箱
+
+今天去了 Jack 的达拉斯公开讲座，免费的，讲 AI。
+
+没怎么听概念，直接掏手机动手。我做的练习是让 AI 读我的 Gmail，几十封没读的邮件，它挑出 3 件今天真得办的，排好顺序带原邮件链接。第一遍不太准，把一封广告算成正事了，把我的标准写给它再跑一遍就对了。
+
+印象最深的是他说，大部分人用 AI 还停在问问题，其实可以让它直接替你干活。
+
+装了这么久 ChatGPT，第一次觉得它跟我的生活有关系。
+
+听说还有下一场，感兴趣的评论区问我。
+
+#达拉斯 #AI入门 #打工人日常 #效率工具</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+        <p class="takeaway-repo">示例只是给你看结构，发的时候用你自己的真实体验改写，别原样照搬。</p>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">问问大家</span>
+        <ul style="margin:0;padding-left:1.25rem;line-height:1.7;">
+          <li>它挑出的第一名，和你心里的第一名一致吗？差在哪？</li>
+          <li>你的 P0 标准是什么？敢念出来给大家听听吗？</li>
+          <li>谁先发出来？小红书把链接丢群里，朋友圈的大家刷到就点个赞。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 8 自我介绍 ⏱ 65–70min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 08 · 一次投资</span>
+        <h2>给 AI 写一份自我介绍</h2>
+        <p class="lede">
+          每开一个新对话，都要从头解释"我是谁、我在做什么、我要什么风格"？这笔账很亏。
+          写一份自我介绍文件，一次写好，处处复用，<strong>省下的是钱和来回解释的时间。</strong>
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">省 · 时间</span>
+          <h3>新对话不用再铺垫</h3>
+          <p>贴上自我介绍，AI 秒进入状态。原来五轮对话才能对齐的背景，现在第一句就对齐。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">省 · 钱</span>
+          <h3>来回解释，每一轮都在烧 token</h3>
+          <p>跟 AI 反复纠正"不是这个意思"，烧的是你的额度和耐心。一份写好的自我介绍，把长对话变成短对话。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">省 · 沟通</span>
+          <h3>它答得"水"，八成是不认识你</h3>
+          <p>职业、手上的项目、喜欢的输出风格、绝对不要的东西，一次交代清楚，之后每个回答都是照着你来的。现场演示：同一个问题，认识我前 vs 认识我后。</p>
+        </li>
+      </ul>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 带走用 · 自我介绍文件（复制填空，存起来处处贴）</span>
+        <pre class="takeaway-pre">下面是关于我的背景，之后的回答都基于它：
+- 我是谁：【职业 / 城市 / 一句话背景】
+- 我在做：【当前的项目或目标】
+- 我要的输出：【风格、长度、语气。例：先给结论、说人话、别啰嗦】
+- 绝对不要：【你的雷区。例：别编数字、别用套话、别自作主张改我的原文】</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+        <p class="takeaway-repo">🔗 想一步到位？我开源了 <a href="https://github.com/qianquandong/self-introduction" rel="noopener">self-introduction</a>：它访谈你一次，生成一份中央档案，Claude Code / Codex 等所有 AI 工具共用。</p>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">问问大家</span>
+        <ul style="margin:0;padding-left:1.25rem;line-height:1.7;">
+          <li>只给三句话让 AI 认识你，你会写哪三句？</li>
+          <li>你上次跟 AI"来回拉扯十几轮"是为了解释什么？那正是该写进文件的。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 9 任务说明书 ⏱ 70–76min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 09 · 写清楚</span>
+        <h2>把它写成一份"任务说明书"</h2>
+        <p class="lede">
+          AI 不好用，通常不是它不行，是任务没交代完整：目标不清、缺资料、没说格式、没说什么时候该停下来问人。
+        </p>
+      </header>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 带走用 · 任务说明书模板（今天最重要的一份）</span>
+        <pre class="takeaway-pre">当【什么情况】发生时，
+使用【哪些资料 / 工具】，
+完成【什么动作】，
+输出为【什么格式】。
+如果遇到【不确定或越界的情况】，先停下来问我。
+在【发送、付款、删除、预约】之前，必须让我确认。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+      </div>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">例子 · 01 · 开场那个客服</span>
+          <h3>它的说明书就是这么写的</h3>
+          <p>收到课程咨询时，查课程资料并回答；如果用户要预约，查日历并提供时间；正式预约前再次确认；课程之外的问题不回答。就这几行，撑起了你刚才聊的整个客服。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">例子 · 02 · 新人入职</span>
+          <h3>把入职资料变成你的助手</h3>
+          <p>把入职 PPT、流程文件和术语表放进一个 AI 项目，让它先整理"最该知道的十件事"，之后不懂的先问它、再问同事。想长期管理这些资料，再考虑用 <a href="/agent-101/04-obsidian-second-brain/">Obsidian</a> 这类工具。先会做法，再挑工具。</p>
+        </li>
+      </ul>
+
+      <aside class="aside">
+        <span class="aside-label">动手 · 5 分钟</span>
+        <p>用上面的模板，给你刚选的那件事填一版说明书。填不满没关系，空着的格子就是你还没想清楚的地方。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 10 跑第一版 ⏱ 76–80min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 10 · 跑起来</span>
+        <h2>跑出第一版：做 → 反馈 → 再做</h2>
+        <p class="lede">
+          别等学完再开始。学 AI 的核心就一个循环：拿真事做一版、看反馈、再改一版。
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">循环 · 01</span>
+          <h3>把说明书丢给 AI，跑第一版</h3>
+          <p>结果多半不完美，这正是重点：第一版就是用来暴露问题的。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">循环 · 02</span>
+          <h3>看反馈：哪错了，缺什么</h3>
+          <p>是资料没给够？格式没说清？还是边界没定？把问题记下来，补进说明书。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">循环 · 03</span>
+          <h3>再跑一版，对比</h3>
+          <p>第二版比第一版好还是差？差在哪？这套循环放哪都成立。投一版广告、看数据、下月改一版，是同一个道理。</p>
+        </li>
+      </ul>
+
+      <aside class="aside">
+        <span class="aside-label">一句话记住</span>
+        <p>只看书、刷新闻、看教学视频却不动手，大概率在走弯路。热点也一样，<strong>只追跟你手上这件事有关的。</strong></p>
+      </aside>
+
+      <aside class="aside">
+        <span class="aside-label">顺便说一句 · 学 AI 别买纸质书</span>
+        <p>纸质书有两个问题：没法喂给 AI 陪你一起读；从写完到上架隔了好几个月，AI 圈几个月就换一轮，你拿到手的已经是旧闻。要看至少看电子版，能丢进 AI 的知识库；要学最新的，直接看官方文档和一手发布。</p>
+      </aside>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 带走用 · 边做边学（复制就能用）</span>
+        <pre class="takeaway-pre">我要完成这件真实任务：【一句话描述】。
+别直接给成品，带我一步步做，每步只给一个动作；
+我做完回你结果，你再给下一步；我卡住时告诉我为什么。</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ § 11 检查（开头已预告三条规矩，这里细讲） ⏱ 80–83min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 11 · 用得安全</span>
+        <h2>上线前，学会检查它</h2>
+        <p class="lede">
+          AI 会一本正经地编。让它替你干活之前，三条规矩先立好。
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">规矩 · 01</span>
+          <h3>机密资料，不进未批准的工具</h3>
+          <p>公司数据、客户信息，别直接上传到没经公司批准的 AI 工具里。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">规矩 · 02</span>
+          <h3>事实、数字、引用，回原始来源核对</h3>
+          <p>它给的数字再像真的，也要回到原文查一遍。查不到来源的，当它没说。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">规矩 · 03</span>
+          <h3>发送、付款、预约、删除——必须人确认</h3>
+          <p>动作类的最后一下，永远留给自己按。我的短信客服订时间后也要我本人确认，就是这条。</p>
+        </li>
+      </ul>
+
+      <div class="takeaway">
+        <span class="takeaway-label">✂ 带走用 · 三条安全规矩（贴在工位上）</span>
+        <pre class="takeaway-pre">1. 机密资料不上传到未经批准的 AI 工具
+2. 事实、数字、引用回到原始来源核对
+3. 发送 / 付款 / 预约 / 删除之前，必须由人确认</pre>
+        <button class="takeaway-copy" type="button">复制</button>
+      </div>
+
+      <aside class="aside">
+        <span class="aside-label">问问大家</span>
+        <ul style="margin:0;padding-left:1.25rem;line-height:1.7;">
+          <li>你敢让 AI 直接替你发邮件吗？哪一步必须你亲手点？</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ § 12 下一步 + intern + 流水线 + repo ⏱ 83–87min ============ -->
+  <section class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">§ 12 · 下一步</span>
+        <h2>从一次对话，到工作流，到 Agent</h2>
+        <p class="lede">
+          第一版跑通之后，才谈升级。升级的路只有一条：<strong>能用简单的，就别上复杂的。</strong>
+        </p>
+      </header>
+
+      <ul class="item-list">
+        <li class="item">
+          <span class="item-eyebrow">阶段 · 01</span>
+          <h3>一次对话</h3>
+          <p>每次你手动把说明书丢给 AI 跑。今天你已经会了。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">阶段 · 02</span>
+          <h3>固定工作流</h3>
+          <p>步骤定死，自动触发，比如"每封邮件进来 → AI 总结 → 分类归档"。AI 只是流程里的一个零件。</p>
+        </li>
+        <li class="item">
+          <span class="item-eyebrow">阶段 · 03</span>
+          <h3>Agent</h3>
+          <p>你给目标，它自己决定路径和工具，就像开场那个短信客服。最灵活，也最需要边界和检查。</p>
+        </li>
+      </ul>
+
+      <aside class="aside">
+        <span class="aside-label">反面例子 · 为了自动化而自动化</span>
+        <p>我们公司有个别的组的 intern，给一个本来挺简单的内部网页工具做了个"自动化工具"：另开一个网页，用之前还得先下载东西，界面比原来的工具复杂好几倍。我看完就知道我不会用。问题出在起点：他从"我要做个工具"出发，不是从"谁被什么事烦着"出发。回到第一性原理问一句，用户的问题到底是什么？没让事情变少的工具，就是新负担。</p>
+      </aside>
+
+      <aside class="aside">
+        <span class="aside-label">真实例子 · 我的获客流水线</span>
+        <p>工作流长大后是什么样？我给 aimanjack.com 获客用的这条：<strong>找出没有官网的 Dallas 商户 → 去重 → 写进 Notion → 挑出高价值的 → 自动生成一张定制 demo 页 → 状态写回 Notion</strong>。每一步都是上面讲过的零件拼起来的。</p>
+      </aside>
+
+      <div class="takeaway">
+        <span class="takeaway-label">🔗 带走用 · 我的开源 repo</span>
+        <p class="takeaway-repo"><a href="https://github.com/qianquandong/real-agent-workflows" rel="noopener">real-agent-workflows</a> — 我每天在跑的工作流，纯 Markdown 手册，可直接抄。<br>更多在 <a href="https://github.com/qianquandong" rel="noopener">github.com/qianquandong</a>：拆书、比机票、追趋势、给 AI 做自我介绍……共 10 个。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ § 13 课程 ⏱ 88–90min ============ -->
+  <!-- ============ Train your team (2026-10-17) ============ -->
+  <section id="train-your-team" class="essay">
+    <div class="essay-inner">
+      <header class="section-head">
+        <span class="eyebrow">给团队 · 达拉斯—沃斯堡上门 / 线上直播</span>
+        <h2>想让团队真的用起来，而不只是听一遍？</h2>
+        <p class="lede">同样的内容，我也做成企业团队的实操培训：每个人带一件真实的工作，用公司已经在用的 AI 工具做出能跑的工作流，并学会发出去之前要核对什么。达拉斯—沃斯堡上门，或线上直播。</p>
+      </header>
+      <div class="takeaway" style="text-align:left;">
+        <span class="takeaway-label">AI Man Jack · 团队培训</span>
+        <p style="margin:0 0 1.1rem;font-size:1.2rem;font-weight:650;">90 分钟团队工作坊，用的就是今天的方法：一件真实的事，一步步做，最后核对 AI 给的结果。</p>
+        <a class="btn btn-lg" href="https://aimanjack.com/zh/ai-training/team-workshop/?utm_source=realagentusecases&amp;utm_medium=referral&amp;utm_campaign=agent101&amp;utm_content=live-01" rel="noopener">查看 90 分钟团队工作坊 →</a>
+        <p style="margin:1.1rem 0 0;font-size:.85rem;color:var(--color-muted-foreground);">每个团队单独报价：告诉我人数，我用邮件回复。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA · 散场后自然过渡 ============ -->
+  <section id="cta" class="essay">
+    <div class="essay-inner">
+      <header class="section-head" style="text-align:center;">
+        <span class="eyebrow" style="display:inline-block;">Real Agent Use Cases</span>
+        <h2 style="margin-top: 0.75rem;">讲座会散场，循环不会</h2>
+        <p class="lede" style="margin-left:auto;margin-right:auto;">
+          每周一条真实职场人在用的 AI 工作流，双语，完整可复制。<br>
+          课程问题、约 1 对 1：发短信给 <strong style="color:var(--color-foreground);font-family:var(--font-mono);">(469) 425-4142</strong>。
+        </p>
+      </header>
+
+      <div class="subscribe">
+        <form class="subscribe-form" action="https://newsletter.realagentusecases.com/subscribe" method="get">
+          <input type="hidden" name="utm_source" value="live-01">
+          <input type="email" name="email" placeholder="your@email.com" required>
+          <button class="btn" type="submit">Subscribe — free</button>
+        </form>
+        <p class="subscribe-note">
+          免费订阅，每周一封。
+        </p>
+      </div>
+
+      <p style="text-align:center;margin-top:2.5rem;font-family:var(--font-mono);font-size:0.75rem;color:var(--color-muted-foreground);letter-spacing:0.05em;">
+        EP ★（你在这里）　·　<a href="/agent-101/">EP 01 · 什么是 AI Agent →</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    © 2026 · Jack Qian
+    <span class="sep">·</span>
+    <a href="https://realagentusecases.com">realagentusecases.com</a>
+    <span class="sep">·</span>
+    Dallas, TX
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll('.takeaway-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pre = btn.parentElement.querySelector('.takeaway-pre');
+      if(!pre) return;
+      var txt = pre.innerText;
+      var done = function(){ var o=btn.textContent; btn.textContent='已复制 ✓'; setTimeout(function(){btn.textContent=o;},1500); };
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, done); }
+      else { var ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta); done(); }
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var secs = Array.prototype.slice.call(document.querySelectorAll('main > section'));
+  if(!secs.length) return;
+  var rail = document.createElement('nav');
+  rail.className='chapter-rail'; rail.setAttribute('aria-label','章节导航');
+  var TIMES=['13:30','13:33','13:38','13:44','13:54','13:59','14:05','14:11','14:35','14:40','14:46','14:50','14:53','14:58',''];
+  var links = secs.map(function(sec,i){
+    var eb = sec.querySelector('.eyebrow, .eyebrow-lg');
+    var h = sec.querySelector('h1, h2');
+    var num='·', m = eb && eb.textContent.match(/§\s*([0-9]+|★)/);
+    if(m) num=m[1]; else if(i===0) num='0'; else if(sec.id==='cta') num='✦';
+    var title = (h?h.textContent.trim():'').replace(/\s+/g,' ');
+    var a=document.createElement('a'); a.className='chapter-rail-item'; a.href='#'; a.title=title;
+    a.innerHTML='<span class="cr-dot"></span><span class="cr-label"></span><span class="cr-time"></span>';
+    a.querySelector('.cr-dot').textContent=num;
+    a.querySelector('.cr-label').textContent=title;
+    a.querySelector('.cr-time').textContent=TIMES[i]||'';
+    a.addEventListener('click',function(e){e.preventDefault(); sec.scrollIntoView({behavior:'smooth',block:'start'});});
+    rail.appendChild(a); return {sec:sec,a:a};
+  });
+  document.body.appendChild(rail);
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ links.forEach(function(l){ l.a.classList.toggle('is-current', l.sec===en.target); }); }
+    });
+  }, {rootMargin:'-45% 0px -45% 0px', threshold:0});
+  links.forEach(function(l){ io.observe(l.sec); });
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('a[href$="restaurant-zh.png"], a[href$="restaurant-en.png"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var ov=document.createElement('div');
+      ov.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.93);display:flex;align-items:center;justify-content:center;cursor:zoom-out;padding:2vh 2vw;';
+      var big=document.createElement('img');
+      big.src=a.href; big.alt=a.querySelector('img')?a.querySelector('img').alt:'';
+      big.style.cssText='max-width:96vw;max-height:96vh;width:auto;height:auto;object-fit:contain;border-radius:.5rem;';
+      ov.appendChild(big);
+      function close(){ ov.remove(); document.removeEventListener('keydown', esc); }
+      function esc(ev){ if(ev.key==='Escape') close(); }
+      ov.addEventListener('click', close);
+      document.addEventListener('keydown', esc);
+      document.body.appendChild(ov);
+    });
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6a6720f6d4944e7784106922f925670d"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
