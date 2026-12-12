@@ -98,7 +98,6 @@ h1 em{font-style:normal;color:var(--mint)}
 .box{padding:1rem 1.25rem}.box .n{display:block;margin-top:.6rem}
 .form div{border-top:1px solid var(--line);padding:1rem 0}.form{margin-top:2rem}.form dt{font-size:1.7rem;font-weight:700;letter-spacing:-.03em;color:var(--mint);line-height:1.15}.form dd{color:var(--soft)}.form q{display:block;quotes:none;color:var(--text);font-size:1.1rem;font-weight:550;line-height:1.35;margin-top:.3rem}
 .mini{counter-reset:n}.mini li{counter-increment:n;padding-left:1.8rem;position:relative}.mini li+li{margin-top:.8rem}.mini li::before{content:counter(n);position:absolute;left:0;color:var(--mint);font-weight:700}.mini strong{color:var(--text)}
-.nums{display:grid;gap:1.75rem;margin-top:2rem}.dol{font-size:4.5rem;font-weight:700;letter-spacing:-.05em;line-height:1.1;display:flex;align-items:baseline}.dol span{flex:1;min-width:2ch;border-bottom:4px solid var(--soft);margin-left:.1em;outline:0;min-height:1.1em}.dol span:focus{border-color:#fff}.real .dol{color:var(--mint)}.real .dol span{border-color:var(--mint)}.nums p+p{color:var(--soft);margin-top:.6rem;font-size:1.1rem}
 .ln3{margin-top:1.25rem}.ln3 li{border-top:1px solid var(--line);padding:.9rem 0;font-size:1.2rem;font-weight:550;line-height:1.3}
 .never{display:grid;gap:1.5rem;margin-top:2rem}.never li{padding-left:2.4rem;position:relative}.never li::before{content:"";position:absolute;left:0;top:.15rem;width:1.3rem;height:1.3rem;background:linear-gradient(45deg,transparent 43%,#fff 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,#fff 43% 57%,transparent 57%)}.never p{color:var(--soft);margin-top:.35rem}
 .ways{display:grid;gap:.7rem;margin-top:1.25rem}.ways li{border-top:1px solid var(--line);padding-top:.7rem;color:var(--text)}.ways strong{display:block;color:var(--mint)}.say p+.mini{margin-top:1.25rem}.say p strong{color:var(--text)}
@@ -139,7 +138,6 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 .n{font-size:1.25rem;padding:.6rem 1rem}.pic{min-height:11.5rem}.st{gap:.5rem}.st .n{padding:.35rem .9rem}.term code{font-size:1.25rem}.loc .pic{min-height:8.5rem;margin:1.25rem 0}
 .flow .fl{min-height:18.5rem}.leg{margin-top:.5rem}.leg .n{font-size:1.1rem}.flow+.leg+.key,.flow~.key{margin-top:1.25rem}#workflow .key{margin-top:1.25rem}#workflow .src{margin-top:.75rem}
 .form{margin:0}.form div{display:grid;grid-template-columns:9rem 1fr;gap:1.5rem;padding:1.3rem 0}.form dt{font-size:2.5rem}.form dd{font-size:1.25rem}.form q{font-size:1.6rem}
-.nums{grid-template-columns:1fr 1fr;gap:5rem;margin-top:2rem}.dol{font-size:11rem}.dol span{border-width:6px}.nums p+p{font-size:1.5rem;margin-top:1rem}
 .ln3 li{font-size:1.7rem;padding:1.3rem 0}.after{margin-top:2rem}
 .never{grid-template-columns:1fr 1fr;gap:3.5rem 4rem;margin-top:3.5rem}.never li{padding-left:4.5rem}.never li::before{width:2.8rem;height:2.8rem;top:0}.never p{font-size:1.4rem;margin-top:.6rem}
 .white h2{font-size:15rem;line-height:.9}.white .sub{font-size:4rem;margin-top:1.5rem}
@@ -425,9 +423,6 @@ Give me the 3 cheapest in a table: airline, times, price, and whether a carry-on
 Then check if leaving up to 3 days earlier or later, for the same 7 nights, is cheaper. Tell me the best dates and the price.
 Use only prices you see on the page. Do not book, sign in or enter any personal details. Stop and show me the result.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="s8-result" data-t="3:38"><div class="in"><h2>Same question, two numbers. Why?</h2>
-<div class="nums"><div><p class="dol">$<span contenteditable="true" spellcheck="false" aria-label="Price from memory"></span></p><p>From memory</p></div><div class="real"><p class="dol">$<span contenteditable="true" spellcheck="false" aria-label="Price from the website"></span></p><p>From the website, today</p></div></div>
-<p class="key">Now check it on your phone.</p><button type="button" class="open" data-d="p8">See Dec 11 prices</button></div></section>
 <section class="slide" id="catch" data-t="3:42"><div class="in two even"><div><h2>Always check these</h2><ul class="ln3"><li>Numbers, quotes or links with no source</li><li>Legal, medical, tax or money answers</li><li>Recent news and today's prices</li><li>An answer that's exactly what you hoped for</li></ul></div>
 <div><div class="card"><div class="pane"><h3>Ask this when there are numbers</h3><pre>How many rows or items did you read, and what is the total? Show me how you calculated each number, and list anything you couldn't find in what I gave you.</pre><button class="copy" type="button">Copy</button></div></div><p class="say after">Or ask a second AI to find the mistakes.</p></div></div></section>
 <section class="slide" id="discuss" data-t="3:45"><div class="in">
@@ -553,13 +548,6 @@ MY TO-DO LIST (in no order)
           <li><strong>Should be flagged:</strong> flights (no date but prices rising: do early) · garage (no deadline: a good "drop or schedule later") · no task scheduled during work hours or during the concert, practice or HOA meeting.</li>
         </ul>
       </details>
-      </div></dialog>
-<dialog id="p8"><div class="dbar"><strong>What we saw on Dec 11</strong><button type="button" class="x">Close</button></div><div class="dbody">
-        <ul>
-          <li>Mar 13 to 20, nonstop: cheapest was <strong>$378</strong> round trip on Frontier.</li>
-          <li>Mar 16 to 23, same airline, same 5:05 AM departure: <strong>$68</strong>. Three days later, $310 less.</li>
-          <li>Source: <a href="https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20MCO%20on%202027-03-13%20through%202027-03-20%20nonstop&amp;hl=en&amp;curr=USD" rel="noopener">Google Flights</a></li>
-        </ul>
       </div></dialog>
 <dialog id="p9"><div class="dbar"><strong>Ways to check a Thai website you can't read</strong><button type="button" class="x">Close</button></div><div class="dbody">
 <ul>
