@@ -102,6 +102,9 @@ h1 em{font-style:normal;color:var(--mint)}
 .never{display:grid;gap:1.5rem;margin-top:2rem}.never li{padding-left:2.4rem;position:relative}.never li::before{content:"";position:absolute;left:0;top:.15rem;width:1.3rem;height:1.3rem;background:linear-gradient(45deg,transparent 43%,#fff 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,#fff 43% 57%,transparent 57%)}.never p{color:var(--soft);margin-top:.35rem}
 .ways{display:grid;gap:.7rem;margin-top:1.25rem}.ways li{border-top:1px solid var(--line);padding-top:.7rem;color:var(--text)}.ways strong{display:block;color:var(--mint)}.say p+.mini{margin-top:1.25rem}.say p strong{color:var(--text)}
 .tag{background:var(--mint);color:#0d2a1b;border-radius:.3rem;font-weight:600;padding:.15rem .6rem;margin-bottom:1rem}
+.card .mini li::before{color:var(--brand)}.card .mini strong{color:inherit}.card .cap{color:#4a524d;font-size:.95rem;margin-top:1.1rem}.card .btn{margin-right:.4rem}
+.qh{display:flex;align-items:center;gap:1.25rem}.ab{display:grid;gap:1.25rem;margin-top:1.5rem}.ab .card{margin:0}.ab .card p+p{margin-top:.75rem}.ab .ans{background:#d3f1df;color:#123524;border-radius:.4rem;padding:.4rem .8rem;font-weight:600;width:fit-content}
+.reveal{margin-top:1.5rem;background:#fff;color:#123524;border:0;border-radius:.5rem;font-weight:600;padding:.7rem 1.4rem}.reveal:hover{background:var(--mint)}
 .own .n small{display:block;font-weight:450;font-size:.85em;margin-top:.2rem}
 .white .in{text-align:center}.white h2{font-size:5rem}
 .contact{margin-top:2.5rem}.contact h3{margin-top:1.4rem}.contact p{color:var(--soft);margin-top:.35rem}
@@ -147,7 +150,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 #connect .pic{min-height:10rem;margin:0 0 1rem}#connect .key,#local .key{margin-top:1.75rem}#connect .src,#local .src{margin-top:.9rem}
 .flow .fl{min-height:0}.flow .n{font-size:1.2rem;padding:.5rem .9rem}.flow .fl .n+.n{margin-top:.9rem}.flow .fl .n+.n::before{top:-.95rem;height:.9rem}.leg{margin-top:1.5rem}
 #local .duo{margin-top:2rem}#local .pic{min-height:7.5rem;margin:.75rem 0}#local .duo>div>p{font-size:1.3rem}#local .cap{color:#fff}
-#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}#p9 ul{margin-bottom:1.5rem}#discuss h2{max-width:56rem}#discuss .big3{margin-top:2.25rem}#discuss .key{margin-top:2rem}#discuss .open{margin-top:1.25rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
+#s6 .num{font-size:5.5rem;margin:.1rem 0 .5rem}#s6 .lead h2{font-size:2.7rem}#s6 .lead .say{font-size:1.25rem;margin-top:1rem}#s6 .mini li+li{margin-top:.6rem}.qh .num{font-size:6rem;margin:0}.ab{grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:1.5rem}.ab .card{font-size:1.45rem;line-height:1.45}.reveal{font-size:1.35rem;margin-top:2rem}#s1 .key{margin-top:1.5rem}#s1 .card{padding:1.5rem 2rem}#s1 .card h3{margin-bottom:.5rem}#s1 .ab{margin-top:1rem}#s1 .qh .num{font-size:5rem}.card .mini{font-size:1.4rem;line-height:1.5}.card .mini li{padding-left:2.4rem}.card .mini li+li{margin-top:1.2rem}.card .cap{font-size:1.1rem;margin-top:1.6rem}#my-style .card pre{font-size:1.25rem}#p9 ul{margin-bottom:1.5rem}#discuss h2{max-width:56rem}#discuss .big3{margin-top:2.25rem}#discuss .key{margin-top:2rem}#discuss .open{margin-top:1.25rem}#one-file .pic{min-height:0;margin:2rem 0 0;max-width:52rem}#one-file .big3{margin-top:2.25rem}#one-file .big3 p{font-size:1.3rem}#one-file .own .m{font-size:1.6rem;padding:1.2rem 1.6rem}#s6 .card pre.long{font-size:1.05rem;line-height:1.4}
 .dbody,.dbody pre{font-size:1.25rem}.dbar{font-size:1.4rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -175,7 +178,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <section class="slide" id="plan"><div class="in">
 <h2>Today</h2>
 <div class="plan">
-<div><p class="ph"><strong>Part 1: Beginner</strong><span>1:40</span></p><ol start="1"><li><a href="#s1">Write emails and reply to messages</a><a class="g" href="#reverse">Reverse prompting</a></li><li><a href="#s2">Read long documents and contracts</a><a class="g" href="#token">What is a token?</a></li><li><a href="#s3">Compare two options and decide</a><a class="g" href="#index">Which AI is smartest?</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a><a class="g" href="#agent">Chatbot or agent?</a></li></ol></div>
+<div><p class="ph"><strong>Part 1: Beginner</strong><span>1:40</span></p><ol start="1"><li><a href="#s1">Write emails that sound like you</a><a class="g" href="#skill">Install a skill</a> <a class="g" href="#reverse">Reverse prompting</a></li><li><a href="#s2">Read long documents and contracts</a><a class="g" href="#token">What is a token?</a></li><li><a href="#s3">Compare two options and decide</a><a class="g" href="#index">Which AI is smartest?</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a><a class="g" href="#agent">Chatbot or agent?</a></li></ol></div>
 <div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a><a class="g" href="#voice">Talk, don't type</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a> <a class="g" href="#local">Cloud or local?</a></li></ol></div>
 </div>
 <p class="foot"><span class="sw k"></span>Black slides: you practice <span class="sw gr"></span>Green slides: a new idea in plain English</p>
@@ -193,26 +196,37 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <p class="warn"><strong>Never paste passwords, Social Security, bank or card numbers.</strong> Work files only if your employer allows it.</p>
 <p class="foot">Nothing to use? Each exercise has a made-up practice file.</p>
 </div></section>
-<section class="slide" id="s1"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>1:40</span></p><p class="num">1</p><h2>Write emails and reply to messages</h2><div class="say"><p>Use an email or group chat you need to answer.</p></div><button type="button" class="open" data-d="p1">Use the practice email</button></div>
-<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Daily inbox list</button></div><div class="pane"><pre>Here is a message or email thread I need to answer:
+<section class="slide" id="s1"><div class="in">
+<p class="when"><span>Part 1</span><span>1:40</span></p><div class="qh"><p class="num">1</p><h2>Which email did AI write?</h2></div>
+<div class="ab">
+<div class="card"><h3>Email A</h3><p>Hi Karen,</p><p>I hope this email finds you well! I wanted to reach out to follow up on our recent conversation. We're thrilled to explore how our innovative powder solutions can seamlessly elevate your finishing operations. Please don't hesitate to let me know if you have any questions.</p><p class="ans" hidden>AI, with no rules</p></div>
+<div class="card"><h3>Email B</h3><p>Hi Karen,</p><p>Good talking Tuesday. You mentioned the gloss on the black is drifting between batches. I can have Sam bring panels from two lots next week so your QC team can compare. Does Wednesday or Thursday work?</p><p class="ans" hidden>Also AI, with real details and a few rules</p></div>
+</div>
+<button type="button" class="reveal">Show the answer</button><p class="key" hidden>Both. AI can sound like you, once you show it how you write.</p>
+</div></section>
+<section class="slide" id="skill"><div class="in two">
+<div class="lead"><h2>Install a skill: Humanizer</h2><div class="say"><p>A skill is a set of instructions AI keeps and uses again. This one takes out the phrases that make an email sound like a robot.</p></div><p class="src">Free, by Siqi Chen. <a href="https://github.com/blader/humanizer" rel="noopener">See it on GitHub</a>. Only install skills from people you trust.</p></div>
+<div class="card"><div class="tabs"><button type="button" aria-pressed="true">Claude</button><button type="button" aria-pressed="false">ChatGPT and others</button></div>
+<div class="pane"><ol class="mini"><li><a class="btn" href="/en/agent-101/live-01/humanizer.zip" download>Download the skill</a> Keep it zipped.</li><li>Open <a href="https://claude.ai/plugins" rel="noopener">claude.ai/plugins</a>. Click <strong>Add</strong>, then <strong>Upload plugin</strong>, and pick the file.</li><li>Start a new chat and type: <strong>Use the humanizer skill.</strong></li></ol><p class="cap">No Plugins menu? Try Customize, Skills, +, Create skill, Upload a skill. If it won't run, open Settings, Capabilities and turn on file creation. <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" rel="noopener">Claude's guide</a></p></div>
+<div class="pane" hidden><ol class="mini"><li><a class="btn" href="/en/agent-101/live-01/humanizer.md" download>Download the text file</a></li><li>Start a new chat and attach the file.</li><li>Type: <strong>Follow the instructions in this file when you edit my writing.</strong></li></ol><p class="cap">Attach it again in each new chat. ChatGPT Business, Enterprise and Edu may let you install it under Skills. <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt" rel="noopener">ChatGPT's guide</a></p></div></div>
+</div></section>
+<section class="slide" id="my-style"><div class="in two">
+<div class="lead"><h2>Teach it to write like you</h2><div class="say"><ol class="mini"><li>Show it emails you wrote yourself. Take out private details.</li><li>In the same chat, give it an email that sounds stiff.</li><li>Read the result out loud. Would you say that?</li></ol></div><button type="button" class="open" data-d="p1">Use the practice emails</button></div>
+<div class="card"><div class="tabs"><button type="button" aria-pressed="true">1. Learn my style</button><button type="button" aria-pressed="false">2. Fix a stiff email</button><button type="button" aria-pressed="false">3. Write a reply</button></div><div class="pane"><pre>Here are 3 to 5 emails I wrote myself, without AI:
+<mark>[paste them]</mark>
+
+Study how I write: how I say hello, how long my sentences are, words I use a lot, punctuation, how I ask for things, how I sign off.
+Then write my Email Style Guide in under 150 words. Include 3 phrases I really use. Leave out names and private details.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Use the humanizer skill on this email, and match my Email Style Guide:
+<mark>[paste the stiff email]</mark>
+
+Keep every name, date, number and fact the same. Don't add anything I didn't say. If it needs a detail only I know, ask me first.
+Give me the final email only.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>I need to answer this email:
 <mark>[paste it]</mark>
 
-I am <mark>[your name]</mark>. What I want to say: <mark>[your main point, or "help me decide"]</mark>
-1. Summarize it in up to 5 bullets.
-2. List every action item: what, who, due date. Point out dates that don't match and questions nobody answered.
-3. Draft a short reply from me, <mark>[friendly / firm / formal]</mark>. Use only facts from the thread. If something isn't settled, say we're confirming it. Don't guess.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Make the reply shorter and warmer. Keep every date and number the same.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre class="long">Read my emails from the last <mark>[24 hours / 50 emails]</mark>.
-Read-only: do not reply, forward, archive, or delete anything.
+What I want to say: <mark>[talk it out, messy is fine]</mark>
 
-My priority rules:
-- P0 (handle today): <mark>[e.g. my boss or my kid's school asking me for something; deadline within 48 hours]</mark>
-- P1 (handle this week): <mark>[e.g. needs my reply but not urgent; invitations]</mark>
-- P2 (just FYI): <mark>[e.g. newsletters, notifications, emails I'm only cc'd on]</mark>
-
-Output:
-List ONLY the 2–3 items that truly need my action, one line each:
-<mark>[P0/P1]</mark> one sentence on what to do + link to the original email
-Leave out everything else. If there are fewer than 3, say "nothing else today."</pre><button class="copy" type="button">Copy</button></div></div>
+Write my reply using my Email Style Guide, then use the humanizer skill on it.
+Use only facts from the email and from me. If something isn't settled, ask me. Don't guess.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
 <section class="slide green" id="reverse"><div class="in">
 <h2>Not sure what to type? Let AI ask you</h2><p class="say">This is called reverse prompting.</p>
@@ -397,40 +411,20 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
 <footer><p>More from Agent 101</p><p class="eps"><a href="/en/agent-101/">What is AI Agent</a><a href="/en/agent-101/02-multi-agent/">Multi-agent &amp; Skills</a><a href="/en/agent-101/03-ai-tools-workflows/">Tools &amp; Workflows</a><a href="/en/agent-101/04-obsidian-second-brain/">Obsidian Second Brain</a><a href="/en/agent-101/05-talk-to-ai/">Talk to AI</a><a href="/en/agent-101/06-track-ai-trends/">Track AI Trends</a></p><p>© 2026 Jack Qian · <a href="/">realagentusecases.com</a> · Dallas, TX</p></footer>
 <div class="ctl" role="group" aria-label="Slides"><a href="#plan">Plan</a><button type="button" class="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span class="pos"></span><button type="button" class="next" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" class="full" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
 <dialog id="d-qr" class="qrbig"><button type="button" class="x">Close</button><svg role="img" aria-label="QR code for this page" viewBox="0 0 41 41" class="segno"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#0a0a0a" d="M4 4.5h7m1 0h1m3 0h2m3 0h4m2 0h1m2 0h7m-33 1h1m5 0h1m1 0h4m1 0h1m2 0h1m1 0h1m4 0h2m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m10 0h1m8 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m5 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m6 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h1m1 0h1m4 0h1m1 0h1m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h2m5 0h2m1 0h1m1 0h3m-25 1h1m1 0h2m1 0h3m1 0h3m2 0h1m1 0h4m1 0h1m1 0h1m2 0h1m2 0h1m1 0h2m-31 1h1m2 0h1m1 0h3m1 0h2m3 0h1m2 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m2 0h5m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m1 0h3m1 0h2m-33 1h2m1 0h2m3 0h2m3 0h3m2 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m-33 1h2m3 0h2m1 0h1m1 0h1m1 0h1m5 0h1m3 0h3m2 0h3m1 0h2m-32 1h2m2 0h1m1 0h1m1 0h1m1 0h2m3 0h3m1 0h1m3 0h2m3 0h1m1 0h1m-29 1h9m2 0h4m1 0h2m3 0h1m1 0h1m1 0h2m-29 1h4m2 0h4m1 0h1m3 0h1m2 0h5m1 0h2m2 0h2m-29 1h1m1 0h3m3 0h2m3 0h1m2 0h5m2 0h2m1 0h3m-31 1h1m7 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h2m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h1m3 0h3m2 0h3m4 0h2m1 0h1m-27 1h2m1 0h3m3 0h3m3 0h2m1 0h2m1 0h2m1 0h1m-23 1h1m2 0h2m3 0h1m3 0h2m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-33 1h2m6 0h1m4 0h3m2 0h2m3 0h4m2 0h2m1 0h1m-31 1h2m1 0h3m1 0h1m1 0h1m1 0h1m2 0h3m2 0h4m1 0h1m1 0h1m1 0h3m-32 1h1m1 0h1m1 0h1m3 0h4m3 0h1m1 0h2m2 0h1m2 0h3m1 0h1m2 0h1m-33 1h1m2 0h4m2 0h4m1 0h2m1 0h1m2 0h1m1 0h1m1 0h5m-21 1h5m2 0h5m1 0h4m3 0h2m-30 1h7m1 0h6m2 0h1m2 0h2m2 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h4m2 0h1m1 0h1m3 0h5m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h6m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m4 0h1m4 0h1m3 0h1m1 0h1m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h4m1 0h2m1 0h2m-31 1h1m5 0h1m3 0h1m1 0h1m1 0h5m1 0h1m3 0h1m1 0h3m3 0h1m-33 1h7m1 0h4m3 0h3m1 0h3m3 0h1m2 0h1m1 0h1"/></svg><p>realagentusecases.com/everyday-ai</p></dialog>
-<dialog id="p1"><div class="dbar"><strong>Practice thread: you are Sam</strong><button type="button" class="x">Close</button></div><div class="dbody">
-      <div class="takeaway practice">
-        <span class="takeaway-label">Copy this into your chat. All names are made up.</span>
-        <pre class="takeaway-pre">From: Coach Rivera · Mon, Dec 7, 2026, 8:12 PM
-To: Tigers U10 parents
-Subject: End-of-season party
-Hi all! Great season. Let's do the party Saturday, Dec 19 at Oak Grove Park, pavilion B, 11 AM to 1 PM. I'll bring the trophies. Can someone handle pizza and someone handle drinks? Please reply by Friday, Dec 11 so I can confirm numbers with the park.
+<dialog id="p1"><div class="dbar"><strong>Practice emails: you are Sam</strong><button type="button" class="x">Close</button></div><div class="dbody">
+<div class="takeaway"><span class="takeaway-label">Emails Sam wrote. Use these for step 1. All names are made up.</span><pre>Hey Priya, got the pizza money from 6 families so far. Still waiting on two. I'll nudge them tonight. Sam
 
-From: Priya Shah · Mon, Dec 7, 9:03 PM
-I can do pizza! Thinking 6 large pizzas for 14 kids plus siblings. Does anyone know if the pavilion needs a deposit? Last year they charged us.
+Hi Mark, thanks for driving Saturday! Can you grab Leo too? He'll be out front at 8:15. I owe you a coffee. Sam
 
-From: Mark Chen · Tue, Dec 8, 7:45 AM
-Drinks are on me: juice boxes and water. Just to confirm, the party is Sunday the 19th, right? My calendar says Sunday.
+Hi Ms. Green, Max was out Thursday with a cold. Anything he should make up? We can work on it this weekend. Thanks so much, Sam</pre><button class="takeaway-copy" type="button">Copy</button></div>
+<div class="takeaway"><span class="takeaway-label">A stiff email. Use this for step 2.</span><pre>Dear Coach Rivera,
 
-From: Dana Lopez · Tue, Dec 8, 12:30 PM
-We'll be there, 2 kids + 1 sibling. Ella has a nut allergy, so please no nut toppings or snacks with nuts. I can bring plates and napkins.
+I hope this email finds you well! I wanted to reach out regarding the upcoming end-of-season party on Saturday, December 19 at 11 AM. We are thrilled to confirm that our family of four will be attending this wonderful celebration. Additionally, I would be more than happy to contribute dessert, ensuring a seamless and memorable experience for everyone. Please do not hesitate to let me know if there are any allergies I should be aware of.
 
-From: Coach Rivera · Wed, Dec 9, 6:10 PM
-Thanks everyone. Sam, can you collect $10 per family for pizza and send it to Priya by Wednesday the 16th? I still need RSVPs from 5 families.
-
-From: Priya Shah · Thu, Dec 10, 10:02 PM
-Sam, Venmo works best for me. Also, should I get one gluten-free pizza? Still waiting on the deposit question too.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Check your result · show the answers</summary>
-        <ul>
-          <li><strong>Date mismatch:</strong> Coach says <em>Saturday, Dec 19</em>. Mark says <em>Sunday the 19th</em>. Dec 19, 2026 is a Saturday. Nobody has confirmed it to Mark.</li>
-          <li><strong>Unanswered:</strong> (1) Does the pavilion need a deposit? (asked twice by Priya) (2) Should Priya get a gluten-free pizza? (3) Mark's Saturday or Sunday question.</li>
-          <li><strong>Action items (7):</strong> Priya: 6 large pizzas, for Dec 19 · Mark: juice boxes and water, Dec 19 · Dana: plates and napkins, Dec 19 · Coach: trophies, Dec 19 · Coach: confirm numbers with the park (after RSVPs) · Sam: collect $10 per family and send it to Priya by Venmo, by Wed, Dec 16 · 5 families: RSVP by Fri, Dec 11.</li>
-          <li><strong>Must be in the reply:</strong> nut allergy (no nuts) if it mentions food; $10 per family by Wed, Dec 16 via Venmo. <strong>Must not:</strong> invent a deposit answer, or say Sunday.</li>
-        </ul>
-      </details>
-      </div></dialog>
+Warm regards,
+Sam</pre><button class="takeaway-copy" type="button">Copy</button></div>
+<details class="answer"><summary>Check your result</summary><ul><li><strong>Still there:</strong> Saturday, December 19, 11 AM, four people, dessert, and the question about allergies.</li><li><strong>Gone:</strong> "I hope this email finds you well," "thrilled," "seamless and memorable experience."</li><li><strong>Nothing new:</strong> no kind of dessert, no extra promise.</li></ul></details>
+</div></dialog>
 <dialog id="p2"><div class="dbar"><strong>Practice lease renewal</strong><button type="button" class="x">Close</button></div><div class="dbody">
       <div class="takeaway practice">
         <span class="takeaway-label">Copy this into your chat. All names are made up.</span>
@@ -561,6 +555,8 @@ Thai: <mark>[paste]</mark></pre><button class="takeaway-copy" type="button">Copy
     var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent=o;},1500);};
     var fb=function(){var a=document.createElement('textarea');a.value=txt;a.style.cssText='position:fixed;opacity:0';btn.parentElement.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}a.remove();done();};
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(done,fb);else fb();});});
+  // quiz answer
+  $('.reveal').forEach(function(b){b.addEventListener('click',function(){$('[hidden]',b.closest('.slide')).forEach(function(x){x.hidden=false;});b.hidden=true;});});
   // dialogs
   $('.open').forEach(function(b){b.addEventListener('click',function(){document.getElementById(b.dataset.d).showModal();});});
   $('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.x'))d.close();});});
