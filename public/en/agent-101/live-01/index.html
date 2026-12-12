@@ -1096,6 +1096,20 @@
   .hero-qr span{font-size:.95rem;color:var(--color-foreground)}
   @media (min-width:768px){.hero{padding-top:3rem}}
   @media (max-width:640px){.hero-qr{margin-bottom:2rem}.hero-qr svg{width:150px;height:150px}}
+  .idea{margin-top:2.5rem;border:1px solid var(--color-border);border-radius:.75rem;background:var(--color-muted);padding:1.5rem;scroll-margin-top:8rem}
+  .idea-label,.cells span{display:block;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#5cb98a}
+  .idea>h3{font-size:1.3rem;font-weight:650;line-height:1.3;margin:.6rem 0 .6rem;letter-spacing:var(--tracking-tight)}
+  .idea-lede{margin:0;line-height:1.65;color:var(--color-muted-foreground)}
+  .cells{display:grid;gap:1px;background:var(--color-border);border:1px solid var(--color-border);border-radius:.5rem;overflow:hidden;margin-top:1.25rem}
+  .cells>div{background:var(--color-background);padding:1.1rem}
+  .cells h4{font-size:1rem;font-weight:650;margin:.5rem 0 .4rem;line-height:1.35}
+  .cells p{margin:0;font-size:.92rem;line-height:1.6;color:var(--color-muted-foreground)}
+  .cells p.eg{margin-top:.7rem;color:var(--color-foreground)}
+  .idea-key{margin:1.25rem 0 0;line-height:1.6;font-weight:600}
+  .idea .takeaway{margin-top:1.25rem}
+  .idea table.rank{margin-top:1.25rem;background:var(--color-background)}
+  .plus{font-size:.85em;color:var(--color-muted-foreground)}
+  @media (min-width:768px){.cells.c2{grid-template-columns:1fr 1fr}.cells.c3{grid-template-columns:1fr 1fr 1fr}}
 </style>
 </head>
 <body>
@@ -1199,9 +1213,9 @@
       <table class="dt">
         <tr><th>Time</th><th>What</th></tr>
         <tr><td><span class="mono">1:30</span></td><td>Welcome</td></tr>
-        <tr><td><span class="mono">1:40</span></td><td><strong>Part 1: Beginner</strong><br>1. <a href="#s1">Write emails and reply to messages</a><br>2. <a href="#s2">Read long documents and contracts, and pull out the key points</a><br>3. <a href="#s3">Compare two options and make a decision</a><br>4. <a href="#s4">Turn a messy to-do list into a plan</a></td></tr>
+        <tr><td><span class="mono">1:40</span></td><td><strong>Part 1: Beginner</strong><br>1. <a href="#s1">Write emails and reply to messages</a> <span class="plus">+ <a href="#reverse">reverse prompting</a></span><br>2. <a href="#s2">Read long documents and contracts, and pull out the key points</a> <span class="plus">+ <a href="#token">what a token is</a></span><br>3. <a href="#s3">Compare two options and make a decision</a> <span class="plus">+ <a href="#index">which AI is smartest now</a></span><br>4. <a href="#s4">Turn a messy to-do list into a plan</a> <span class="plus">+ <a href="#agent">chatbot or agent</a></span></td></tr>
         <tr><td><span class="mono">2:45</span></td><td>Break, 10 minutes</td></tr>
-        <tr><td><span class="mono">2:55</span></td><td><strong>Part 2: Advanced</strong><br>5. <a href="#s5">A simple question formula that works in any AI tool</a><br>6. <a href="#s6">Get AI to remember your background</a><br>7. <a href="#s7">Turn tasks you do often into reusable templates</a><br>8. <a href="#s8">Spot when AI is making things up, and know what never to paste in</a></td></tr>
+        <tr><td><span class="mono">2:55</span></td><td><strong>Part 2: Advanced</strong><br>5. <a href="#s5">A simple question formula that works in any AI tool</a><br>6. <a href="#s6">Get AI to remember your background</a> <span class="plus">+ <a href="#connect">API, MCP, CLI</a></span><br>7. <a href="#s7">Turn tasks you do often into reusable templates</a> <span class="plus">+ <a href="#workflow">code, workflow, agent</a></span><br>8. <a href="#s8">Spot when AI is making things up, and know what never to paste in</a> <span class="plus">+ <a href="#local">cloud or local</a></span></td></tr>
         <tr><td><span class="mono">3:52</span></td><td>Wrap-up and questions</td></tr>
       </table>
     </div>
@@ -1307,6 +1321,23 @@ Leave out everything else. If there are fewer than 3, say "nothing else today."<
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       </details>
+      <div class="idea" id="reverse">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>Reverse prompting: let the AI ask you</h3>
+        <p class="idea-lede">A prompt is just what you type to the AI. Usually you ask and it answers. Turn it around: the AI asks, you answer, then it writes. Use it whenever you don't know what to type.</p>
+        <div class="cells c2">
+          <div><span>Normal</span><h4>You ask, AI answers</h4><p>You have to think of every detail yourself.</p><p class="eg">"Write an invitation to my Saturday dinner."</p></div>
+          <div><span>Reverse</span><h4>AI asks, you answer</h4><p>It finds out what's missing before it writes.</p><p class="eg">"Ask me questions first, then write my dinner invitation."</p></div>
+        </div>
+      <div class="takeaway">
+        <span class="takeaway-label">↩ Reverse prompt · try it now</span>
+        <pre class="takeaway-pre">I need to answer a message and I'm not sure what to say. Don't write it yet.
+Ask me one question at a time, up to 5: who it's to, what happened, what I want.
+Then write the reply in my words.
+Last, show me the prompt I could have typed to get this in one go.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      </div>
     </div>
   </section>
 
@@ -1331,6 +1362,11 @@ If something isn't in the document, say so. Don't guess.</pre>
       <div class="takeaway">
         <span class="takeaway-label">✂ Follow-up</span>
         <pre class="takeaway-pre">Quote the exact sentence for each fee so I can find it.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">↩ Reverse prompt</span>
+        <pre class="takeaway-pre">Before you explain this document, ask me 3 questions about my situation and what worries me. Then tell me only the parts that matter to me.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <details class="extra">
@@ -1370,6 +1406,17 @@ Questions: call the leasing office.</pre>
         <span class="aside-label">Before you sign</span>
         <p>For a lease, loan or legal contract, ask a professional too.</p>
       </aside>
+      <div class="idea" id="token">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>What is a token?</h3>
+        <p class="idea-lede">AI doesn't read whole words. It chops text into small pieces called tokens. Think of eating a meal in bites: some words are one bite, long words take a few.</p>
+        <div class="cells c3">
+          <div><span>Size</span><h4>100 tokens ≈ 75 words</h4><p>A rough guide for English text.</p><p class="eg">A 300-word email is about 400 tokens.</p></div>
+          <div><span>Limit</span><h4>AI can only hold so many</h4><p>Your messages, files and its answers all count. Very long chats can lose track of the beginning.</p><p class="eg">New task? Start a new chat.</p></div>
+          <div><span>Cost</span><h4>Tokens are the meter</h4><p>Companies that build with AI usually pay by the token. On your plan, longer files and chats can use up your limit faster.</p><p class="eg">Paste the pages you need, not the whole book.</p></div>
+        </div>
+        <p class="note">Source: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="noopener">OpenAI, What are tokens</a>. See your own text chopped up: <a href="https://platform.openai.com/tokenizer" rel="noopener">OpenAI tokenizer</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -1378,7 +1425,7 @@ Questions: call the leasing office.</pre>
       <header class="section-head">
         <span class="eyebrow">§ 03 · Part 1 · Beginner · 2:16</span>
         <h2>Compare two options and make a decision</h2>
-        <p class="lede">Two phones, two summer camps, two job offers, lease or buy. Make the AI ask you questions first.</p>
+        <p class="lede">Two phones, two summer camps, two job offers, lease or buy. The prompt below makes the AI ask you questions first. That's reverse prompting again.</p>
       </header>
       <div class="takeaway">
         <span class="takeaway-label">✂ Prompt</span>
@@ -1430,6 +1477,26 @@ OPTION B · CableMax 600
         <span class="aside-label">Your call</span>
         <p>Confirm prices and rules on the official site. It's advice; the decision is yours.</p>
       </aside>
+      <div class="idea" id="index">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>Which AI is the smartest right now?</h3>
+        <p class="idea-lede">The app is the car; the model is the engine inside it. ChatGPT, Claude and Gemini are apps. The names below are engines. The Intelligence Index gives each engine one score from 9 tests, like a report card.</p>
+        <table class="dt rank">
+          <tr><th>#</th><th>Model</th><th>Made by</th><th>Score</th></tr>
+          <tr><td>1</td><td>Claude Fable 5.2</td><td>Anthropic</td><td><strong>65</strong></td></tr>
+          <tr><td>2</td><td>GPT-6.3 Astra</td><td>OpenAI</td><td><strong>64</strong></td></tr>
+          <tr><td>3</td><td>Gemini 4 Neon</td><td>Google</td><td><strong>62</strong></td></tr>
+          <tr><td>4</td><td>Gemini 4 Carbon</td><td>Google</td><td><strong>60</strong></td></tr>
+          <tr><td>5</td><td>Claude Opus 5.5</td><td>Anthropic</td><td><strong>59</strong></td></tr>
+          <tr><td>6</td><td>GPT-6.2 Sol</td><td>OpenAI</td><td><strong>57</strong></td></tr>
+          <tr><td>7</td><td>Claude Sonnet 5.5</td><td>Anthropic</td><td><strong>55</strong></td></tr>
+          <tr><td>8</td><td>Gemini 4 Hydrogen</td><td>Google</td><td><strong>54</strong></td></tr>
+          <tr><td>9</td><td>GPT-6.1 Terra</td><td>OpenAI</td><td><strong>51</strong></td></tr>
+          <tr><td>10</td><td>Gemini 4 Argon</td><td>Google</td><td><strong>51</strong></td></tr>
+        </table>
+        <p class="idea-key">A high score doesn't mean best for you. For everyday emails and lists, pick the app you like using.</p>
+        <p class="note">Source: <a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener">Artificial Analysis Intelligence Index</a> v5.0.2, checked Dec 11, 2026. Each model's best score, at its highest setting; what you get in a free plan may be a smaller model or a lower setting. The ranking changes often.</p>
+      </div>
     </div>
   </section>
 
@@ -1454,6 +1521,12 @@ Keep it to one page. Use only what I gave you.</pre>
       <div class="takeaway">
         <span class="takeaway-label">✂ Follow-up</span>
         <pre class="takeaway-pre">Put it in a format I can paste into my calendar.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">↩ Reverse prompt</span>
+        <pre class="takeaway-pre">Don't plan yet. Interview me about my week, one question at a time, up to 6 questions: deadlines, how long things take, what I can drop, who can help.
+Then make the plan.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <details class="extra">
@@ -1492,6 +1565,16 @@ MY TO-DO LIST (in no order)
         </ul>
       </details>
       </details>
+      <div class="idea" id="agent">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>Chatbot or agent: what's the difference?</h3>
+        <p class="idea-lede">Say you're having 6 people over for dinner on Saturday.</p>
+        <div class="cells c2">
+          <div><span>Chatbot</span><h4>It tells you</h4><p>You ask, it answers with words. Then it waits for you.</p><p class="eg">Gives you a menu and a shopping list. You do the shopping.</p></div>
+          <div><span>Agent</span><h4>It does it</h4><p>You give it a goal and tools, such as a web browser or your calendar. It takes steps until it's done.</p><p class="eg">Opens the store website, fills the cart, adds dinner to your calendar, and stops before paying.</p></div>
+        </div>
+        <p class="idea-key">A chatbot gives you the recipe. An agent goes into the kitchen. The same app can do both: ChatGPT has a normal chat and an agent mode.</p>
+      </div>
       <aside class="aside">
         <span class="aside-label">Break · 2:45 to 2:55</span>
         <p>Keep your chats open. We build on them in Part 2.</p>
@@ -1542,7 +1625,7 @@ Check: [show the totals / quote the source]. If something isn't in what I gave y
   <section id="s6" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 06 · Part 2 · Advanced · 3:10</span>
+        <span class="eyebrow">§ 06 · Part 2 · Advanced · 3:07</span>
         <h2>Get AI to remember your background so you don't have to repeat yourself</h2>
         <p class="lede">Write one short profile: who you are, what you're working on, how you like answers. Use it everywhere.</p>
       </header>
@@ -1552,7 +1635,7 @@ Check: [show the totals / quote the source]. If something isn't in what I gave y
         <li class="item"><span class="item-eyebrow">Step · 03</span><h3>Test it</h3><p>Open a brand-new chat and ask: "What do you know about how I like answers?"</p></li>
       </ul>
       <div class="takeaway">
-        <span class="takeaway-label">✂ Master Profile interview</span>
+        <span class="takeaway-label">↩ Reverse prompt · Master Profile interview</span>
         <pre class="takeaway-pre">Interview me to write my Master Profile: a short file I'll give AI tools so they know who I am and how I like answers.
 Ask me one question at a time, up to 20 questions. Cover: what I do, my household and schedule, the tasks I'd most like help with, the tools and apps I use, words or abbreviations I use that you might not know, and how I want answers (length, tone, format, language).
 Let me skip any question.
@@ -1564,13 +1647,25 @@ When we're done, write the profile in the first person, under 400 words, with he
         <pre class="takeaway-pre">Here's my Master Profile. Here's what changed: [say it]. Update it, keep it under 400 words, and tell me what you changed.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
+      <div class="idea" id="connect">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>API, MCP, CLI: how AI reaches your other apps</h3>
+        <p class="idea-lede">Now AI knows about you. But it can't see your calendar or files unless something connects them. You'll hear three names for how.</p>
+        <div class="cells c3">
+          <div><span>API</span><h4>A service window</h4><p>How one program asks another program for something. Like a drive-through: a set menu and a set way to order.</p><p class="eg">A weather app uses an API to get today's forecast.</p></div>
+          <div><span>MCP</span><h4>One plug that fits</h4><p>A shared standard for connecting AI to apps. Like USB-C: one kind of plug for many devices.</p><p class="eg">Connect your calendar to your AI, then ask "Am I free Saturday?"</p></div>
+          <div><span>CLI</span><h4>Typing commands</h4><p>Controlling a computer by typing instead of clicking. Like passing the kitchen a short written order.</p><p class="eg">Type one line to rename 500 photos. Coding agents work this way a lot.</p></div>
+        </div>
+        <p class="idea-key">You don't need to build any of these. In everyday use, you click "Connect". Connect only what you need, and read what it's allowed to do first.</p>
+        <p class="note">API = application programming interface. MCP = Model Context Protocol. CLI = command-line interface. They work together: an MCP connection often uses an API behind it. Source: <a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">What is MCP</a>.</p>
+      </div>
     </div>
   </section>
 
   <section id="s7" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 07 · Part 2 · Advanced · 3:25</span>
+        <span class="eyebrow">§ 07 · Part 2 · Advanced · 3:21</span>
         <h2>Turn tasks you do often into reusable templates</h2>
         <p class="lede">Every prompt on this page is already a template: that's why it has [brackets]. Now make your own.</p>
       </header>
@@ -1579,6 +1674,14 @@ When we're done, write the profile in the first person, under 400 words, with he
         <pre class="takeaway-pre">Turn the prompt I used earlier in this chat into a reusable template.
 Replace the specific details with [brackets], keep the parts that made the answer good, and add one line at the top saying when to use it.
 Keep it under 120 words.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">↩ Reverse prompt · work backward from something good</span>
+        <pre class="takeaway-pre">Here is a finished [email / post / report] I really like:
+[paste it]
+
+Tell me what makes it good. Then write the prompt that would produce something like it, with [brackets] for the parts that change.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <div class="takeaway">
@@ -1608,13 +1711,25 @@ Then pick the most frequent, most annoying line. That's your first project.</pre
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       </details>
+      <div class="idea" id="workflow">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>Code, workflow, agent: who decides the steps?</h3>
+        <p class="idea-lede">Your template still needs you to press the button. Here are three ways to have the work run by itself. Same dinner, three ways to handle the guests' replies.</p>
+        <div class="cells c3">
+          <div><span>Code</span><h4>Fixed rules, no AI needed</h4><p>A person writes exact instructions. Same input, same result, every time.</p><p class="eg">Someone replies yes → send the same thank-you email.</p></div>
+          <div><span>Workflow</span><h4>Fixed steps, AI helps</h4><p>A person sets the order. AI does the steps that need reading or writing.</p><p class="eg">Reply comes in → AI writes a personal thank-you → you approve → send.</p></div>
+          <div><span>Agent</span><h4>A goal, AI picks the steps</h4><p>You say what you want. AI decides what to do next, and changes course when something goes wrong.</p><p class="eg">"Get everyone's answer by Friday." It works out who to remind and what to say, and asks you before sending.</p></div>
+        </div>
+        <p class="idea-key">Vending machine, recipe card, cook. Start with the simplest one that does the job.</p>
+        <p class="note">Based on: <a href="https://www.anthropic.com/engineering/building-effective-agents" rel="noopener">Anthropic, Building effective agents</a>.</p>
+      </div>
     </div>
   </section>
 
   <section id="s8" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 08 · Part 2 · Advanced · 3:37</span>
+        <span class="eyebrow">§ 08 · Part 2 · Advanced · 3:34</span>
         <h2>Spot when AI is making things up, and know what never to paste in</h2>
         <p class="lede">It sounds just as sure when it's wrong. Let's catch it live.</p>
       </header>
@@ -1694,6 +1809,17 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
         <li class="item"><span class="item-eyebrow">03</span><h3>Other people's private details</h3><p>Health, money or family matters that aren't yours to share.</p></li>
         <li class="item"><span class="item-eyebrow">04</span><h3>Confidential work files</h3><p>Unless your employer allows it, in a tool they approve.</p></li>
       </ul>
+      <div class="idea" id="local">
+        <span class="idea-label">Plain English · 3 minutes</span>
+        <h3>Cloud or local: where does the AI run?</h3>
+        <p class="idea-lede">This decides where your words go when you press Enter.</p>
+        <div class="cells c2">
+          <div><span>Cloud</span><h4>On the company's computers</h4><p>ChatGPT, Claude and Gemini work this way. You get the strongest models on any laptop or phone. Needs internet, and what you type is sent to the company.</p><p class="eg">Like ordering delivery: big kitchen, but they see your order.</p></div>
+          <div><span>Local</span><h4>On your own computer</h4><p>You download a model and run it with a free app such as Ollama or LM Studio. It can work offline and your text stays with you. Needs a strong computer, and models that fit on one are usually less capable.</p><p class="eg">Like cooking at home: private, but only as good as your kitchen.</p></div>
+        </div>
+        <p class="idea-key">Just starting? Use the cloud, and follow the "never paste in" list above.</p>
+        <p class="note">Links: <a href="https://ollama.com/" rel="noopener">Ollama</a> · <a href="https://lmstudio.ai/" rel="noopener">LM Studio</a>. Ollama also offers cloud models, so check that the one you pick runs on your computer.</p>
+      </div>
     </div>
   </section>
 
@@ -1768,7 +1894,7 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
   if(!secs.length) return;
   var rail = document.createElement('nav');
   rail.className='chapter-rail'; rail.setAttribute('aria-label','Sections');
-  var TIMES=['1:15','1:30','1:33','1:40','1:58','2:16','2:31','2:55','3:10','3:25','3:37','3:52',''];
+  var TIMES=['1:15','1:30','1:33','1:40','1:58','2:16','2:31','2:55','3:07','3:21','3:34','3:52',''];
   var links = secs.map(function(sec,i){
     var eb = sec.querySelector('.eyebrow, .eyebrow-lg');
     var h = sec.querySelector('h1, h2');
