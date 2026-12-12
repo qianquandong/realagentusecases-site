@@ -1089,6 +1089,8 @@
   details.extra>summary{cursor:pointer;padding:1rem 0;font-size:.95rem;color:var(--color-foreground)}
   details.extra[open]{padding-bottom:1.25rem}
   details.extra>.takeaway:first-of-type{margin-top:.25rem}
+  .q-short{display:none}
+  @media (max-width:640px){.q-long{display:none}.q-short{display:inline}}
 </style>
 </head>
 <body>
@@ -1098,7 +1100,7 @@
     <a href="/" class="brand">realagentusecases.com</a>
     <div class="nav-right">
       <a href="/en/news/" class="nav-link">News</a>
-      <a class="btn" href="#cta">Subscribe</a>
+      <a class="btn" href="https://aimanjack.com/contact/quote/?utm_source=realagentusecases&amp;utm_medium=referral&amp;utm_campaign=agent101&amp;utm_content=live-01-nav" rel="noopener" style="white-space:nowrap;"><span class="q-long">Get AI training quote</span><span class="q-short">Get a quote</span></a>
     </div>
   </div>
 </nav>
@@ -1708,38 +1710,18 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
   </section>
 
   <!-- ============ Train your team ============ -->
-  <section id="train-your-team" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">For teams · Dallas–Fort Worth &amp; live online</span>
-        <h2>Want your team to do this at work?</h2>
-        <p class="lede">Today was the free version of our paid team training. For a business, every exercise is built from your team's own files and the AI tool your company already uses, with printed answer cards for the checkers. Onsite in Dallas–Fort Worth or live online.</p>
-      </header>
-      <div class="takeaway" style="text-align:left;">
-        <span class="takeaway-label">AI Man Jack · Team training</span>
-        <p style="margin:0 0 1.1rem;font-size:1.2rem;font-weight:650;">Same method as today: a real task, step by step, then check what the AI gave back.</p>
-        <a class="btn btn-lg" href="https://aimanjack.com/ai-training/team-workshop/?utm_source=realagentusecases&amp;utm_medium=referral&amp;utm_campaign=agent101&amp;utm_content=live-01" rel="noopener">See the team workshop →</a>
-        <p style="margin:1.1rem 0 0;font-size:.85rem;color:var(--color-muted-foreground);">Every program is quoted for your team: tell me the headcount and I reply by email.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CTA ============ -->
   <section id="cta" class="essay">
     <div class="essay-inner">
       <header class="section-head" style="text-align:center;">
-        <span class="eyebrow" style="display:inline-block;">Real Agent Use Cases</span>
-        <h2 style="margin-top: 0.75rem;">The workshop ends. The habit doesn't.</h2>
+        <span class="eyebrow" style="display:inline-block;">For teams · Dallas–Fort Worth &amp; live online</span>
+        <h2 style="margin-top: 0.75rem;">Want your team to do this at work?</h2>
         <p class="lede" style="margin-left:auto;margin-right:auto;">
-          One real AI workflow that working people actually use, every week. Bilingual, fully copyable.
+          Same method as today, built from your team's own files and the AI tool your company already uses.
         </p>
       </header>
-      <div class="subscribe">
-        <form class="subscribe-form" action="https://newsletter.realagentusecases.com/subscribe" method="get"><input type="hidden" name="utm_source" value="live-01">
-          <input type="email" name="email" placeholder="your@email.com" required>
-          <button class="btn" type="submit">Subscribe — free</button>
-        </form>
-        <p class="subscribe-note">Free, one email a week.</p>
+      <div style="text-align:center;">
+        <a class="btn btn-lg" href="https://aimanjack.com/contact/quote/?utm_source=realagentusecases&amp;utm_medium=referral&amp;utm_campaign=agent101&amp;utm_content=live-01" rel="noopener">Get AI training quote</a>
+        <p style="margin:1.1rem 0 0;font-size:.85rem;color:var(--color-muted-foreground);">Every program is quoted for your team. Tell me the headcount and I reply by email.</p>
       </div>
     </div>
   </section>
@@ -1777,7 +1759,7 @@ Use only prices you see on the page. Do not book, sign in or enter any personal 
   if(!secs.length) return;
   var rail = document.createElement('nav');
   rail.className='chapter-rail'; rail.setAttribute('aria-label','Sections');
-  var TIMES=['1:15','1:30','1:33','1:40','1:58','2:16','2:31','2:55','3:10','3:25','3:37','3:52','',''];
+  var TIMES=['1:15','1:30','1:33','1:40','1:58','2:16','2:31','2:55','3:10','3:25','3:37','3:52',''];
   var links = secs.map(function(sec,i){
     var eb = sec.querySelector('.eyebrow, .eyebrow-lg');
     var h = sec.querySelector('h1, h2');
