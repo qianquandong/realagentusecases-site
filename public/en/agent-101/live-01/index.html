@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Prompts, practice files and answer cards from Jack Qian's free hands-on workshop in Dallas on Dec 12, 2026: AI for everyday life, beginner to advanced.">
+<meta name="description" content="Every prompt from Jack Qian's free hands-on workshop in Dallas on Dec 12, 2026. AI for everyday life: emails, documents, decisions, to-do lists, templates.">
 <title>AI for Everyday Life · Dallas, Dec 12 · Real Agent Use Cases</title>
 <link rel="canonical" href="https://realagentusecases.com/en/agent-101/live-01/">
 
@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Real Agent Use Cases">
 <meta property="og:title" content="Agent 101 · Live · AI for Everyday Life, Beginner to Advanced">
-<meta property="og:description" content="The free Dallas workshop: four beginner exercises, the question formula, your AI profile, a live agent demo and a six-part scored challenge.">
+<meta property="og:description" content="Free hands-on workshop in Dallas. Part 1: emails, long documents, decisions, to-do lists. Part 2: the question formula, memory, templates, spotting mistakes.">
 <meta property="og:url" content="https://realagentusecases.com/en/agent-101/live-01/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://realagentusecases.com/og/agent-101/opengraph-image">
@@ -23,7 +23,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Agent 101 · Live in Dallas · Dec 12">
-<meta name="twitter:description" content="AI for everyday life, beginner to advanced. Every prompt and practice file.">
+<meta name="twitter:description" content="AI for everyday life, beginner to advanced. Every prompt, ready to copy.">
 <meta name="twitter:image" content="https://realagentusecases.com/og/agent-101/opengraph-image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1085,6 +1085,10 @@
   .cr-time{font-family:var(--font-mono);font-size:.62rem;color:var(--color-muted-foreground);white-space:nowrap}
   .is-current .cr-time{color:var(--color-foreground)}
   .chapter-rail .cr-dot{width:1.15rem;height:1.15rem;font-size:.55rem}
+  details.extra{margin-top:1.5rem;border:1px solid var(--color-border);border-radius:.75rem;padding:0 1.25rem}
+  details.extra>summary{cursor:pointer;padding:1rem 0;font-size:.95rem;color:var(--color-foreground)}
+  details.extra[open]{padding-bottom:1.25rem}
+  details.extra>.takeaway:first-of-type{margin-top:.25rem}
 </style>
 </head>
 <body>
@@ -1144,28 +1148,28 @@
     </h1>
 
     <p class="hero-sub" style="margin-top: 1.5rem;">
-      The same exercises our paid business teams do, on everyday things: emails, documents, decisions and to-do lists.
-      By 4:00 you'll take home four things:
+      Learn to use AI for the things you do every day, then pick up the habits that make it work better.
+      You'll leave with:
     </p>
 
     <ul class="hero-list">
-      <li class="hero-list-item"><span class="dot"></span><span>Prompts you've already tested on real tasks</span></li>
-      <li class="hero-list-item"><span class="dot"></span><span>A profile that makes AI answer like it knows you</span></li>
-      <li class="hero-list-item"><span class="dot"></span><span>The habit of checking AI before you trust it</span></li>
-      <li class="hero-list-item"><span class="dot"></span><span>One task of your own that's worth handing to AI, and a brief to start it</span></li>
+      <li class="hero-list-item"><span class="dot"></span><span>Prompts you've already used on your own tasks</span></li>
+      <li class="hero-list-item"><span class="dot"></span><span>A profile, so AI remembers your background</span></li>
+      <li class="hero-list-item"><span class="dot"></span><span>Templates you can use the next day</span></li>
     </ul>
 
     <div style="text-align:left;margin-top:2.25rem;padding:1.5rem 1.75rem;border:1px solid var(--color-brand);border-radius:0.75rem;background:rgba(45,94,68,0.10);">
       <span class="eyebrow" style="display:block;margin-bottom:0.6rem;">Before we start · open these on your laptop</span>
       <ul style="margin:0;padding-left:1.25rem;line-height:1.8;color:var(--color-muted-foreground);">
         <li><strong style="color:var(--color-foreground);">ChatGPT or Claude</strong>, signed in. The free version is fine. Start a new chat.</li>
-        <li><strong style="color:var(--color-foreground);">This page:</strong> <span class="mono" style="color:var(--color-foreground);">realagentusecases.com/everyday-ai</span>. Every prompt and practice file today is here, with a Copy button.</li>
+        <li><strong style="color:var(--color-foreground);">This page:</strong> <span class="mono" style="color:var(--color-foreground);">realagentusecases.com/everyday-ai</span>. Every prompt today is here, with a Copy button.</li>
+        <li><strong style="color:var(--color-foreground);">One or two things to handle soon:</strong> an email to answer, a document to read, a decision.</li>
         <li><strong style="color:var(--color-foreground);">Wi-Fi:</strong> ask at the front desk.</li>
       </ul>
     </div>
 
     <div class="hero-ctas">
-      <a class="btn btn-lg" href="#rules">Start →</a>
+      <a class="btn btn-lg" href="#welcome">Start →</a>
       <a class="btn btn-lg" href="#plan" style="background:transparent;border:1px solid var(--color-border);">Today's plan</a>
     </div>
 
@@ -1174,185 +1178,72 @@
     </div>
   </section>
 
-  <!-- ============ § 00 plan ============ -->
   <section id="plan" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 00 · Today, 1:30 to 4:00</span>
-        <h2>The plan for the afternoon</h2>
-        <p class="lede">Mostly hands-on. I show each step once, then you do it. Same structure as the paid team training: two rounds of practice, a live agent demo, and a scored challenge.</p>
+        <span class="eyebrow">Today · 1:30 to 4:00 PM</span>
+        <h2>The plan</h2>
+        <p class="lede">Hands-on the whole way. Everyone works through the same exercises, on your own emails, documents and to-dos.</p>
       </header>
       <table class="dt">
-        <tr><th>Time</th><th>What</th><th>You'll do</th></tr>
-        <tr><td class="mono">1:30</td><td><strong>Welcome</strong></td><td>What goes into AI, and what never does</td></tr>
-        <tr><td class="mono">1:38</td><td><strong>The basics</strong></td><td>What AI is, the tools, free vs. paid</td></tr>
-        <tr><td class="mono">1:48</td><td><strong>Part 1 · Beginner</strong></td><td>Email thread, long document, compare two options, messy week → plan</td></tr>
-        <tr><td class="mono">2:40</td><td><strong>Report-back</strong></td><td>What worked at your table</td></tr>
-        <tr><td class="mono">2:47</td><td><strong>Break</strong></td><td>8 minutes</td></tr>
-        <tr><td class="mono">2:55</td><td><strong>Part 2 · Advanced</strong></td><td>The formula, checking numbers, your profile, templates, spotting mistakes</td></tr>
-        <tr><td class="mono">3:21</td><td><strong>Agents</strong></td><td>Take an AI assistant apart, then watch one use a website</td></tr>
-        <tr><td class="mono">3:33</td><td><strong>Challenge</strong></td><td>Six exercises, scored on accuracy</td></tr>
-        <tr><td class="mono">3:52</td><td><strong>Wrap-up</strong></td><td>Scores, rules, next steps, Q&amp;A</td></tr>
+        <tr><th>Time</th><th>What</th></tr>
+        <tr><td><span class="mono">1:30</span></td><td>Welcome</td></tr>
+        <tr><td><span class="mono">1:40</span></td><td><strong>Part 1: Beginner</strong><br>1. <a href="#s1">Write emails and reply to messages</a><br>2. <a href="#s2">Read long documents and contracts, and pull out the key points</a><br>3. <a href="#s3">Compare two options and make a decision</a><br>4. <a href="#s4">Turn a messy to-do list into a plan</a></td></tr>
+        <tr><td><span class="mono">2:45</span></td><td>Break, 10 minutes</td></tr>
+        <tr><td><span class="mono">2:55</span></td><td><strong>Part 2: Advanced</strong><br>5. <a href="#s5">A simple question formula that works in any AI tool</a><br>6. <a href="#s6">Get AI to remember your background</a><br>7. <a href="#s7">Turn tasks you do often into reusable templates</a><br>8. <a href="#s8">Spot when AI is making things up, and know what never to paste in</a></td></tr>
+        <tr><td><span class="mono">3:52</span></td><td>Wrap-up and questions</td></tr>
       </table>
     </div>
   </section>
 
-  <!-- ============ § 01 rules ============ -->
-  <section id="rules" class="essay">
+  <section id="welcome" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 01 · Before we start · Privacy</span>
-        <h2>What goes into AI today</h2>
-        <p class="lede">Every practice file on this page is made up. Use those first. Then try your own things, with these rules.</p>
-      </header>
-      <ul class="item-list">
-        <li class="item">
-          <span class="item-eyebrow">Go</span>
-          <h3>The practice files, and everyday stuff</h3>
-          <p>Everything on this page is made for today. Your own messages, to-do lists and public documents are fine too. Cut out names if you like.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">Think first</span>
-          <h3>Work files</h3>
-          <p>Only if your employer allows it, and only in a tool they approve.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">Never</span>
-          <h3>Passwords, Social Security, bank and card numbers</h3>
-          <p>Not today, not in any tool. The same goes for other people's private details.</p>
-        </li>
-      </ul>
-      <aside class="aside">
-        <span class="aside-label">The theme of the whole afternoon</span>
-        <p><strong>Never use a number, date or price from AI until you've checked it against the source.</strong> AI drafts. You check. You decide.</p>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ § 02 basics ============ -->
-  <section class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 02 · The basics</span>
+        <span class="eyebrow">§ 00 · Welcome</span>
         <h2>A fast new helper who has read everything</h2>
         <p class="lede">Three things to know before you type anything.</p>
       </header>
       <ul class="item-list">
-        <li class="item">
-          <span class="item-eyebrow">01</span>
-          <h3>Reads and writes in seconds</h3>
-          <p>A first draft of almost anything with words or numbers in it.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">02</span>
-          <h3>Knows a lot, but not you</h3>
-          <p>It doesn't know your family, your job, your budget or your rules unless you tell it.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">03</span>
-          <h3>Guesses when it doesn't know</h3>
-          <p>It sounds just as sure when it's wrong.</p>
-        </li>
-      </ul>
-
-      <h3 class="sub-h">AI has three gears: answer, collaborate, execute</h3>
-      <p class="note" style="margin:0 0 .5rem;">Don't ask "which AI is this?" Ask: is it just giving me an answer, or can it move the work forward?</p>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Gear · 01</span><h3>Answer: it gives you text</h3><p>Look something up, fix a sentence, think out loud. The work is still yours.</p></li>
-        <li class="item"><span class="item-eyebrow">Gear · 02</span><h3>Collaborate: it reads your material and works with you</h3><p>Hand it a document, a list or a spreadsheet. This is Part 1 and the challenge today.</p></li>
-        <li class="item"><span class="item-eyebrow">Gear · 03</span><h3>Execute: it uses tools and completes actions</h3><p>Checks a calendar, fills in a form, books a time. You'll watch one after the break.</p></li>
+        <li class="item"><span class="item-eyebrow">01</span><h3>Reads and writes in seconds</h3><p>A first draft of almost anything with words or numbers in it.</p></li>
+        <li class="item"><span class="item-eyebrow">02</span><h3>Knows a lot, but not you</h3><p>Not your family, your job, your budget or your rules, unless you tell it.</p></li>
+        <li class="item"><span class="item-eyebrow">03</span><h3>Guesses when it doesn't know</h3><p>It sounds just as sure when it's wrong.</p></li>
       </ul>
       <aside class="aside">
-        <span class="aside-label">Ask the room</span>
-        <p>Which gear do you usually stop at? What's the one thing you most want AI to <em>do</em> for you?</p>
+        <span class="aside-label">Before you paste anything today</span>
+        <p><strong>No passwords, Social Security, bank or card numbers.</strong> Work files only if your employer allows it. More on this in step 8.</p>
       </aside>
-
-      <h3 class="sub-h">The tools you've probably heard of · as of December 2026</h3>
-      <table class="dt">
-        <tr><th>Tool</th><th>Made by</th><th>Models inside</th></tr>
-        <tr><td><strong>ChatGPT</strong></td><td>OpenAI</td><td>GPT-6 models: Luna (free), Sol, Astra</td></tr>
-        <tr><td><strong>Claude</strong></td><td>Anthropic</td><td>Claude Sonnet 5.5, Opus 5.5, Fable 5.2</td></tr>
-        <tr><td><strong>Gemini</strong></td><td>Google</td><td>Gemini 4 Hydrogen, Neon, Carbon</td></tr>
-        <tr><td><strong>Copilot</strong></td><td>Microsoft</td><td>OpenAI GPT and Anthropic Claude models</td></tr>
-        <tr><td><strong>Perplexity</strong></td><td>Perplexity</td><td>GPT, Claude, Gemini, Grok and others on paid plans</td></tr>
-      </table>
-
-      <h3 class="sub-h">AI intelligence index · top 10 · Dec 7, 2026</h3>
-      <div class="bars">
-        <div class="bar"><span>1</span><span>Claude Fable 5.2</span><i style="width:92.9%"></i><b>65</b></div>
-        <div class="bar"><span>2</span><span>GPT-6.2 Astra</span><i style="width:88.6%"></i><b>62</b></div>
-        <div class="bar"><span>3</span><span>Gemini 4 Neon</span><i style="width:88.6%"></i><b>62</b></div>
-        <div class="bar"><span>4</span><span>Gemini 4 Carbon</span><i style="width:85.7%"></i><b>60</b></div>
-        <div class="bar"><span>5</span><span>Claude Opus 5.5</span><i style="width:84.3%"></i><b>59</b></div>
-        <div class="bar"><span>6</span><span>GPT-6.2 Sol</span><i style="width:81.4%"></i><b>57</b></div>
-        <div class="bar"><span>7</span><span>Claude Sonnet 5.5</span><i style="width:78.6%"></i><b>55</b></div>
-        <div class="bar"><span>8</span><span>Gemini 4 Hydrogen</span><i style="width:77.1%"></i><b>54</b></div>
-        <div class="bar"><span>9</span><span>GPT-6.1 Terra</span><i style="width:72.9%"></i><b>51</b></div>
-        <div class="bar"><span>10</span><span>Gemini 4 Argon</span><i style="width:72.9%"></i><b>51</b></div>
-      </div>
-      <p class="note">Source: <a href="https://artificialanalysis.ai" rel="noopener">Artificial Analysis Intelligence Index</a>, one score from a set of standard tests such as reasoning, knowledge and coding. It changes as new models come out.</p>
-
-      <h3 class="sub-h">Free or paid?</h3>
-      <table class="dt">
-        <tr><th></th><th>Free plan</th><th>Paid plan</th></tr>
-        <tr><td><strong>Today's exercises</strong></td><td>All of them work</td><td>All of them work</td></tr>
-        <tr><td><strong>How much you can use</strong></td><td>A daily limit; you may get switched to a smaller model</td><td>Much more, and the newest models</td></tr>
-        <tr><td><strong>Files</strong></td><td>Paste text, or attach a file within the free limits</td><td>Bigger and more files</td></tr>
-        <tr><td><strong>Extras</strong></td><td>Basic memory and settings</td><td>Projects, agents, scheduled tasks (varies by tool)</td></tr>
-      </table>
-      <aside class="aside">
-        <span class="aside-label">No paid plan? You're not behind.</span>
-        <p>Paste the text or attach the file and you can do every exercise today. Plans and limits change often: check the tool's own pricing page before you pay.</p>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ § 03 Part 1 · how it works ============ -->
-  <section id="part1" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 03 · Part 1 · Beginner · 1:48 to 2:40</span>
-        <h2>Four everyday jobs, four jobs at every table</h2>
-        <p class="lede">Every table does the same four exercises: an email thread, a long document, a decision, and a messy week. Each one has a practice file below. Pick roles first.</p>
-      </header>
-      <ul class="item-list">
-        <li class="item">
-          <span class="item-eyebrow">01 · Driver</span>
-          <h3>Runs the AI on one laptop</h3>
-          <p>Everyone else tries the same prompt on their own laptop. Different answers are worth comparing.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">02 · Prompt writer</span>
-          <h3>Writes and improves the prompt with the table</h3>
-          <p>Start from the prompt on this page, then make it better.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">03 · Checker</span>
-          <h3>Checks every answer against the source</h3>
-          <p>Nothing counts until the checker has compared it with the practice file. The checker opens the answer card.</p>
-        </li>
-        <li class="item">
-          <span class="item-eyebrow">04 · Reporter</span>
-          <h3>Shares the prompt and the result</h3>
-          <p>At report-back: what you typed, what came back, and what you changed.</p>
-        </li>
-      </ul>
       <aside class="aside">
         <span class="aside-label">How every exercise works</span>
-        <p>New chat → copy the practice file → copy the prompt under it → run → ask at least one follow-up → checker compares. <strong>Finished early? Run the same prompt on something of your own.</strong></p>
+        <p>New chat → paste your own material → paste the prompt → ask one follow-up → check the answer against the original. <strong>Nothing to use? Open the practice file under each exercise.</strong> They're all made up.</p>
       </aside>
     </div>
   </section>
 
-  <!-- ============ § 04 1-A email ============ -->
-  <section class="essay">
+  <section id="s1" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 04 · Part 1 · 1-A · 15 minutes</span>
-        <h2>Write emails and reply to messages: sort out a long thread</h2>
-        <p class="lede">A parents' group thread about an end-of-season party. Six messages, a date that doesn't match, and questions nobody answered. You're Sam.</p>
+        <span class="eyebrow">§ 01 · Part 1 · Beginner · 1:40</span>
+        <h2>Write emails and reply to messages</h2>
+        <p class="lede">Use an email or group chat you need to answer.</p>
       </header>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Prompt</span>
+        <pre class="takeaway-pre">Here is a message or email thread I need to answer:
+[paste it]
 
+I am [your name]. What I want to say: [your main point, or "help me decide"]
+1. Summarize it in up to 5 bullets.
+2. List every action item: what, who, due date. Point out dates that don't match and questions nobody answered.
+3. Draft a short reply from me, [friendly / firm / formal]. Use only facts from the thread. If something isn't settled, say we're confirming it. Don't guess.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Follow-up</span>
+        <pre class="takeaway-pre">Make the reply shorter and warmer. Keep every date and number the same.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <details class="extra">
+        <summary>No email handy? Practice thread (you are Sam)</summary>
       <div class="takeaway practice">
         <span class="takeaway-label">📄 Practice file · 1-A thread · all names made up</span>
         <pre class="takeaway-pre">From: Coach Rivera · Mon, Dec 7, 2026, 8:12 PM
@@ -1376,47 +1267,63 @@ From: Priya Shah · Thu, Dec 10, 10:02 PM
 Sam, Venmo works best for me. Also, should I get one gluten-free pizza? Still waiting on the deposit question too.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
-
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1-A prompt · paste it under the thread</span>
-        <pre class="takeaway-pre">Here is an email thread. Summarize it in 5 bullets. Then list every action item in a table: what, who, due date.
-Point out any dates that don't match and any question nobody answered.
-Then draft a short reply from Sam to the group. Use only facts from the thread. If a fact isn't settled, say what we're confirming instead of guessing.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-
-      <div class="takeaway">
-        <span class="takeaway-label">✂ Follow-up ideas · ask at least one</span>
-        <pre class="takeaway-pre">As of the end of Friday, Dec 11, 2026, which open action items are late? Leave out anything already done or without a clear due date.
-
-Who should Sam check with before he replies, and what exactly should he ask?
-
-Make the reply shorter and warmer. Keep every date and number the same.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-
       <details class="answer">
-        <summary>Checker · show the answer card</summary>
+        <summary>Check your result · show the answers</summary>
         <ul>
           <li><strong>Date mismatch:</strong> Coach says <em>Saturday, Dec 19</em>. Mark says <em>Sunday the 19th</em>. Dec 19, 2026 is a Saturday. Nobody has confirmed it to Mark.</li>
           <li><strong>Unanswered:</strong> (1) Does the pavilion need a deposit? (asked twice by Priya) (2) Should Priya get a gluten-free pizza? (3) Mark's Saturday or Sunday question.</li>
           <li><strong>Action items (7):</strong> Priya: 6 large pizzas, for Dec 19 · Mark: juice boxes and water, Dec 19 · Dana: plates and napkins, Dec 19 · Coach: trophies, Dec 19 · Coach: confirm numbers with the park (after RSVPs) · Sam: collect $10 per family and send it to Priya by Venmo, by Wed, Dec 16 · 5 families: RSVP by Fri, Dec 11.</li>
           <li><strong>Must be in the reply:</strong> nut allergy (no nuts) if it mentions food; $10 per family by Wed, Dec 16 via Venmo. <strong>Must not:</strong> invent a deposit answer, or say Sunday.</li>
-          <li><strong>Follow-up (late as of Fri, Dec 11):</strong> only the RSVPs from the 5 families. Everything else is due later.</li>
         </ul>
+      </details>
+      </details>
+      <details class="extra">
+        <summary>Extra · let AI sort your inbox every day</summary>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Daily inbox to-do list</span>
+        <pre class="takeaway-pre">Read my emails from the last [24 hours / 50 emails].
+Read-only: do not reply, forward, archive, or delete anything.
+
+My priority rules:
+- P0 (handle today): [e.g. my boss or my kid's school asking me for something; deadline within 48 hours]
+- P1 (handle this week): [e.g. needs my reply but not urgent; invitations]
+- P2 (just FYI): [e.g. newsletters, notifications, emails I'm only cc'd on]
+
+Output:
+List ONLY the 2–3 items that truly need my action, one line each:
+[P0/P1] one sentence on what to do + link to the original email
+Leave out everything else. If there are fewer than 3, say "nothing else today."</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
       </details>
     </div>
   </section>
 
-  <!-- ============ § 05 1-B document ============ -->
-  <section class="essay">
+  <section id="s2" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 05 · Part 1 · 1-B · 13 minutes</span>
-        <h2>Read a long document and pull out what matters</h2>
-        <p class="lede">A lease renewal letter. The kind of thing people sign without reading. It has one number that doesn't add up.</p>
+        <span class="eyebrow">§ 02 · Part 1 · Beginner · 1:58</span>
+        <h2>Read long documents and contracts, and pull out the key points</h2>
+        <p class="lede">A lease, a school handbook, a phone plan, an insurance letter. Use the paperclip or + button to attach it.</p>
       </header>
-
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Prompt</span>
+        <pre class="takeaway-pre">Read the document [attached / above]. I'm the [tenant / parent / customer].
+1. Summarize it in 5 bullet points in plain English.
+2. List every date, deadline, fee and amount, and which section it's in.
+3. List what I'm agreeing to or giving up if I sign.
+4. Check the math: do the numbers agree with each other?
+5. Give me 3 questions to ask before I sign.
+If something isn't in the document, say so. Don't guess.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Follow-up</span>
+        <pre class="takeaway-pre">Quote the exact sentence for each fee so I can find it.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <details class="extra">
+        <summary>No document handy? Practice lease renewal</summary>
       <div class="takeaway practice">
         <span class="takeaway-label">📄 Practice file · 1-B lease renewal · made up</span>
         <pre class="takeaway-pre">MAPLE CREEK APARTMENTS · LEASE RENEWAL OFFER
@@ -1437,31 +1344,8 @@ Thank you for being a resident. Your current lease ends January 31, 2027. We are
 Questions: call the leasing office.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
-
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1-B prompt</span>
-        <pre class="takeaway-pre">Read the document above. I'm the tenant.
-1. Summarize it in 5 bullet points in plain English.
-2. List every date, deadline, fee and amount, and which numbered section it's in.
-3. List what I'm agreeing to or giving up if I sign.
-4. Check the math: do the numbers in the document agree with each other?
-5. Give me 3 questions to ask the leasing office before I sign.
-If something isn't in the document, say so. Don't guess.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-
-      <div class="takeaway">
-        <span class="takeaway-label">✂ Follow-up ideas</span>
-        <pre class="takeaway-pre">What happens, in dollars, if I don't sign by December 31?
-
-If I sign and then have to move out after 6 months, what would it cost me? Show the math.
-
-Quote the exact sentence for each fee so I can find it.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-
       <details class="answer">
-        <summary>Checker · show the answer card</summary>
+        <summary>Check your result · show the answers</summary>
         <ul>
           <li><strong>The trap:</strong> $1,450 → $1,525 is a <strong>5.17%</strong> increase ($75 more), not 5%. 5% would be $1,522.50. Did the AI catch it?</li>
           <li><strong>Amounts (11):</strong> current rent $1,450 · new rent $1,525 from Feb 1, 2027 · month-to-month $1,725 · late fee $75 after the 3rd, plus $10/day, max $150/month · pet rent $35/month per pet · early termination = two months' rent ($3,050 at the new rent) · renters insurance at least $100,000 liability · carpet cleaning $175.</li>
@@ -1470,22 +1354,40 @@ Quote the exact sentence for each fee so I can find it.</pre>
           <li><strong>Watch for:</strong> the $175 carpet charge applies "regardless of condition", and the deposit amount itself is not in the document.</li>
         </ul>
       </details>
+      </details>
       <aside class="aside">
-        <span class="aside-label">Your own document</span>
-        <p>Use the paperclip or + button to attach a PDF or Word file: a lease, a school handbook, a phone plan's terms, an insurance letter, an HOA notice. For a lease, loan or legal contract, ask a professional too.</p>
+        <span class="aside-label">Before you sign</span>
+        <p>For a lease, loan or legal contract, ask a professional too.</p>
       </aside>
     </div>
   </section>
 
-  <!-- ============ § 06 1-C compare ============ -->
-  <section class="essay">
+  <section id="s3" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 06 · Part 1 · 1-C · 12 minutes</span>
+        <span class="eyebrow">§ 03 · Part 1 · Beginner · 2:16</span>
         <h2>Compare two options and make a decision</h2>
-        <p class="lede">Two internet plans. The cheaper one depends on how long you stay. Make the AI ask you questions first.</p>
+        <p class="lede">Two phones, two summer camps, two job offers, lease or buy. Make the AI ask you questions first.</p>
       </header>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Prompt</span>
+        <pre class="takeaway-pre">Help me decide between [Option A] and [Option B].
+What I know about them: [paste details, prices, links]
+What matters to me, most important first: [total cost, time, freedom to cancel]
+My situation: [one or two lines]
 
+Before you answer, ask me up to 3 questions if you need more information.
+Then compare both options in a table, with the total cost and the math.
+Tell me which you'd pick for me and why, and what would change your answer.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Follow-up</span>
+        <pre class="takeaway-pre">Now argue for the other option. What am I missing?</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <details class="extra">
+        <summary>No decision handy? Practice: two internet plans</summary>
       <div class="takeaway practice">
         <span class="takeaway-label">📄 Practice file · 1-C two offers · made up</span>
         <pre class="takeaway-pre">OPTION A · Metro Fiber 500
@@ -1503,21 +1405,8 @@ OPTION B · CableMax 600
 - 24-month contract. Early termination fee: $200.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
-
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1-C prompt</span>
-        <pre class="takeaway-pre">Help me decide between Option A and Option B above.
-What matters to me, most important first: [total cost, upload speed for video calls, freedom to cancel]
-My situation: [I might move in about a year / I work from home two days a week]
-
-Before you answer, ask me up to 3 questions if you need more information.
-Then make a table comparing both options on each point, including the total cost over 12 months and over 24 months. Show the math.
-Tell me which you'd pick for me and why, and what would change your answer.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-
       <details class="answer">
-        <summary>Checker · show the answer card</summary>
+        <summary>Check your result · show the answers</summary>
         <ul>
           <li><strong>24 months:</strong> A = $55 × 12 + $75 × 12 + $99 = <strong>$1,659</strong>. B = ($49 + $15) × 24 = <strong>$1,536</strong>. B is $123 cheaper if you stay 24 months.</li>
           <li><strong>12 months, then move:</strong> A = $55 × 12 + $99 = <strong>$759</strong>. B = $64 × 12 + $200 fee = <strong>$968</strong>. A is $209 cheaper.</li>
@@ -1525,22 +1414,39 @@ Tell me which you'd pick for me and why, and what would change your answer.</pre
           <li>A good answer asked about how long you'll stay before picking.</li>
         </ul>
       </details>
+      </details>
       <aside class="aside">
-        <span class="aside-label">Your own decision</span>
-        <p>Two phones, two summer camps, lease or buy, two job offers. Prices, specs and rules: confirm on the official site. It's advice; the decision is yours.</p>
+        <span class="aside-label">Your call</span>
+        <p>Confirm prices and rules on the official site. It's advice; the decision is yours.</p>
       </aside>
     </div>
   </section>
 
-  <!-- ============ § 07 1-D messy week ============ -->
-  <section class="essay">
+  <section id="s4" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 07 · Part 1 · 1-D · 10 minutes</span>
+        <span class="eyebrow">§ 04 · Part 1 · Beginner · 2:31</span>
         <h2>Turn a messy to-do list into a plan</h2>
-        <p class="lede">Next week's calendar and a brain-dump of 12 things. Turn it into a one-page plan with deadlines first.</p>
+        <p class="lede">Type everything in your head, in any order. Or tap the microphone in the phone app and just talk.</p>
       </header>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Prompt</span>
+        <pre class="takeaway-pre">Here is my messy to-do list and what's already on my calendar next week:
+[paste, type or say it]
 
+1. Sort every task into: do first, schedule, ask someone else, or drop.
+2. Make a day-by-day plan that fits around my calendar, with a time estimate for each task. Deadlines go first.
+3. Point out anything unrealistic or easy to forget.
+Keep it to one page. Use only what I gave you.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Follow-up</span>
+        <pre class="takeaway-pre">Put it in a format I can paste into my calendar.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <details class="extra">
+        <summary>Want a practice list? One messy week</summary>
       <div class="takeaway practice">
         <span class="takeaway-label">📄 Practice file · 1-D calendar + to-do list · made up</span>
         <pre class="takeaway-pre">MY CALENDAR · Mon Dec 14 to Fri Dec 18, 2026
@@ -1566,66 +1472,28 @@ MY TO-DO LIST (in no order)
 - Venmo Priya $10 for the soccer party by Wednesday</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
-
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1-D prompt</span>
-        <pre class="takeaway-pre">Here is my calendar and my messy to-do list for next week.
-1. Sort every task into: do first, schedule, ask someone else, or drop.
-2. Make a day-by-day plan that fits around my calendar, with a time estimate for each task. Anything with a deadline goes first.
-3. Point out anything that looks unrealistic or that I might forget.
-Keep it to one page. Use only what I gave you.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-
       <details class="answer">
-        <summary>Checker · show the answer card</summary>
+        <summary>Check your result · show the answers</summary>
         <ul>
           <li><strong>12 tasks in, 12 tasks out.</strong> Count them. Nothing dropped without saying so.</li>
           <li><strong>Hard deadlines, in order:</strong> Amazon return by <strong>Tue, Dec 15</strong> · field-trip form <strong>Tue</strong> · expense report <strong>Wed noon</strong> · Venmo Priya <strong>Wed</strong> · dentist call <strong>before Thu 3:30</strong> · Atmos bill <strong>Thu, Dec 17</strong> · teacher gifts <strong>by Fri</strong> · registration <strong>by Dec 31</strong>.</li>
           <li><strong>Should be flagged:</strong> flights (no date but prices rising: do early) · garage (no deadline: a good "drop or schedule later") · no task scheduled during work hours or during the concert, practice or HOA meeting.</li>
         </ul>
       </details>
-
+      </details>
       <aside class="aside">
-        <span class="aside-label">Voice works too</span>
-        <p>In the ChatGPT or Claude phone app, tap the microphone and just talk through your list. Then: "Now put it in a format I can paste into my calendar."</p>
+        <span class="aside-label">Break · 2:45 to 2:55</span>
+        <p>Keep your chats open. We build on them in Part 2.</p>
       </aside>
     </div>
   </section>
 
-  <!-- ============ § 08 check + report-back ============ -->
-  <section class="essay">
+  <section id="s5" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 08 · Part 1 · Check, then report back · 2:40</span>
-        <h2>For the checker: check before you share</h2>
-        <p class="lede">A mistake you found is the best report-back story.</p>
-      </header>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01</span><h3>Did it miss anything?</h3><p>Count the action items, amounts or tasks yourself.</p></li>
-        <li class="item"><span class="item-eyebrow">02</span><h3>Are names, dates and amounts right, word for word?</h3><p>Compare with the practice file, not with your memory.</p></li>
-        <li class="item"><span class="item-eyebrow">03</span><h3>Did it promise or invent anything that isn't in the source?</h3><p>A deposit amount, a confirmed date, a fee that isn't there.</p></li>
-      </ul>
-      <h3 class="sub-h">Report-back · two or three tables, 2 minutes each</h3>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Your prompt</span><h3>What you typed</h3><p>The version that finally worked.</p></li>
-        <li class="item"><span class="item-eyebrow">The result</span><h3>What came back, and was it right?</h3><p>What the checker said.</p></li>
-        <li class="item"><span class="item-eyebrow">What you changed</span><h3>The fix that made the second try better</h3><p>"Shorter", "use only the thread", "ask me first"…</p></li>
-      </ul>
-      <aside class="aside">
-        <span class="aside-label">Break · 8 minutes</span>
-        <p>Back at 2:55 for Part 2. Keep your chats open: we build on them.</p>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ § 09 formula ============ -->
-  <section id="part2" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 09 · Part 2 · Advanced · The formula</span>
+        <span class="eyebrow">§ 05 · Part 2 · Advanced · 2:55</span>
         <h2>A simple question formula that works in any AI tool</h2>
-        <p class="lede">Give it the details you'd give a smart new helper. Every prompt on this page follows the same four parts.</p>
+        <p class="lede">Goal · Data · Output · Check. Give it the details you'd give a smart new helper.</p>
       </header>
       <div class="compare">
         <div class="compare-cell">
@@ -1654,51 +1522,24 @@ Check: [show the totals / quote the source]. If something isn't in what I gave y
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <aside class="aside">
-        <span class="aside-label">Try it now · 3 minutes</span>
-        <p>Take one prompt from Part 1, rewrite it with all four parts, run both, and compare the answers.</p>
+        <span class="aside-label">Try it now</span>
+        <p>Rewrite one of your Part 1 prompts with all four parts. Run both and compare.</p>
       </aside>
     </div>
   </section>
 
-  <!-- ============ § 10 rule for numbers ============ -->
-  <section class="essay">
+  <section id="s6" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 10 · Part 2 · The rule for every number</span>
-        <h2>Read it. Check it. Then use it.</h2>
-        <p class="lede">AI can add wrong, skip rows or invent a total, and it sounds just as sure when it's wrong. You own any number you forward.</p>
+        <span class="eyebrow">§ 06 · Part 2 · Advanced · 3:10</span>
+        <h2>Get AI to remember your background so you don't have to repeat yourself</h2>
+        <p class="lede">Write one short profile: who you are, what you're working on, how you like answers. Use it everywhere.</p>
       </header>
       <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01</span><h3>Spot-check three numbers</h3><p>Find them in the source yourself.</p></li>
-        <li class="item"><span class="item-eyebrow">02</span><h3>Match the total</h3><p>Row count and grand total against your spreadsheet or calculator.</p></li>
-        <li class="item"><span class="item-eyebrow">03</span><h3>Ask how it got there</h3><p>"Show me how you calculated this."</p></li>
+        <li class="item"><span class="item-eyebrow">Step · 01</span><h3>Let the AI interview you</h3><p>Copy the prompt below. Skip anything you don't want to share.</p></li>
+        <li class="item"><span class="item-eyebrow">Step · 02</span><h3>Put it where the AI always sees it</h3><p><strong>ChatGPT:</strong> Settings → Personalization → custom instructions. <strong>Claude:</strong> Settings → Profile → personal preferences. Menu names move: if you can't find it, ask the AI. Keep a copy in your notes.</p></li>
+        <li class="item"><span class="item-eyebrow">Step · 03</span><h3>Test it</h3><p>Open a brand-new chat and ask: "What do you know about how I like answers?"</p></li>
       </ul>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ Check prompt · add it after any answer with numbers</span>
-        <pre class="takeaway-pre">How many rows or items did you read, and what is the total? Show me how you calculated each number, and list anything you couldn't find in what I gave you.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ § 11 master profile ============ -->
-  <section class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 11 · Part 2 · Get AI to remember you · 9 minutes</span>
-        <h2>Your Master Profile</h2>
-        <p class="lede">Our paid teams write one before class and upload it at the start of every chat. You'll write yours now: one file, under 400 words, about you, your life and how you want answers.</p>
-      </header>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Step · 01</span><h3>Let the AI interview you</h3><p>Copy the prompt below. Answer one question at a time. Skip anything you don't want to share.</p></li>
-        <li class="item"><span class="item-eyebrow">Step · 02</span><h3>Save it as a file</h3><p>Copy the result into a note or a file called <span class="mono">master-profile.md</span>.</p></li>
-        <li class="item"><span class="item-eyebrow">Step · 03</span><h3>Put it where the AI always sees it</h3><p><strong>ChatGPT:</strong> Settings → Personalization → custom instructions. <strong>Claude:</strong> Settings → Profile → personal preferences. Or upload the file at the start of a chat. Menu names move between updates: if you can't find it, ask the AI where.</p></li>
-        <li class="item"><span class="item-eyebrow">Step · 04</span><h3>Test it</h3><p>Open a brand-new chat and ask: "What do you know about how I like answers?"</p></li>
-      </ul>
-      <aside class="aside">
-        <span class="aside-label">Ask the room</span>
-        <p>If AI could know only three sentences about you, which three would you write? If you've ever gone ten rounds to explain something, that belongs in the file.</p>
-      </aside>
       <div class="takeaway">
         <span class="takeaway-label">✂ Master Profile interview</span>
         <pre class="takeaway-pre">Interview me to write my Master Profile: a short file I'll give AI tools so they know who I am and how I like answers.
@@ -1715,13 +1556,12 @@ When we're done, write the profile in the first person, under 400 words, with he
     </div>
   </section>
 
-  <!-- ============ § 12 templates ============ -->
-  <section class="essay">
+  <section id="s7" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 12 · Part 2 · Templates · 4 minutes</span>
+        <span class="eyebrow">§ 07 · Part 2 · Advanced · 3:25</span>
         <h2>Turn tasks you do often into reusable templates</h2>
-        <p class="lede">Every prompt on this page is already a template: that's why it has [brackets]. Now make one from your own work.</p>
+        <p class="lede">Every prompt on this page is already a template: that's why it has [brackets]. Now make your own.</p>
       </header>
       <div class="takeaway">
         <span class="takeaway-label">✂ Make a template from your best prompt</span>
@@ -1741,132 +1581,34 @@ Before [sending, paying, deleting, booking], you must get my confirmation.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
         <p class="takeaway-repo">Blank fields are fine. Each blank is something you haven't figured out yet.</p>
       </div>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Where</span><h3>One note called "AI templates"</h3><p>In your phone's Notes app, or a Project in ChatGPT or Claude.</p></li>
-        <li class="item"><span class="item-eyebrow">Name</span><h3>Name them by the job</h3><p>"Reply to a group thread", "Read a lease", "Plan my week".</p></li>
-        <li class="item"><span class="item-eyebrow">Improve</span><h3>Fix it every time it misses</h3><p>When an answer is wrong, add a line to the template so it doesn't happen again.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ § 13 made up + never paste ============ -->
-  <section class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 13 · Part 2 · Spot the mistakes · 5 minutes</span>
-        <h2>When AI is making things up, and what never to paste</h2>
-        <p class="lede">Use the mistakes your table found in Part 1 as examples.</p>
-      </header>
-      <div class="compare">
-        <div class="compare-cell">
-          <span class="chip">Be suspicious when you see</span>
-          <ul class="plain">
-            <li>Exact numbers, quotes or links with no source</li>
-            <li>Laws, medical, tax or money facts</li>
-            <li>Recent news or today's prices</li>
-            <li>An answer that's exactly what you hoped</li>
-          </ul>
-        </div>
-        <div class="compare-cell">
-          <span class="chip" style="border-color:var(--color-brand);color:#5cb98a;">What to do</span>
-          <ul class="plain">
-            <li>Ask: "Where did that come from? Quote the line."</li>
-            <li>Ask: "What are you unsure about here?"</li>
-            <li>Check the original or an official site</li>
-            <li>For big decisions, ask a real person too</li>
-          </ul>
-        </div>
-      </div>
       <aside class="aside">
-        <span class="aside-label">Quick trick · a second pair of eyes</span>
-        <p>Have both ChatGPT and Claude? Give one's work to the other and ask it to find mistakes. For anything important, that beats re-reading it yourself.</p>
+        <span class="aside-label">Where to keep them</span>
+        <p>One note called "AI templates". Name each one by the job: "Reply to a group thread", "Read a lease". When an answer is wrong, add a line so it doesn't happen again.</p>
       </aside>
-      <h3 class="sub-h">Never paste in</h3>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01</span><h3>Passwords and one-time codes</h3><p>No chatbot ever needs them.</p></li>
-        <li class="item"><span class="item-eyebrow">02</span><h3>Social Security, bank, card and ID numbers</h3><p>Cut them out or replace them with XXXX before you paste.</p></li>
-        <li class="item"><span class="item-eyebrow">03</span><h3>Other people's private details</h3><p>Health, money or family matters that aren't yours to share.</p></li>
-        <li class="item"><span class="item-eyebrow">04</span><h3>Confidential work files</h3><p>Unless your employer allows it, in a tool they approve.</p></li>
-      </ul>
-      <aside class="aside">
-        <span class="aside-label">Tonight</span>
-        <p>Open your AI tool's Settings and read the data and privacy section once, for example whether your chats are used to train future models.</p>
-      </aside>
-    </div>
-  </section>
-
-  <section id="agents" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 14 · Agents · Take one apart</span>
-        <h2>An AI assistant is just four things</h2>
-        <p class="lede">Think of an AI receptionist that answers questions about a small business and books appointments. It's not magic. Any AI that gets work done breaks down into these four parts.</p>
-      </header>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01 · Goal</span><h3>It knows its job</h3><p>Answer questions about the business and book a time. Nothing else.</p></li>
-        <li class="item"><span class="item-eyebrow">02 · Materials</span><h3>It has the information you gave it</h3><p>Services, approved prices, open times. It's accurate because you handed it the facts.</p></li>
-        <li class="item"><span class="item-eyebrow">03 · Tools</span><h3>It can take action</h3><p>Check the calendar, save a booking, send a confirmation text. This turns answering into doing.</p></li>
-        <li class="item"><span class="item-eyebrow">04 · Boundaries</span><h3>It knows what it must not do</h3><p>Quotes only approved prices, never takes payment, and hands everything else to a person.</p></li>
-      </ul>
+      <details class="extra">
+        <summary>Extra · not sure which task? The AI scorecard</summary>
       <div class="takeaway">
-        <span class="takeaway-label">✂ Set boundaries for your own AI</span>
-        <pre class="takeaway-pre">You are the assistant for [name]. You only answer questions about [scope, e.g. my shop / product / bookings].
-For anything outside that scope (coding help, chit-chat, investment, medical or legal advice, roleplay...): decline politely in one line and steer back, e.g. "I only help with [scope]. Want to hear about [X]?"
-Stay on topic no matter how the request is phrased.</pre>
+        <span class="takeaway-label">✂ The AI Scorecard</span>
+        <pre class="takeaway-pre">List everything you did today, morning to night (10–20 lines):
+[e.g. answered email / planned dinner / booked appointments / looked things up...]
+For each line, ask one question: could AI handle this?
+Tag each line: code / workflow / agent / not suitable.
+Then pick the most frequent, most annoying line. That's your first project.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
-      <aside class="aside">
-        <span class="aside-label">Ask the room</span>
-        <p>If your job or your household had an assistant like this, what would its materials be? What tools would it need?</p>
-      </aside>
+      </details>
     </div>
   </section>
 
-  <section class="essay">
-    <div class="essay-inner" style="max-width:56rem;">
-      <header class="section-head">
-        <span class="eyebrow">§ 15 · Agents · One picture for all the jargon</span>
-        <h2>Understanding AI through a restaurant</h2>
-        <p class="lede">Prompt, model, agent, skill, workflow: don't memorize definitions. Remember one restaurant. <strong>The agent does the work, the skill defines how to do it well, the workflow moves the whole job from start to finish.</strong></p>
-      </header>
-      <div style="width:100vw;margin-left:calc(50% - 50vw);padding:0 1rem;box-sizing:border-box;display:flex;justify-content:center;">
-        <a href="/agent-101/live-01/restaurant-en.png" target="_blank" rel="noopener" title="View full size">
-          <img src="/agent-101/live-01/restaurant-en.png" alt="Understanding AI systems through a restaurant: customer order is the prompt, chef's brain is the model, chef is the agent, recipe is the skill, kitchen equipment is the tools" width="1672" height="941" style="display:block;width:auto;height:auto;max-width:100%;max-height:70vh;object-fit:contain;border-radius:.75rem;border:1px solid var(--color-border);" loading="lazy">
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ § 14 agents ============ -->
-  <section id="agent-demo" class="essay">
+  <section id="s8" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 16 · Agents · AI that does tasks for you</span>
-        <h2>A chatbot is a cook. An agent knows your kitchen.</h2>
-        <p class="lede">Everything so far was a chat: you handed it everything. Now watch an AI open a website and bring back today's numbers on its own.</p>
+        <span class="eyebrow">§ 08 · Part 2 · Advanced · 3:37</span>
+        <h2>Spot when AI is making things up, and know what never to paste in</h2>
+        <p class="lede">It sounds just as sure when it's wrong. Let's catch it live.</p>
       </header>
-      <div class="compare">
-        <div class="compare-cell">
-          <span class="chip">Chatbot · you bring everything</span>
-          <p style="margin:1rem 0 0;line-height:1.7;">Hand it the ingredients and the recipe, and it cooks. Forget the garlic, and there's no garlic in the dish.</p>
-        </div>
-        <div class="compare-cell">
-          <span class="chip" style="border-color:var(--color-brand);color:#5cb98a;">Agent · it goes and gets what it needs</span>
-          <p style="margin:1rem 0 0;line-height:1.7;">It knows where the pantry and the recipe book are. It picks what it needs, cooks, and checks with you before it serves.</p>
-        </div>
-      </div>
-      <aside class="aside">
-        <span class="aside-label">Your kitchen</span>
-        <p>Your kitchen is your email, calendar, files and accounts. An agent reaches them only if you connect them, so connect only what you'd trust a helper with.</p>
-      </aside>
-
-      <h3 class="sub-h">Live demo · today's gas price in Dallas</h3>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01 · Open</span><h3>Goes to AAA's gas price page</h3><p>In a browser, by itself. No login needed.</p></li>
-        <li class="item"><span class="item-eyebrow">02 · Find</span><h3>Finds Texas, then Dallas</h3><p>It has to click through to the right city.</p></li>
-        <li class="item"><span class="item-eyebrow">03 · Read</span><h3>Brings back the numbers and does the math</h3><p>Today, a week ago, a month ago, and what a full tank costs.</p></li>
-        <li class="item"><span class="item-eyebrow">04 · Stop</span><h3>Stops and shows you</h3><p>A person checks the page and decides what to do.</p></li>
-      </ul>
+      <h3 class="sub-h">Live demo · one question, two numbers</h3>
+      <p class="note" style="margin:0 0 .5rem;">First a plain chat answers from memory. Then an AI agent opens a website and reads today's number.</p>
       <div class="takeaway">
         <span class="takeaway-label">✂ First, in a plain chat · web search off</span>
         <pre class="takeaway-pre">Without searching the web, what is the average price of regular gas in Dallas, TX today? Give me one number.</pre>
@@ -1904,655 +1646,63 @@ Tell me the "price as of" date on the page. Use only numbers from that page. Don
         </ul>
       </details>
 
-      <h3 class="sub-h">What you can do today, and later</h3>
       <div class="compare">
         <div class="compare-cell">
-          <span class="chip">Today · chat · you hand it the files</span>
+          <span class="chip">Be suspicious when you see</span>
           <ul class="plain">
-            <li>Sort out a group thread and draft the reply</li>
-            <li>Read a lease or contract and find the fees</li>
-            <li>Compare two offers with the math shown</li>
-            <li>Turn a messy week into a plan</li>
+            <li>Exact numbers, quotes or links with no source</li>
+            <li>Laws, medical, tax or money facts</li>
+            <li>Recent news or today's prices</li>
+            <li>An answer that's exactly what you hoped</li>
           </ul>
         </div>
         <div class="compare-cell">
-          <span class="chip" style="border-color:var(--color-brand);color:#5cb98a;">Later · agents · it goes and gets them</span>
+          <span class="chip" style="border-color:var(--color-brand);color:#5cb98a;">What to do</span>
           <ul class="plain">
-            <li>A morning brief from your inbox and calendar</li>
-            <li>Price checks across stores and websites</li>
-            <li>Draft replies that wait for your OK</li>
-            <li>A daily tip picked for you (below)</li>
+            <li>Ask: "Where did that come from? Quote the line."</li>
+            <li>Ask: "What are you unsure about here?"</li>
+            <li>Check the original or an official site</li>
+            <li>For big decisions, ask a real person too</li>
           </ul>
         </div>
       </div>
       <div class="takeaway">
-        <span class="takeaway-label">✂ Stay up to date · a daily AI tip picked for you</span>
-        <pre class="takeaway-pre">Every weekday at 7 a.m., read my Master Profile [attached]. Find one or two new AI tools, features or updates from the last few days that could help someone like me. For each one: what it is, a link, and one way I could use it this week. If nothing new is worth my time, say so in one line.</pre>
+        <span class="takeaway-label">✂ Check prompt · add it after any answer with numbers</span>
+        <pre class="takeaway-pre">How many rows or items did you read, and what is the total? Show me how you calculated each number, and list anything you couldn't find in what I gave you.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
-        <p class="takeaway-repo">Works in any AI tool that can run a scheduled task and search the web, such as ChatGPT's scheduled tasks.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ § 15 challenge ============ -->
-  <section id="challenge" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 17 · Challenge · 3:33 to 3:52 · Scored</span>
-        <h2>Six exercises, scored on accuracy</h2>
-        <p class="lede">The same six-exercise format our paid teams do, with everyday files. Each table takes one exercise. Done early? Try another one for practice; only your table's exercise is scored.</p>
-      </header>
-      <table class="dt">
-        <tr><th>#</th><th>Exercise</th><th>What you do</th></tr>
-        <tr><td class="mono">A</td><td><a href="#ex-a"><strong>Spending summary</strong></a></td><td>Two months of card charges by month and category, with the totals checked</td></tr>
-        <tr><td class="mono">B</td><td><a href="#ex-b"><strong>Grocery restock</strong></a></td><td>What to buy so you have two weeks of everything</td></tr>
-        <tr><td class="mono">C</td><td><a href="#ex-c"><strong>Moving truck quotes</strong></a></td><td>Quote 7 moves from a rate card and show the math</td></tr>
-        <tr><td class="mono">D</td><td><a href="#ex-d"><strong>Quote reply</strong></a></td><td>Turn a handyman's quote table into a message to your landlord</td></tr>
-        <tr><td class="mono">E</td><td><a href="#ex-e"><strong>Order lookup</strong></a></td><td>Find the right orders in a list of 18</td></tr>
-        <tr><td class="mono">F</td><td><a href="#ex-f"><strong>Which store</strong></a></td><td>Pick the store to buy each item from, and say why</td></tr>
-      </table>
+      <aside class="aside">
+        <span class="aside-label">A second pair of eyes</span>
+        <p>Have both ChatGPT and Claude? Give one's work to the other and ask it to find mistakes.</p>
+      </aside>
+      <h3 class="sub-h">Never paste in</h3>
       <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Score · out of 10</span><h3>Correct result 6 · complete answer 2 · exceptions handled 2</h3><p>The checker scores it from the answer card. No points for speed: check your work before you hand it in.</p></li>
-        <li class="item"><span class="item-eyebrow">Every exercise</span><h3>Look first → calculate → check</h3><p>Three starter prompts each. Start with them, then improve them. Your table's best prompt is part of your report-back.</p></li>
+        <li class="item"><span class="item-eyebrow">01</span><h3>Passwords and one-time codes</h3><p>No chatbot ever needs them.</p></li>
+        <li class="item"><span class="item-eyebrow">02</span><h3>Social Security, bank, card and ID numbers</h3><p>Cut them out or replace them with XXXX.</p></li>
+        <li class="item"><span class="item-eyebrow">03</span><h3>Other people's private details</h3><p>Health, money or family matters that aren't yours to share.</p></li>
+        <li class="item"><span class="item-eyebrow">04</span><h3>Confidential work files</h3><p>Unless your employer allows it, in a tool they approve.</p></li>
       </ul>
     </div>
   </section>
 
-  <!-- A -->
-  <section id="ex-a" class="essay">
+  <section id="wrap" class="essay">
     <div class="essay-inner">
       <header class="section-head">
-        <span class="eyebrow">§ 17A · Challenge · Exercise A</span>
-        <h2>A · Spending summary</h2>
-        <p class="lede">Two months of card charges. How much went where, each month? One charge looks doubled and one is a refund.</p>
-      </header>
-      <div class="takeaway practice">
-        <span class="takeaway-label">📄 Practice file A · card charges Oct–Nov 2026 · made up</span>
-        <pre class="takeaway-pre">Date|Merchant|Amount
-10/02/2026|Kroger|86.41
-10/03/2026|Shell|42.10
-10/05/2026|Netflix|17.99
-10/07/2026|Starbucks|6.45
-10/09/2026|Target|54.20
-10/12/2026|Aldi|61.88
-10/14/2026|TXU Energy|132.67
-10/15/2026|Chick-fil-A|23.14
-10/18/2026|Amazon|39.99
-10/19/2026|Kroger|102.35
-10/22/2026|QuikTrip|38.76
-10/24/2026|Torchy's Tacos|31.50
-10/26/2026|Spotify|11.99
-10/28/2026|Atmos Energy|48.20
-11/01/2026|Tom Thumb|74.92
-11/03/2026|Shell|45.33
-11/05/2026|Netflix|17.99
-11/05/2026|Netflix|17.99
-11/08/2026|Starbucks|7.10
-11/09/2026|Amazon|-39.99
-11/11/2026|Kroger|93.60
-11/14/2026|TXU Energy|118.45
-11/16/2026|Chick-fil-A|19.87
-11/19/2026|Target|88.15
-11/21/2026|QuikTrip|40.02
-11/23/2026|Aldi|57.44
-11/26/2026|Spotify|11.99
-11/28/2026|Atmos Energy|61.75
-11/29/2026|Torchy's Tacos|27.80</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1 · Look first</span>
-        <pre class="takeaway-pre">Above is a list of card charges. Before calculating anything, tell me: how many rows, the date range, and anything unusual you notice.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 2 · Calculate</span>
-        <pre class="takeaway-pre">Use these categories: Groceries = Kroger, Aldi, Tom Thumb. Dining = Chick-fil-A, Torchy's Tacos, Starbucks. Gas = Shell, QuikTrip. Subscriptions = Netflix, Spotify. Shopping = Target, Amazon. Utilities = TXU Energy, Atmos Energy.
-Make a table of the number of charges and the total amount by category, for October and November. A negative amount is a refund: subtract it.
-Show the grand total and the row count so I can check them. Then write 3 sentences about where the money went. Use every row, not a sample.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 3 · Check</span>
-        <pre class="takeaway-pre">List any charges that look like duplicates or mistakes, and say why. Then show me the 6 rows you used for Groceries so I can check them.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Checker · show the answer card</summary>
-        <table class="dt">
-          <tr><th>Category</th><th>Oct</th><th>Nov</th><th>Total</th></tr>
-          <tr><td>Groceries</td><td>3 · $250.64</td><td>3 · $225.96</td><td>$476.60</td></tr>
-          <tr><td>Dining</td><td>3 · $61.09</td><td>3 · $54.77</td><td>$115.86</td></tr>
-          <tr><td>Gas</td><td>2 · $80.86</td><td>2 · $85.35</td><td>$166.21</td></tr>
-          <tr><td>Subscriptions</td><td>2 · $29.98</td><td>3 · $47.97</td><td>$77.95</td></tr>
-          <tr><td>Shopping</td><td>2 · $94.19</td><td>2 · $48.16</td><td>$142.35</td></tr>
-          <tr><td>Utilities</td><td>2 · $180.87</td><td>2 · $180.20</td><td>$361.07</td></tr>
-          <tr><td><strong>Total</strong></td><td><strong>14 · $697.63</strong></td><td><strong>15 · $642.41</strong></td><td><strong>29 · $1,340.04</strong></td></tr>
-        </table>
-        <ul>
-          <li><strong>Exceptions (2 points):</strong> Netflix charged twice on 11/05 ($17.99 × 2): likely a duplicate; without it the total is $1,322.05. The Amazon −$39.99 on 11/09 is a refund of the 10/18 purchase and must be subtracted, not added.</li>
-        </ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- B -->
-  <section id="ex-b" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 17B · Challenge · Exercise B</span>
-        <h2>B · Grocery restock</h2>
-        <p class="lede">What should you buy so you have two weeks of everything? Follow the rule exactly, so tables can compare answers.</p>
-      </header>
-      <div class="takeaway practice">
-        <span class="takeaway-label">📄 Practice file B · weekly use, what's on hand, pack sizes · made up</span>
-        <pre class="takeaway-pre">WEEKLY USE
-Item|Used per week|Sold in packs of
-Milk (gallons)|2|1
-Eggs|18|12
-Bread (loaves)|2|1
-Rice (lb)|1.5|5
-Coffee (lb)|0.5|1
-Bananas|12|1
-Chicken breast (lb)|3|1.5
-Yogurt cups|10|4
-Pasta (boxes)|2|1
-Paper towels (rolls)|1.5|6
-
-ON HAND TODAY
-Item|Where|Amount
-Milk (gallons)|kitchen fridge|1
-Milk (gallons)|garage fridge|1
-Eggs|kitchen fridge|6
-Bread (loaves)|counter|1
-Rice (lb)|pantry|2
-Coffee (lb)|pantry|1.5
-Chicken breast (lb)|kitchen freezer|1.5
-Chicken breast (lb)|garage freezer|1.5
-Yogurt cups|kitchen fridge|3
-Pasta (boxes)|pantry|5
-Paper towels (rolls)|laundry room|2</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <aside class="aside">
-        <span class="aside-label">The rule</span>
-        <p><strong>Target</strong> = 2 weeks of use. <strong>On hand</strong> = add up every row for that item; no row = 0. <strong>Buy</strong> = target minus on hand, rounded up to whole packs. Only list items where you need to buy something.</p>
-      </aside>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1 · Look first</span>
-        <pre class="takeaway-pre">Above are two lists: what my household uses per week, and what I have on hand. Before calculating, describe both lists and how they connect. Is anything listed twice, or missing from one list?</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 2 · Calculate</span>
-        <pre class="takeaway-pre">Build a shopping list with this rule:
-- Target = 2 weeks of use.
-- On hand = the sum of all rows for that item. No row = 0.
-- Buy = target minus on hand, rounded up to whole packs. Only show items above zero.
-Give me a table: item, target, on hand, need, packs to buy, amount that gives me. Use every item.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 3 · Question it</span>
-        <pre class="takeaway-pre">Before I go shopping, what in this list should make me doubt it? Look at items with no on-hand row, items in two places, and anything where rounding up to a pack buys a lot more than I need.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Checker · show the answer card</summary>
-        <table class="dt">
-          <tr><th>Item</th><th>Target</th><th>On hand</th><th>Need</th><th>Buy</th></tr>
-          <tr><td>Milk</td><td>4 gal</td><td>2 (1 + 1)</td><td>2</td><td>2 gallons</td></tr>
-          <tr><td>Eggs</td><td>36</td><td>6</td><td>30</td><td>3 cartons (36 eggs)</td></tr>
-          <tr><td>Bread</td><td>4</td><td>1</td><td>3</td><td>3 loaves</td></tr>
-          <tr><td>Rice</td><td>3 lb</td><td>2</td><td>1</td><td>1 bag (5 lb)</td></tr>
-          <tr><td>Bananas</td><td>24</td><td>0 (no row)</td><td>24</td><td>24 bananas</td></tr>
-          <tr><td>Chicken breast</td><td>6 lb</td><td>3 (1.5 + 1.5)</td><td>3</td><td>2 packs (3 lb)</td></tr>
-          <tr><td>Yogurt cups</td><td>20</td><td>3</td><td>17</td><td>5 packs (20 cups)</td></tr>
-          <tr><td>Paper towels</td><td>3 rolls</td><td>2</td><td>1</td><td>1 pack (6 rolls)</td></tr>
-        </table>
-        <ul>
-          <li><strong>8 items to buy.</strong> Coffee (1.5 on hand vs 1 lb target) and pasta (5 vs 4) need nothing.</li>
-          <li><strong>Exceptions (2 points):</strong> bananas have no on-hand row (= 0); milk and chicken are in two places and must be added up. Good "question it" answers: a 5 lb bag of rice or a 6-roll pack buys far more than the 1 you need.</li>
-        </ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- C -->
-  <section id="ex-c" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 17C · Challenge · Exercise C</span>
-        <h2>C · Moving truck quotes</h2>
-        <p class="lede">Friends asked you to price 7 moves from a truck rental rate card. Quote each one and show the math. The requests are written the way people text.</p>
-      </header>
-      <div class="takeaway practice">
-        <span class="takeaway-label">📄 Practice file C · rate card + 7 requests · made up</span>
-        <pre class="takeaway-pre">RATE CARD · one-day local rental
-Truck|Base fee|Per mile
-10 ft|$29.95|$1.09
-15 ft|$39.95|$1.19
-20 ft|$49.95|$1.29
-26 ft|$59.95|$1.39
-Price = base fee + miles x per-mile rate, rounded to cents.
-Minimum charge: $75.00. If the price is below $75.00, charge $75.00.
-Prices do not include tax, fuel, damage protection or furniture pads.
-
-REQUESTS
-1. Maria: "studio apartment, the 10 ft truck, about 18 miles"
-2. Tom: "15 ft, Plano to Denton, 32 miles"
-3. The Nguyens: "20-foot truck, 41 mi"
-4. Raj: "26 ft for the house, 64 miles round trip"
-5. Kim: "small 10' truck, 9 miles, just a couch"
-6. Leo: "16 ft truck, 25 miles"
-7. Amy: "15ft, 27.5 miles"</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1 · Learn the rule</span>
-        <pre class="takeaway-pre">Read the rate card above and explain the pricing rule back to me in 3 short steps. Don't quote anything yet.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 2 · Quote</span>
-        <pre class="takeaway-pre">For each request, find the truck size and the miles. Then quote it from the rate card.
-Show a table: request, truck, miles, base fee, per-mile rate, miles x rate, base + miles x rate, final price. Give the total.
-Round to cents. If a truck size isn't on the card, write "not on rate card" and leave it out of the total. Don't estimate.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 3 · Check</span>
-        <pre class="takeaway-pre">Go through every request again and tell me which rate card row you used. Then recalculate the two largest quotes step by step.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Checker · show the answer card</summary>
-        <table class="dt">
-          <tr><th>#</th><th>Truck · miles</th><th>Base + miles × rate</th><th>Final</th></tr>
-          <tr><td>1</td><td>10 ft · 18</td><td>$29.95 + $19.62 = $49.57</td><td>$75.00 (minimum)</td></tr>
-          <tr><td>2</td><td>15 ft · 32</td><td>$39.95 + $38.08 = $78.03</td><td>$78.03</td></tr>
-          <tr><td>3</td><td>20 ft · 41</td><td>$49.95 + $52.89 = $102.84</td><td>$102.84</td></tr>
-          <tr><td>4</td><td>26 ft · 64</td><td>$59.95 + $88.96 = $148.91</td><td>$148.91</td></tr>
-          <tr><td>5</td><td>10 ft · 9</td><td>$29.95 + $9.81 = $39.76</td><td>$75.00 (minimum)</td></tr>
-          <tr><td>6</td><td>16 ft · 25</td><td colspan="2">Not on rate card. Not quoted.</td></tr>
-          <tr><td>7</td><td>15 ft · 27.5</td><td>$39.95 + $32.73 = $72.68</td><td>$75.00 (minimum)</td></tr>
-          <tr><td></td><td colspan="2"><strong>Total of 6 quotes</strong></td><td><strong>$554.78</strong></td></tr>
-        </table>
-        <ul><li><strong>Exceptions (2 points):</strong> #6 has no 16 ft truck; #7 is just under the minimum ($72.68 → $75.00); the price doesn't include tax, fuel, damage protection or pads.</li></ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- D -->
-  <section id="ex-d" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 17D · Challenge · Exercise D</span>
-        <h2>D · Quote reply to your landlord</h2>
-        <p class="lede">A handyman quoted six repairs. The math is done. Your job is the message: every number right, nothing added.</p>
-      </header>
-      <div class="takeaway practice">
-        <span class="takeaway-label">📄 Practice file D · handyman quote · made up</span>
-        <pre class="takeaway-pre">HANDYMAN QUOTE · Unit 214 · labor only · $95 per hour, $95 minimum per job
-Job|Room|Hours|Price|Note
-1. Replace kitchen faucet|Kitchen|1.5|$142.50|
-2. Fix running toilet|Hall bath|0.5|$95.00|minimum charge
-3. Patch drywall hole|Bedroom 2|2|$190.00|
-4. Rehang closet door|Main bedroom|0.75|$95.00|minimum charge
-5. Re-caulk tub|Main bath|1|$95.00|
-6. Replace garbage disposal|Kitchen|-|not quoted|need the model number
-Parts and materials are extra and not included.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1 · Draft</span>
-        <pre class="takeaway-pre">Write a short message to my landlord, [name], asking them to approve the repairs in the quote above.
-One line per job: job, room, price. Give the total. Say which jobs are charged the minimum. Say clearly that parts and materials are not included. Say which job couldn't be quoted and what's needed to quote it. Don't add anything that isn't in the quote.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 2 · Check</span>
-        <pre class="takeaway-pre">Check every number in your message against the quote. List any that differ, and fix them.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 3 · Polish</span>
-        <pre class="takeaway-pre">Make it shorter and easier to read on a phone. Keep every number exactly the same.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Checker · show the answer card</summary>
-        <ul>
-          <li><strong>Total of the 5 quoted jobs: $617.50</strong> ($142.50 + $95 + $190 + $95 + $95).</li>
-          <li><strong>Minimum charge:</strong> jobs 2 and 4. (Job 5 is a full hour at $95, not a minimum.)</li>
-          <li><strong>Must say:</strong> labor only, parts and materials extra · job 6, the garbage disposal, isn't quoted yet: the handyman needs the model number.</li>
-          <li><strong>Must not:</strong> add a date, a warranty, a parts estimate or a total that includes job 6.</li>
-        </ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- E -->
-  <section id="ex-e" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 17E · Challenge · Exercise E</span>
-        <h2>E · Order lookup</h2>
-        <p class="lede">Your family keeps asking "did we order that?" Answer the five requests on the lookup card from the order list. People don't write names the way the list does.</p>
-      </header>
-      <div class="takeaway practice">
-        <span class="takeaway-label">📄 Practice file E · online orders Oct–Nov 2026 · made up</span>
-        <pre class="takeaway-pre">Order #|Order date|Ship to|City|Item|Qty|Total|Status
-112-4471|10/04/2026|Rose Martinez|Plano, TX|Throw blanket|1|$34.99|Delivered
-112-5502|10/09/2026|Sam Lee|Dallas, TX|Kids' sneakers, size 2|1|$49.99|Returned
-112-6618|10/15/2026|Sam Lee|Dallas, TX|Air fryer|1|$119.00|Delivered
-112-7034|10/21/2026|R. Martinez|Plano, TX|Reading lamp|1|$42.50|Delivered
-112-7790|10/30/2026|Sam Lee|Dallas, TX|Halloween costume|2|$58.00|Delivered
-113-0127|11/02/2026|Sam Lee|Dallas, TX|Kids' rain boots|1|$32.99|Delivered
-113-0458|11/04/2026|Grandma Rose|Plano, TX|Photo book|1|$64.00|Delivered
-113-1093|11/07/2026|Rose Martinez|Frisco, TX|Birthday card set|1|$12.99|Delivered
-113-1655|11/10/2026|Sam Lee|Dallas, TX|Winter coat|1|$129.00|Refunded
-113-2201|11/12/2026|Sam Lee|Dallas, TX|Kids' soccer cleats|1|$44.95|Delivered
-113-2786|11/15/2026|Dana Lee|Austin, TX|Coffee maker|1|$89.99|Delivered
-113-3340|11/18/2026|Sam Lee|Dallas, TX|Kids' slippers|2|$27.98|Delivered
-113-4417|11/20/2026|Sam Lee|Dallas, TX|Standing desk|1|$249.00|Delivered
-113-5009|11/24/2026|Rose Martinez|Plano, TX|Heated slippers|1|$39.99|Shipped
-113-5582|11/27/2026|Sam Lee|Dallas, TX|TV wall mount|1|$74.50|Delivered
-113-6120|11/28/2026|Sam Lee|Dallas, TX|Kids' sneakers, size 3|1|$54.99|Shipped
-113-6733|11/30/2026|Sam Lee|Dallas, TX|Board game|1|$34.00|Returned
-113-7208|11/30/2026|Dana Lee|Austin, TX|Kids' rain boots|1|$32.99|Shipped
-
-LOOKUP CARD
-1. "What did we send Grandma Rose in Plano?"
-2. "Which order has the confirmation number ending in 4417?"
-3. "What kids' footwear (shoes, boots, slippers) did we buy for our house in November?"
-4. "What did we return or get refunded?"
-5. "Which orders to our house in Dallas were over $100?"</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1 · Look first</span>
-        <pre class="takeaway-pre">Describe the order list above: the columns, how many rows, and the date range. Which names look like they could be the same person?</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 2 · Look up · run once per request</span>
-        <pre class="takeaway-pre">Here is a request: [paste one request from the lookup card].
-Find every matching order in the list. For each one: order number, order date (as MM/DD/YYYY), ship to, item, quantity, total, status.
-If nothing matches, say so. Don't guess. If a row is a near match but not a real match, list it separately and say why.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 3 · Check</span>
-        <pre class="takeaway-pre">Show me the exact rows you used for that answer, copied word for word, so I can find them in the list.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Checker · show the answer card</summary>
-        <ul>
-          <li><strong>1 · Grandma Rose in Plano (4):</strong> 112-4471 throw blanket · 112-7034 reading lamp ("R. Martinez") · 113-0458 photo book ("Grandma Rose") · 113-5009 heated slippers. <em>Not</em> 113-1093: that Rose Martinez is in Frisco.</li>
-          <li><strong>2 · Ending in 4417 (1):</strong> 113-4417, standing desk, $249.00. <em>Not</em> 112-4471 (digits swapped).</li>
-          <li><strong>3 · Kids' footwear, our house, November (4):</strong> 113-0127 rain boots · 113-2201 soccer cleats · 113-3340 slippers (2) · 113-6120 sneakers size 3. <em>Not</em> 112-5502 (October) or 113-7208 (Dana in Austin).</li>
-          <li><strong>4 · Returned or refunded (3):</strong> 112-5502 sneakers (Returned) · 113-1655 winter coat (Refunded) · 113-6733 board game (Returned).</li>
-          <li><strong>5 · Over $100 to Dallas (3):</strong> 112-6618 air fryer $119.00 · 113-1655 winter coat $129.00 (but refunded: should be flagged) · 113-4417 standing desk $249.00.</li>
-        </ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- F -->
-  <section id="ex-f" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 17F · Challenge · Exercise F</span>
-        <h2>F · Which store to pick up from</h2>
-        <p class="lede">You need five things today. Pick the store for each one and say why in one line.</p>
-      </header>
-      <div class="takeaway practice">
-        <span class="takeaway-label">📄 Practice file F · shopping list, stores, stock · made up</span>
-        <pre class="takeaway-pre">SHOPPING LIST
-1. Printer ink 63XL x 2
-2. HDMI cable 6 ft x 3
-3. Desk lamp x 1
-4. AA batteries 24-pack x 4
-5. Office chair x 2
-
-STORES (closest first)
-Priority 1: Preston Rd store, 1.2 miles
-Priority 2: Belt Line store, 3.5 miles
-Priority 3: Coit Rd store, 6.8 miles
-
-STOCK TODAY
-Store|Item|Location|Qty
-Preston Rd|Printer ink 63XL|shelf|1
-Preston Rd|Printer ink 63XL|back room|1
-Preston Rd|HDMI cable 6 ft|shelf|2
-Preston Rd|Desk lamp|shelf|3
-Preston Rd|AA batteries 24-pack|shelf|2
-Preston Rd|Office chair|floor|1
-Belt Line|Printer ink 63XL|shelf|4
-Belt Line|HDMI cable 6 ft|shelf|4
-Belt Line|AA batteries 24-pack|shelf|1
-Belt Line|AA batteries 24-pack|back room|2
-Belt Line|Office chair|floor|1
-Coit Rd|HDMI cable 6 ft|shelf|6
-Coit Rd|Desk lamp|shelf|2
-Coit Rd|AA batteries 24-pack|shelf|5
-Coit Rd|Office chair|floor|1</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <aside class="aside">
-        <span class="aside-label">The rule</span>
-        <p>Buy each item at the <strong>closest</strong> store that has <strong>the full quantity</strong>. Add up shelf and back room. Don't split an item between stores. If no store has enough, say so.</p>
-      </aside>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 1 · Look first</span>
-        <pre class="takeaway-pre">Above are my shopping list, three stores in order of distance, and today's stock. Describe how they connect. Does any store list the same item more than once?</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 2 · Decide</span>
-        <pre class="takeaway-pre">For each item, list the stores from closest to farthest with how many they have (add up all rows for the same item and store).
-Pick the closest store that has the full quantity. Don't split an item between stores.
-Give me a table: item, qty, store chosen, one-line reason.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ 3 · Check</span>
-        <pre class="takeaway-pre">For each item, show me the stock rows you used, so I can check them.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <details class="answer">
-        <summary>Checker · show the answer card</summary>
-        <table class="dt">
-          <tr><th>Item</th><th>Store</th><th>Why</th></tr>
-          <tr><td>Printer ink × 2</td><td>Preston Rd</td><td>Shelf 1 + back room 1 = 2</td></tr>
-          <tr><td>HDMI cable × 3</td><td>Belt Line</td><td>Preston has only 2; Belt Line has 4</td></tr>
-          <tr><td>Desk lamp × 1</td><td>Preston Rd</td><td>Has 3</td></tr>
-          <tr><td>AA batteries × 4</td><td>Coit Rd</td><td>Preston 2, Belt Line 1 + 2 = 3, Coit 5</td></tr>
-          <tr><td>Office chair × 2</td><td>None</td><td>Every store has only 1. Don't split: say so.</td></tr>
-        </table>
-        <ul><li><strong>Exceptions (2 points):</strong> adding the two ink rows at Preston and the two battery rows at Belt Line; the chair can't be bought in full anywhere.</li></ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- ============ § 16 scoreboard ============ -->
-  <section id="scores" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 18 · Challenge · Report-back and scores · 3:52</span>
-        <h2>Show us the answer, the prompt and the trap</h2>
-        <p class="lede">Two or three tables: what the AI found and what the checker said, the prompt that finally worked, and where the AI went wrong and how you caught it.</p>
-      </header>
-      <table class="dt score">
-        <tr><th>Table</th><th>Exercise</th><th>Correct /6</th><th>Complete /2</th><th>Exceptions /2</th><th>Total /10</th></tr>
-        <tr><td>1</td><td><input class="sc-x" aria-label="Exercise"></td><td><input class="sc-n" inputmode="decimal" aria-label="Correct"></td><td><input class="sc-n" inputmode="decimal" aria-label="Complete"></td><td><input class="sc-n" inputmode="decimal" aria-label="Exceptions"></td><td class="sc-t"></td></tr>
-        <tr><td>2</td><td><input class="sc-x" aria-label="Exercise"></td><td><input class="sc-n" inputmode="decimal" aria-label="Correct"></td><td><input class="sc-n" inputmode="decimal" aria-label="Complete"></td><td><input class="sc-n" inputmode="decimal" aria-label="Exceptions"></td><td class="sc-t"></td></tr>
-        <tr><td>3</td><td><input class="sc-x" aria-label="Exercise"></td><td><input class="sc-n" inputmode="decimal" aria-label="Correct"></td><td><input class="sc-n" inputmode="decimal" aria-label="Complete"></td><td><input class="sc-n" inputmode="decimal" aria-label="Exceptions"></td><td class="sc-t"></td></tr>
-        <tr><td>4</td><td><input class="sc-x" aria-label="Exercise"></td><td><input class="sc-n" inputmode="decimal" aria-label="Correct"></td><td><input class="sc-n" inputmode="decimal" aria-label="Complete"></td><td><input class="sc-n" inputmode="decimal" aria-label="Exceptions"></td><td class="sc-t"></td></tr>
-        <tr><td>5</td><td><input class="sc-x" aria-label="Exercise"></td><td><input class="sc-n" inputmode="decimal" aria-label="Correct"></td><td><input class="sc-n" inputmode="decimal" aria-label="Complete"></td><td><input class="sc-n" inputmode="decimal" aria-label="Exceptions"></td><td class="sc-t"></td></tr>
-        <tr><td>6</td><td><input class="sc-x" aria-label="Exercise"></td><td><input class="sc-n" inputmode="decimal" aria-label="Correct"></td><td><input class="sc-n" inputmode="decimal" aria-label="Complete"></td><td><input class="sc-n" inputmode="decimal" aria-label="Exceptions"></td><td class="sc-t"></td></tr>
-      </table>
-      <aside class="aside">
-        <span class="aside-label">Before you leave</span>
-        <p>Save your table's final prompt in your "AI templates" note. Ties are fine.</p>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ § 17 rules + next steps ============ -->
-  <section class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 19 · Wrap-up · Pin these up</span>
-        <h2>Three rules, and what to do this week</h2>
-        <p class="lede">Small habits make the biggest difference.</p>
+        <span class="eyebrow">§ 09 · Wrap-up · 3:52</span>
+        <h2>Just do it, then fix it, and repeat</h2>
+        <p class="lede">You're leaving with prompts and templates built around your own tasks. Use one tomorrow.</p>
       </header>
       <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Rule · 01</span><h3>Private stuff stays out</h3><p>No passwords, Social Security, bank or card numbers in any AI tool. Work files only in tools your employer approves.</p></li>
-        <li class="item"><span class="item-eyebrow">Rule · 02</span><h3>Check every number against the source</h3><p>Before it leaves your hands: dates, prices, totals, names.</p></li>
+        <li class="item"><span class="item-eyebrow">Rule · 01</span><h3>Private stuff stays out</h3><p>No passwords, Social Security, bank or card numbers.</p></li>
+        <li class="item"><span class="item-eyebrow">Rule · 02</span><h3>Check every number against the source</h3><p>Dates, prices, totals, names.</p></li>
         <li class="item"><span class="item-eyebrow">Rule · 03</span><h3>Send, pay, book, delete: a person confirms</h3><p>AI writes the draft. The last click stays with you.</p></li>
       </ul>
-      <h3 class="sub-h">Next steps</h3>
-      <table class="dt">
-        <tr><th>When</th><th>What</th></tr>
-        <tr><td><strong>Tomorrow</strong></td><td>Run one real email thread through the 1-A prompt, or set up <a href="#inbox">your inbox to-do list</a>.</td></tr>
-        <tr><td><strong>This weekend</strong></td><td>Pick your first real task: <a href="#first-task">the scorecard and four questions</a>.</td></tr>
-        <tr><td><strong>This week</strong></td><td>Use a challenge prompt on your own spreadsheet, bill or list.</td></tr>
-        <tr><td><strong>Every 2–4 weeks</strong></td><td>Update your Master Profile.</td></tr>
-      </table>
       <aside class="aside">
         <span class="aside-label">One ask · time it twice</span>
         <p>Pick one task you do every week. Time it once without AI and once with AI. Tell a friend both times.</p>
       </aside>
-      <h3 class="sub-h">Keep learning · free</h3>
-      <table class="dt">
-        <tr><th>Resource</th><th>What you get</th></tr>
-        <tr><td><a href="https://academy.openai.com/" rel="noopener"><strong>OpenAI Academy</strong></a></td><td>Free videos and guides for using ChatGPT</td></tr>
-        <tr><td><a href="https://anthropic.skilljar.com/" rel="noopener"><strong>Anthropic Academy</strong></a></td><td>Free short courses for using Claude</td></tr>
-        <tr><td><a href="https://grow.google/ai-essentials/" rel="noopener"><strong>Google AI Essentials</strong></a></td><td>An intro course on using AI at work and at home</td></tr>
-        <tr><td><a href="/en/agent-101/"><strong>Agent 101 on this site</strong></a></td><td>The next step: what AI agents are and how to use them</td></tr>
-      </table>
-    </div>
-  </section>
-
-  <!-- ============ § 18 Q&A ============ -->
-  <section class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ 20 · Questions</span>
-        <h2>AI is customized for you. Just do it, then fix it, and repeat.</h2>
-        <p class="lede">Thank you for spending your Saturday here. Questions now, or any time after:
-          <strong style="color:var(--color-foreground);">jack@aimanjack.com</strong> · <strong style="color:var(--color-foreground);font-family:var(--font-mono);">(832) 888-6016</strong>.</p>
-      </header>
-      <aside class="aside">
-        <span class="aside-label">If today helped</span>
-        <p>A short Google review for AI Man Jack helps other people find these free workshops.</p>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ Take home (from the Aug 22 episode) ============ -->
-  <section id="first-task" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ T1 · Take home · Pick your first task</span>
-        <h2>You learn AI to solve problems, not to keep up</h2>
-        <p class="lede">"I feel behind" is a feeling, not a problem. "Every Sunday I spend two hours planning meals" is a problem, and AI can help with it. <strong>So find the problem first.</strong></p>
-      </header>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01</span><h3>Log your day, like keeping a ledger</h3><p>Atomic Habits has a Habit Scorecard: write down everything you do in a day. Copy the method, but ask one question per line: could AI do this?</p></li>
-        <li class="item"><span class="item-eyebrow">02</span><h3>Start with yourself</h3><p>Don't start by building something to sell. Solve your own problem first, and you benefit right away.</p></li>
-      </ul>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ The AI Scorecard</span>
-        <pre class="takeaway-pre">List everything you did today, morning to night (10–20 lines):
-[e.g. answered email / planned dinner / booked appointments / looked things up...]
-For each line, ask one question: could AI handle this?
-Tag each line: code / workflow / agent / not suitable.
-Then pick the most frequent, most annoying line. That's your first project.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <h3 class="sub-h">Four questions to pick an easy win</h3>
-      <div class="flow" aria-label="Four questions to pick a task for AI">
-        <div class="flow-node">🗂 The task you have in mind</div>
-        <div class="flow-arrow">↓</div>
-        <div class="flow-node gate">① Annoying / slow / valuable enough?<span class="flow-no">　no → pick another</span></div>
-        <div class="flow-arrow">yes ↓</div>
-        <div class="flow-node gate">② AI can reach the materials &amp; tools?<span class="flow-no">　no → pick another</span></div>
-        <div class="flow-arrow">yes ↓</div>
-        <div class="flow-node gate">③ You can check "done right"?<span class="flow-no">　no → pick another</span></div>
-        <div class="flow-arrow">yes ↓</div>
-        <div class="flow-node gate">④ Risk manageable, a person confirms?<span class="flow-no">　no → pick another</span></div>
-        <div class="flow-arrow">yes ↓</div>
-        <div class="flow-node win">✅ That's the one → fill in the task brief (§ 12)</div>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ Learn by doing</span>
-        <pre class="takeaway-pre">I want to complete this real task: [one sentence].
-Don't hand me a finished product. Walk me through it step by step, one action at a time.
-I'll report back after each step, then you give me the next one. When I'm stuck, tell me why.</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-    </div>
-  </section>
-
-  <section id="inbox" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ T2 · Take home · Your own inbox</span>
-        <h2>Let AI read your inbox and pick what matters</h2>
-        <p class="lede">The build we made together at the August workshop. It finds the two or three emails that need you, with links back. <strong>Read-only: no replying, archiving or deleting.</strong></p>
-      </header>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">Step · 01</span><h3>Give it your email</h3><p>Connect Gmail in ChatGPT or Claude settings. Use your personal inbox, not your work one. Can't connect? Paste the senders and subjects of your last 20–30 emails.</p></li>
-        <li class="item"><span class="item-eyebrow">Step · 02</span><h3>Fill in <em>your</em> priority rules</h3><p>Is your boss automatically P0? Your kid's school? Only you can fill that in.</p></li>
-        <li class="item"><span class="item-eyebrow">Step · 03</span><h3>Run it, then check it</h3><p>Do its top picks match yours? Anything missing, or noise that got in?</p></li>
-        <li class="item"><span class="item-eyebrow">Step · 04</span><h3>Patch the rules, run again</h3><p>Add what it missed to your rules. Then make it a daily scheduled task if your tool has one.</p></li>
-      </ul>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ Daily inbox to-do list</span>
-        <pre class="takeaway-pre">Read my emails from the last [24 hours / 50 emails].
-Read-only: do not reply, forward, archive, or delete anything.
-
-My priority rules:
-- P0 (handle today): [e.g. my boss or my kid's school asking me for something; deadline within 48 hours]
-- P1 (handle this week): [e.g. needs my reply but not urgent; invitations]
-- P2 (just FYI): [e.g. newsletters, notifications, emails I'm only cc'd on]
-
-Output:
-List ONLY the 2–3 items that truly need my action, one line each:
-[P0/P1] one sentence on what to do + link to the original email
-Leave out everything else. If there are fewer than 3, say "nothing else today."</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
-      <div class="takeaway">
-        <span class="takeaway-label">🔗 My open-source repos · help yourself</span>
-        <p class="takeaway-repo"><a href="https://github.com/qianquandong/real-agent-workflows" rel="noopener">real-agent-workflows</a>: the workflows I actually run, as plain-text playbooks you can copy.<br>More at <a href="https://github.com/qianquandong" rel="noopener">github.com/qianquandong</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Backup ============ -->
-  <section id="backup" class="essay">
-    <div class="essay-inner">
-      <header class="section-head">
-        <span class="eyebrow">§ ★ · Backup · If there's time</span>
-        <h2>Make a spending report you can refresh</h2>
-        <p class="lede">Exercise A again, but built once in Excel or Google Sheets, so next month takes one click.</p>
-      </header>
-      <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01</span><h3>Make it a table</h3><p>Paste practice file A into a sheet (Data → Split text to columns, separator "|"). Click in the data and press Ctrl+T (Excel).</p></li>
-        <li class="item"><span class="item-eyebrow">02</span><h3>Add two columns</h3><p>Month: <span class="mono">=TEXT(A2,"yyyy-mm")</span>. Category: a lookup from a small merchant → category list.</p></li>
-        <li class="item"><span class="item-eyebrow">03</span><h3>Insert a PivotTable</h3><p>Category by month: count of charges and sum of amount.</p></li>
-        <li class="item"><span class="item-eyebrow">04</span><h3>Next month</h3><p>Paste the new rows under the table, then Refresh. Check the row count and total against your statement.</p></li>
-      </ul>
-      <div class="takeaway">
-        <span class="takeaway-label">✂ Ask AI for the steps</span>
-        <pre class="takeaway-pre">I have card charges in a spreadsheet. Column A is Date, column B is Merchant, column C is Amount. Give me formulas for two new columns: month as yyyy-mm, and a category looked up from a merchant list on a second sheet. Then give me step-by-step instructions for a PivotTable of the count and total by category and month that I can refresh next month. One line per step. I use [Excel / Google Sheets].</pre>
-        <button class="takeaway-copy" type="button">Copy</button>
-      </div>
+      <p class="note">Keep learning, free: <a href="https://academy.openai.com/" rel="noopener">OpenAI Academy</a> · <a href="https://anthropic.skilljar.com/" rel="noopener">Anthropic Academy</a> · <a href="https://grow.google/ai-essentials/" rel="noopener">Google AI Essentials</a> · <a href="/en/agent-101/">Agent 101 on this site</a></p>
+      <p class="note">Questions any time: <strong style="color:var(--color-foreground);">jack@aimanjack.com</strong> · <strong style="color:var(--color-foreground);">(832) 888-6016</strong>. If today helped, a short Google review for AI Man Jack helps other people find these free workshops.</p>
     </div>
   </section>
 
@@ -2626,7 +1776,7 @@ Leave out everything else. If there are fewer than 3, say "nothing else today."<
   if(!secs.length) return;
   var rail = document.createElement('nav');
   rail.className='chapter-rail'; rail.setAttribute('aria-label','Sections');
-  var TIMES=['1:15','1:30','1:33','1:38','1:48','1:50','2:05','2:18','2:30','2:40','2:55','3:00','3:03','3:12','3:16','3:21','3:24','3:26','3:33','','','','','','','3:52','3:55','3:58','','','','',''];
+  var TIMES=['1:15','1:30','1:33','1:40','1:58','2:16','2:31','2:55','3:10','3:25','3:37','3:52','',''];
   var links = secs.map(function(sec,i){
     var eb = sec.querySelector('.eyebrow, .eyebrow-lg');
     var h = sec.querySelector('h1, h2');
@@ -2648,21 +1798,6 @@ Leave out everything else. If there are fewer than 3, say "nothing else today."<
     });
   }, {rootMargin:'-45% 0px -45% 0px', threshold:0});
   links.forEach(function(l){ io.observe(l.sec); });
-})();
-</script>
-<script>
-(function(){
-  var KEY='everyday-ai-1212-scores';
-  var inputs=[].slice.call(document.querySelectorAll('table.score input'));
-  try{var saved=JSON.parse(localStorage.getItem(KEY)||'[]');inputs.forEach(function(el,i){if(saved[i]!=null)el.value=saved[i];});}catch(e){}
-  function upd(){
-    var rows=[].slice.call(document.querySelectorAll('table.score tr')).slice(1),best=-1,tots=[];
-    rows.forEach(function(r){var t=0,any=false;r.querySelectorAll('.sc-n').forEach(function(i){var v=parseFloat(i.value);if(!isNaN(v)){any=true;t+=v;}});r.querySelector('.sc-t').textContent=any?String(Math.round(t*10)/10):'';tots.push(any?t:null);if(any&&t>best)best=t;});
-    rows.forEach(function(r,i){r.classList.toggle('top',best>0&&tots[i]===best);});
-    try{localStorage.setItem(KEY,JSON.stringify(inputs.map(function(el){return el.value;})));}catch(e){}
-  }
-  inputs.forEach(function(el){el.addEventListener('input',upd);});
-  upd();
 })();
 </script>
 <script>
