@@ -50,6 +50,7 @@ mark{background:#d3f1df;color:#123524;border-radius:.2em;padding:.05em .2em}
 .logo{flex:none}.logo img{display:block;height:1.35rem;width:auto}.logo .c,.on-white .logo .w{display:none}.on-white .logo .c{display:block}
 .slide{padding:3.5rem 1.25rem;border-top:1px solid var(--line)}
 .slide.hero{border:0;padding-top:1.5rem}
+.slide{position:relative}.slide::after{content:attr(data-t);position:absolute;left:1.25rem;bottom:1rem;font-size:.9rem;color:var(--soft);font-variant-numeric:tabular-nums}
 .green{background:var(--brand);border-color:var(--brand);--soft:#d7e9de;--line:#4d7e64}
 .white{background:var(--paper);color:var(--ink);--soft:#444}
 .in{max-width:40rem;margin:0 auto}
@@ -59,7 +60,7 @@ mark{background:#d3f1df;color:#123524;border-radius:.2em;padding:.05em .2em}
 .src{font-size:.85rem;margin-top:1.5rem}.cap{margin-top:.75rem}
 .key{font-size:1.25rem;font-weight:600;line-height:1.35;margin-top:2rem;letter-spacing:-.01em;text-wrap:balance}
 h1 em{font-style:normal;color:var(--mint)}
-.qr{margin-bottom:2rem}.qr svg{display:block;width:11rem;border-radius:.75rem}.qr p{margin-top:.6rem}
+.qr{display:block;margin-bottom:2rem}.qr svg{display:block;width:11rem;border-radius:.75rem}.qr p{margin-top:.6rem}
 .plain{background:none;border:0;padding:0;display:block}
 .when{display:flex;gap:1rem;color:var(--soft)}.num{font-size:4.5rem;font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--mint);margin:.5rem 0 .75rem}
 .big3{display:grid;gap:1.75rem;margin-top:2rem}.big3 li{border-top:2px solid var(--mint);padding-top:1rem}.big3 p{color:var(--soft);margin-top:.5rem}.big3 p strong{color:var(--text);overflow-wrap:anywhere}
@@ -118,11 +119,11 @@ dialog{border:0;border-radius:1rem;padding:0;width:min(60rem,94vw);max-height:90
 @media (min-width:900px){
 html{font-size:clamp(11px,min(1.25vw,2.15vh),44px)}
 .top{padding:0 5rem;font-size:1rem;justify-content:flex-end}.logo{position:fixed;left:5rem;top:0;height:3.5rem;display:flex;align-items:center;z-index:20}.logo img{height:1.75rem}.top .lg{display:inline}.top .sm{display:none}
-.slide{min-height:100vh;display:flex;align-items:center;padding:3rem 5rem;border:0}.slide.hero{min-height:calc(100vh - 3.5rem);padding-top:0}
+.slide{min-height:100vh;display:flex;align-items:center;padding:3rem 5rem;border:0}.slide.hero{min-height:calc(100vh - 3.5rem);padding-top:0}.slide::after{left:5rem;bottom:1.4rem;font-size:1.15rem}
 .in{width:100%;max-width:70rem}
 h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 .say{font-size:1.5rem;line-height:1.4;margin-top:1.4rem}.sub{font-size:3rem}.meta,.foot{font-size:1.3rem}.foot{margin-top:2.75rem}.src{font-size:1rem;margin-top:1.75rem}.cap{font-size:1.3rem}.key{font-size:1.9rem;margin-top:2.5rem}
-.hero .in{display:grid;grid-template-columns:1fr 23rem;gap:5rem;align-items:center}.qr{order:2;margin:0;text-align:center}.qr svg{width:23rem;border-radius:1.25rem}.qr p{font-size:1.4rem;margin-top:1rem}
+.sign .in{display:grid;grid-template-columns:1fr 30rem;gap:5rem;align-items:center}.sign h2{font-size:5.2rem}.sign .qr svg{width:30rem}.hero .in{display:grid;grid-template-columns:1fr 23rem;gap:5rem;align-items:center}.qr{order:2;margin:0;text-align:center}.qr svg{width:23rem;border-radius:1.25rem}.qr p{font-size:1.4rem;margin-top:1rem}
 .two{display:grid;grid-template-columns:25rem 1fr;gap:4.5rem;align-items:center}.two.even{grid-template-columns:1fr 1fr}.two .card{margin-top:0}
 .lead h2{font-size:3rem}.lead .say{font-size:1.35rem}.num{font-size:8.5rem;margin:.2rem 0 .8rem}.when{font-size:1.25rem}
 .card{padding:2rem 2.25rem;border-radius:1.4rem}.card pre{font-size:1.32rem;line-height:1.48}.tabs{margin-bottom:1.4rem}.tabs button{font-size:1.1rem}.copy{font-size:1.25rem;margin-top:1.4rem;padding:.65rem 1.8rem}.card h3{font-size:1.6rem}
@@ -160,12 +161,17 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <body>
 <nav class="top"><a class="logo" href="/en/" aria-label="AI Man Jack home"><img class="w" src="/logo/ai-man-jack-white.svg" alt="" width="1506" height="205"><img class="c" src="/logo/ai-man-jack.svg" alt="" width="1506" height="205"></a><span><a class="lg" href="/en/news/">News</a><a class="btn" href="/en/quote/"><span class="lg">Get AI training quote</span><span class="sm">Get a quote</span></a></span></nav>
 <main>
-<section class="slide hero" id="top"><div class="in">
+<section class="slide hero" id="top" data-t="1:30"><div class="in">
 <div class="qr"><button type="button" class="open plain" data-d="d-qr" aria-label="Show the QR code full screen"><svg role="img" aria-label="QR code for this page" viewBox="0 0 41 41" class="segno"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#0a0a0a" d="M4 4.5h7m1 0h1m3 0h2m3 0h4m2 0h1m2 0h7m-33 1h1m5 0h1m1 0h4m1 0h1m2 0h1m1 0h1m4 0h2m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m10 0h1m8 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m5 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m6 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h1m1 0h1m4 0h1m1 0h1m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h2m5 0h2m1 0h1m1 0h3m-25 1h1m1 0h2m1 0h3m1 0h3m2 0h1m1 0h4m1 0h1m1 0h1m2 0h1m2 0h1m1 0h2m-31 1h1m2 0h1m1 0h3m1 0h2m3 0h1m2 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m2 0h5m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m1 0h3m1 0h2m-33 1h2m1 0h2m3 0h2m3 0h3m2 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m-33 1h2m3 0h2m1 0h1m1 0h1m1 0h1m5 0h1m3 0h3m2 0h3m1 0h2m-32 1h2m2 0h1m1 0h1m1 0h1m1 0h2m3 0h3m1 0h1m3 0h2m3 0h1m1 0h1m-29 1h9m2 0h4m1 0h2m3 0h1m1 0h1m1 0h2m-29 1h4m2 0h4m1 0h1m3 0h1m2 0h5m1 0h2m2 0h2m-29 1h1m1 0h3m3 0h2m3 0h1m2 0h5m2 0h2m1 0h3m-31 1h1m7 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h2m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h1m3 0h3m2 0h3m4 0h2m1 0h1m-27 1h2m1 0h3m3 0h3m3 0h2m1 0h2m1 0h2m1 0h1m-23 1h1m2 0h2m3 0h1m3 0h2m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-33 1h2m6 0h1m4 0h3m2 0h2m3 0h4m2 0h2m1 0h1m-31 1h2m1 0h3m1 0h1m1 0h1m1 0h1m2 0h3m2 0h4m1 0h1m1 0h1m1 0h3m-32 1h1m1 0h1m1 0h1m3 0h4m3 0h1m1 0h2m2 0h1m2 0h3m1 0h1m2 0h1m-33 1h1m2 0h4m2 0h4m1 0h2m1 0h1m2 0h1m1 0h1m1 0h5m-21 1h5m2 0h5m1 0h4m3 0h2m-30 1h7m1 0h6m2 0h1m2 0h2m2 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h4m2 0h1m1 0h1m3 0h5m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h6m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m4 0h1m4 0h1m3 0h1m1 0h1m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h4m1 0h2m1 0h2m-31 1h1m5 0h1m3 0h1m1 0h1m1 0h5m1 0h1m3 0h1m1 0h3m3 0h1m-33 1h7m1 0h4m3 0h3m1 0h3m3 0h1m2 0h1m1 0h1"/></svg></button><p>Scan to open this page</p></div>
 <div><h1>AI for <em>everyday life</em></h1><p class="sub">Beginner to advanced</p>
 <p class="meta">Saturday, December 12, 2026 · Dallas<br>Jack Qian, AI Man Jack</p></div>
 </div></section>
-<section class="slide" id="before"><div class="in">
+<section class="slide sign" id="signin" data-t="1:30"><div class="in">
+<a class="qr" href="/signin/"><svg role="img" aria-label="QR code for the sign-in form" viewBox="0 0 37 37" class="segno"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#0a0a0a" d="M4 4.5h7m4 0h1m2 0h1m1 0h2m4 0h7m-29 1h1m5 0h1m1 0h1m2 0h4m2 0h2m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h5m1 0h1m1 0h1m5 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h4m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h2m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m4 0h2m3 0h1m3 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h4m7 0h1m-20 1h1m5 0h1m1 0h5m4 0h1m3 0h2m2 0h3m-25 1h2m3 0h1m4 0h3m3 0h1m3 0h2m1 0h2m-27 1h3m1 0h2m2 0h3m1 0h3m1 0h2m1 0h2m2 0h1m-21 1h2m1 0h2m1 0h4m1 0h2m3 0h2m1 0h1m1 0h1m-26 1h3m3 0h1m1 0h6m2 0h1m1 0h3m1 0h2m4 0h1m-27 1h3m5 0h1m1 0h1m2 0h6m1 0h3m2 0h2m-27 1h1m2 0h5m5 0h3m2 0h1m2 0h4m-27 1h1m1 0h1m1 0h1m3 0h2m2 0h1m2 0h1m2 0h4m2 0h1m1 0h1m1 0h1m-29 1h2m1 0h2m1 0h3m6 0h1m1 0h1m2 0h1m4 0h2m-27 1h1m2 0h1m1 0h1m2 0h1m1 0h2m1 0h4m1 0h3m1 0h3m1 0h3m-29 1h2m1 0h1m2 0h1m5 0h1m2 0h1m2 0h2m2 0h1m1 0h2m2 0h1m-29 1h1m1 0h4m3 0h5m6 0h2m1 0h2m-25 1h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m2 0h1m2 0h5m1 0h3m-21 1h2m1 0h2m1 0h2m1 0h4m3 0h2m-26 1h7m3 0h1m1 0h1m2 0h3m1 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m3 0h1m1 0h1m1 0h2m3 0h2m3 0h1m2 0h1m-28 1h1m1 0h3m1 0h1m2 0h2m1 0h4m3 0h7m2 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m2 0h6m2 0h1m3 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m1 0h4m2 0h1m1 0h7m-28 1h1m5 0h1m3 0h3m1 0h2m3 0h1m1 0h1m3 0h2m1 0h1m-29 1h7m1 0h1m1 0h1m6 0h3m1 0h2m1 0h3"/></svg></a>
+<div><h2>Please sign in</h2><div class="say"><p>This is a business address, so everyone signs in.</p></div><p class="key">Scan the code, or go to<br>realagentusecases.com/signin</p><a class="btn big" href="/signin/">Sign in</a></div>
+</div></section>
+
+<section class="slide" id="before" data-t="1:32"><div class="in">
 <h2>Before we start</h2>
 <ul class="big3">
 <li><h3>Open ChatGPT or Claude</h3><p>Sign in. The free version is fine.</p></li>
@@ -174,7 +180,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 </ul>
 <p class="foot">Wi-Fi: ask at the front desk.</p>
 </div></section>
-<section class="slide" id="plan"><div class="in">
+<section class="slide" id="plan" data-t="1:33"><div class="in">
 <h2>Today</h2>
 <div class="plan">
 <div><p class="ph"><strong>First: the basics</strong><span>1:30</span></p><ul class="base"><li><a href="#welcome">What AI is like</a></li><li><a href="#index">Which AI is smartest?</a></li><li><a href="#agent">Chatbot or agent?</a></li><li><a href="#token">Tokens and context window</a></li><li><a href="#local">Cloud or local?</a> <a class="g" href="#local-rank">Local AI ranking</a></li><li><a href="#never">What never to paste</a></li><li><a href="#voice">Talk, don't type</a></li><li><a href="#reverse">Give me the prompt for...</a></li></ul></div>
@@ -182,25 +188,25 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a></li></ol></div>
 </div>
 </div></section>
-<section class="slide green" id="welcome"><div class="in">
+<section class="slide green" id="welcome" data-t="1:34"><div class="in">
 <h2>Think of AI as a new helper who's read everything</h2>
 <ul class="big3">
 <li><h3>It's fast</h3><p>You get a first draft in seconds.</p></li>
 <li><h3>It doesn't know you</h3><p>You have to tell it about your family, job and budget.</p></li>
 <li><h3>It guesses</h3><p>And it sounds just as sure when it's wrong.</p></li>
 </ul></div></section>
-<section class="slide green" id="index"><div class="in two rankw">
+<section class="slide green" id="index" data-t="1:35"><div class="in two rankw">
 <div class="lead"><h2>Which AI is the smartest right now?</h2><p class="key">For everyday things, use the one you like.</p></div>
 <div><ol class="rank"><li><span class="nm">Claude Fable 5.2<small>Anthropic</small></span><span class="bar"><i style="width:100.0%"></i></span><b>65</b></li><li><span class="nm">GPT-6.3 Astra<small>OpenAI</small></span><span class="bar"><i style="width:98.5%"></i></span><b>64</b></li><li><span class="nm">Gemini 4 Neon<small>Google</small></span><span class="bar"><i style="width:95.4%"></i></span><b>62</b></li><li><span class="nm">Gemini 4 Carbon<small>Google</small></span><span class="bar"><i style="width:92.3%"></i></span><b>60</b></li><li><span class="nm">Claude Opus 5.5<small>Anthropic</small></span><span class="bar"><i style="width:90.8%"></i></span><b>59</b></li><li><span class="nm">GPT-6.2 Sol<small>OpenAI</small></span><span class="bar"><i style="width:87.7%"></i></span><b>57</b></li><li><span class="nm">Claude Sonnet 5.5<small>Anthropic</small></span><span class="bar"><i style="width:84.6%"></i></span><b>55</b></li><li><span class="nm">Gemini 4 Hydrogen<small>Google</small></span><span class="bar"><i style="width:83.1%"></i></span><b>54</b></li><li><span class="nm">GPT-6.1 Terra<small>OpenAI</small></span><span class="bar"><i style="width:78.5%"></i></span><b>51</b></li><li><span class="nm">Gemini 4 Argon<small>Google</small></span><span class="bar"><i style="width:78.5%"></i></span><b>51</b></li></ol>
 <p class="src"><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener">Artificial Analysis Intelligence Index</a>, Dec 11</p></div>
 </div></section>
-<section class="slide green" id="agent"><div class="in">
+<section class="slide green" id="agent" data-t="1:36"><div class="in">
 <h2>A chatbot tells you. An agent does it.</h2><p class="say">You say: "I'm having 6 people over for dinner on Saturday."</p>
 <div class="duo">
 <div><h3>Chatbot</h3><p class="b ai">Here's a menu: dumplings, cucumber salad, fruit. And here's your shopping list...</p><p class="then">You still do the shopping.</p></div>
 <div><h3>Agent</h3><ul class="tick"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Opens the store website</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Fills the cart</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>Adds dinner to your calendar</li><li class="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>Stops and asks you before paying</li></ul></div></div>
 </div></section>
-<section class="slide green" id="token"><div class="in">
+<section class="slide green" id="token" data-t="1:38"><div class="in">
 <h2>AI reads in small pieces called tokens</h2>
 <div class="tok"><span>Everyone</span><span>loved</span><span>Grandma</span><span>'s</span><span>homemade</span><span>dum</span><span>plings</span><span>.</span></div><p class="cap">5 words, 8 tokens</p>
 <ul class="big3"><li><h3>100 tokens is about 75 words</h3><p>A 300-word email is about 400.</p></li>
@@ -208,7 +214,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <li><h3>Long answers do too</h3><p>Ask for a short one.</p></li></ul>
 <p class="src">Source: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="noopener">OpenAI</a></p>
 </div></section>
-<section class="slide green" id="context"><div class="in">
+<section class="slide green" id="context" data-t="1:39"><div class="in">
 <h2>Context window: AI's short-term memory</h2>
 <div class="ctx"><div class="out"><span>Your first message</span><span>Its first answer</span><p>Too old, dropped</p></div>
 <div class="win"><span>Your file</span><span>Your question</span><span>Its answer</span><p>What AI can see right now</p></div></div>
@@ -217,19 +223,19 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <li><h3>New task, new chat</h3><p>AI does better with less to read.</p></li></ul>
 <p class="src">Source: <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" rel="noopener">Anthropic</a></p>
 </div></section>
-<section class="slide green" id="local"><div class="in">
+<section class="slide green" id="local" data-t="1:41"><div class="in">
 <h2>Where do your words go when you press Enter?</h2>
 <div class="duo loc">
 <div><h3>Cloud</h3><div class="pic"><span class="n w">Your laptop</span><span class="ln"></span><span class="n m">AI on the company's computers</span></div><p>ChatGPT, Claude and Gemini. Stronger, and works on any device. The company gets what you type.</p></div>
 <div><h3>Local</h3><div class="pic"><span class="n w box">Your laptop<span class="n m">AI runs in here</span></span></div><p>Free apps like <a href="https://ollama.com/" rel="noopener">Ollama</a> or <a href="https://lmstudio.ai/" rel="noopener">LM Studio</a>. Works offline, and your words stay with you. Needs a strong computer.</p></div></div>
 <p class="key">If you're just starting, use the cloud.</p>
 </div></section>
-<section class="slide green" id="local-rank"><div class="in two rankw">
+<section class="slide green" id="local-rank" data-t="1:42"><div class="in two rankw">
 <div class="lead"><h2>Which local AI is best?</h2><p class="key">Free to download. Check how much memory it needs.</p></div>
 <div><ol class="rank"><li class="ref"><span class="nm">Claude Fable 5.2<small>in the cloud</small></span><span class="bar"><i style="width:99.8%"></i></span><b>65</b></li><li><span class="nm">Qwen4 35B<small>needs 22 GB</small></span><span class="bar"><i style="width:38.0%"></i></span><b>25</b></li><li><span class="nm">Inkling 2 Mini<small>needs 18 GB</small></span><span class="bar"><i style="width:30.9%"></i></span><b>20</b></li><li><span class="nm">Muse Glimmer<small>needs 26 GB</small></span><span class="bar"><i style="width:9.7%"></i></span><b>6</b></li><li><span class="nm">LFM3 1.7B<small>needs 1 GB</small></span><span class="bar"><i style="width:9.2%"></i></span><b>6</b></li><li><span class="nm">Gemma 4 E4B<small>needs 6 GB</small></span><span class="bar"><i style="width:7.4%"></i></span><b>5</b></li></ol>
 <p class="src"><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener">Artificial Analysis Intelligence Index</a>, Dec 12. Memory: <a href="https://lmstudio.ai/models" rel="noopener">LM Studio</a></p></div>
 </div></section>
-<section class="slide green" id="local-pc"><div class="in">
+<section class="slide green" id="local-pc" data-t="1:43"><div class="in">
 <h2>What your computer needs</h2>
 <ul class="big3"><li><h3>Mac</h3><p>M1 chip or newer<br>macOS 14 or newer<br><strong>16 GB memory</strong></p></li>
 <li><h3>Windows</h3><p>Windows 10 or 11<br>Graphics card with 4 GB<br><strong>16 GB memory</strong></p></li>
@@ -237,13 +243,13 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <p class="key">With 8 GB, stick to the small ones. For Qwen4, get 32 GB.</p>
 <p class="src">Source: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio</a>, <a href="https://docs.ollama.com/windows" rel="noopener">Ollama</a></p>
 </div></section>
-<section class="slide green" id="never"><div class="in"><h2>Never paste these</h2><ul class="never"><li><h3>Passwords and login codes</h3></li><li><h3>Social Security, bank, card and ID numbers</h3><p>Type XXXX instead.</p></li><li><h3>Other people's private details</h3><p>Like their health or money.</p></li><li><h3>Confidential work files</h3><p>Unless your company says it's OK.</p></li></ul></div></section>
-<section class="slide" id="how"><div class="in">
+<section class="slide green" id="never" data-t="1:44"><div class="in"><h2>Never paste these</h2><ul class="never"><li><h3>Passwords and login codes</h3></li><li><h3>Social Security, bank, card and ID numbers</h3><p>Type XXXX instead.</p></li><li><h3>Other people's private details</h3><p>Like their health or money.</p></li><li><h3>Confidential work files</h3><p>Unless your company says it's OK.</p></li></ul></div></section>
+<section class="slide" id="how" data-t="1:46"><div class="in">
 <h2>How each exercise goes</h2>
 <ol class="steps"><li>Start a new chat</li><li>Paste your email or file</li><li>Paste the prompt</li><li>Ask one follow-up</li><li>Check the answer</li></ol>
 <p class="foot">Nothing to use? Every exercise has a practice file.</p>
 </div></section>
-<section class="slide green" id="voice"><div class="in two">
+<section class="slide green" id="voice" data-t="1:47"><div class="in two">
 <div class="lead"><h2>Don't type.<br>Talk.</h2><div class="say"><p>You'll say more than you'd type. Messy is fine.</p><ul class="ways"><li><strong>Phone</strong>Tap the microphone on your keyboard</li><li><strong>Mac</strong>Edit menu, Start Dictation</li><li><strong>Windows</strong>Windows key + H</li></ul></div></div>
 <div class="card"><div class="pane"><h3>Paste this, then talk</h3><pre>I'm going to talk out loud, so this will be messy. Ignore the ums, repeats and wrong words.
 First, tell me in 3 bullets what you think I mean. If a name, date or number looks wrong, ask me.
@@ -251,7 +257,7 @@ Then <mark>[write the email / make the list / plan the day]</mark>.
 
 Here goes: <mark>[talk for a minute]</mark></pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide green" id="reverse"><div class="in">
+<section class="slide green" id="reverse" data-t="1:48"><div class="in">
 <h2>Say "Give me the prompt for..."</h2><p class="say">Not sure what to type? Describe your situation and AI writes the prompt.</p>
 <div class="rev">
 <div><h3>You describe it</h3><p class="b me">Give me the prompt for a dinner invitation. It's Saturday at 6:30, my place, six friends. One is vegetarian. I want it short and casual.</p></div>
@@ -262,15 +268,15 @@ My situation: <mark>[describe it: who's involved, what's going on, what you want
 
 Write one prompt I can paste into a new chat.</pre><button class="copy" type="button">Copy</button></div></div></div>
 </div></section>
-<section class="slide" id="s1"><div class="in">
-<p class="when"><span>Part 1</span><span>1:50</span></p><div class="qh"><p class="num">1</p><h2>Which email did AI write?</h2></div>
+<section class="slide" id="s1" data-t="1:50"><div class="in">
+<p class="when"><span>Part 1</span></p><div class="qh"><p class="num">1</p><h2>Which email did AI write?</h2></div>
 <div class="ab">
 <div class="card"><h3>Email A</h3><p>Hi Karen,</p><p>I hope this email finds you well! I wanted to reach out to follow up on our recent conversation. We're thrilled to explore how our innovative powder solutions can seamlessly elevate your finishing operations. Please don't hesitate to let me know if you have any questions.</p><p class="ans" hidden>AI, no instructions</p></div>
 <div class="card"><h3>Email B</h3><p>Hi Karen,</p><p>Good talking Tuesday. You mentioned the gloss on the black is drifting between batches. I can have Sam bring panels from two lots next week so your QC team can compare. Does Wednesday or Thursday work?</p><p class="ans" hidden>Also AI, with real details and a few rules</p></div>
 </div>
 <button type="button" class="reveal">Show the answer</button><p class="key" hidden>Both. Show AI how you write, and it can sound like you.</p>
 </div></section>
-<section class="slide" id="skill"><div class="in two">
+<section class="slide" id="skill" data-t="1:54"><div class="in two">
 <div class="lead"><h2>Tell AI to install a skill</h2><div class="say"><p>A skill is a set of instructions AI can reuse. This one, Humanizer, takes out the robot talk.</p></div></div>
 <div class="card"><div class="pane"><h3>Paste this</h3><pre>Clone this skill and install it:
 https://github.com/blader/humanizer
@@ -278,7 +284,7 @@ https://github.com/blader/humanizer
 If you can't install it here, open the link, read SKILL.md, and follow it for the rest of this chat.
 Tell me when it's ready.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="my-style"><div class="in two">
+<section class="slide" id="my-style" data-t="1:58"><div class="in two">
 <div class="lead"><h2>Teach it to write like you</h2><div class="say"><ol class="mini"><li>In the same chat, show it a few emails you wrote.</li><li>Give it a stiff one to fix.</li><li>Read it out loud. Would you say that?</li></ol></div><button type="button" class="open" data-d="p1">Use the practice emails</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">1. Learn my style</button><button type="button" aria-pressed="false">2. Fix a stiff email</button><button type="button" aria-pressed="false">3. Write a reply</button></div><div class="pane"><pre>Here are 3 to 5 emails I wrote myself, without AI:
 <mark>[paste them]</mark>
@@ -296,8 +302,8 @@ What I want to say: <mark>[talk it out, messy is fine]</mark>
 Write my reply using my Email Style Guide, then use the humanizer skill on it.
 Use only facts from the email and from me. If something isn't settled, ask me. Don't guess.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="s2"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>2:08</span></p><p class="num">2</p><h2>Read long documents and contracts</h2><div class="say"><p>A lease, a school handbook, a phone plan. Attach it with the + button.</p></div><button type="button" class="open" data-d="p2">Use the practice lease</button></div>
+<section class="slide" id="s2" data-t="2:08"><div class="in two">
+<div class="lead"><p class="when"><span>Part 1</span></p><p class="num">2</p><h2>Read long documents and contracts</h2><div class="say"><p>A lease, a school handbook, a phone plan. Attach it with the + button.</p></div><button type="button" class="open" data-d="p2">Use the practice lease</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Give me the prompt</button></div><div class="pane"><pre>Read the document <mark>[attached / above]</mark>. I'm the <mark>[tenant / parent / customer]</mark>.
 1. Summarize it in 5 bullet points in plain English.
 2. List every date, deadline, fee and amount, and which section it's in.
@@ -310,8 +316,8 @@ My situation: <mark>[describe it: who you are, why you're reading it, what worri
 
 Write one prompt I can paste into a new chat with the document attached.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="s3"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>2:21</span></p><p class="num">3</p><h2>Compare two options and make a decision</h2><div class="say"><p>Two phones, two summer camps, lease or buy.</p></div><button type="button" class="open" data-d="p3">Use two practice plans</button></div>
+<section class="slide" id="s3" data-t="2:21"><div class="in two">
+<div class="lead"><p class="when"><span>Part 1</span></p><p class="num">3</p><h2>Compare two options and make a decision</h2><div class="say"><p>Two phones, two summer camps, lease or buy.</p></div><button type="button" class="open" data-d="p3">Use two practice plans</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button></div><div class="pane"><pre>Help me decide between <mark>[Option A]</mark> and <mark>[Option B]</mark>.
 What I know about them: <mark>[paste details, prices, links]</mark>
 What matters to me, most important first: <mark>[total cost, time, freedom to cancel]</mark>
@@ -321,8 +327,8 @@ Before you answer, ask me up to 3 questions if you need more information.
 Then compare both options in a table, with the total cost and the math.
 Tell me which you'd pick for me and why, and what would change your answer.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Now argue for the other option. What am I missing?</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="s4"><div class="in two">
-<div class="lead"><p class="when"><span>Part 1</span><span>2:33</span></p><p class="num">4</p><h2>Turn a messy to-do list into a plan</h2><div class="say"><p>Type or say everything in your head, in any order.</p></div><button type="button" class="open" data-d="p4">Use the practice list</button></div>
+<section class="slide" id="s4" data-t="2:33"><div class="in two">
+<div class="lead"><p class="when"><span>Part 1</span></p><p class="num">4</p><h2>Turn a messy to-do list into a plan</h2><div class="say"><p>Type or say everything in your head, in any order.</p></div><button type="button" class="open" data-d="p4">Use the practice list</button></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Prompt</button><button type="button" aria-pressed="false">Follow-up</button><button type="button" aria-pressed="false">Give me the prompt</button></div><div class="pane"><pre>Here is my messy to-do list and what's already on my calendar next week:
 <mark>[paste, type or say it]</mark>
 
@@ -335,21 +341,21 @@ My situation: <mark>[describe it: your work hours, who needs you, what's due, wh
 
 Write one prompt I can reuse every Sunday. Put <mark>[brackets]</mark> where my to-do list goes.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide white" id="break"><div class="in"><h2>Break</h2><p class="sub">Back at 2:55</p><p class="say">Keep your chats open.</p></div></section>
-<section class="slide" id="s5"><div class="in two">
-<div class="lead"><p class="when"><span>Part 2</span><span>2:55</span></p><p class="num">5</p><h2>A simple question formula</h2><div class="say"><p>Most people type: "Write an email to my landlord."</p><p>Add these four things.</p></div></div>
+<section class="slide white" id="break" data-t="2:45"><div class="in"><h2>Break</h2><p class="sub">Back at 2:55</p><p class="say">Keep your chats open.</p></div></section>
+<section class="slide" id="s5" data-t="2:55"><div class="in two">
+<div class="lead"><p class="when"><span>Part 2</span></p><p class="num">5</p><h2>A simple question formula</h2><div class="say"><p>Most people type: "Write an email to my landlord."</p><p>Add these four things.</p></div></div>
 <dl class="form">
 <div><dt>Goal</dt><dd>What you need, and who it's for<q>I want my landlord to fix the AC this week.</q></dd></div>
 <div><dt>Data</dt><dd>What it should know<q>It broke Monday. I texted Tuesday, no reply. I've rented here 3 years.</q></dd></div>
 <div><dt>Output</dt><dd>What you want back<q>A polite but firm email under 150 words.</q></dd></div>
 <div><dt>Check</dt><dd>How you'll know it's right<q>Don't invent facts. If something's missing, ask me.</q></dd></div></dl>
 </div></section>
-<section class="slide" id="s5-try"><div class="in two"><div class="lead"><h2>Your turn</h2><div class="say"><p>Rewrite a prompt from Part 1 with all four parts.</p><p>Which answer is better?</p></div></div><div class="card"><div class="pane"><h3>Fill this in</h3><pre>Goal: <mark>[what I need, and who it's for]</mark>
+<section class="slide" id="s5-try" data-t="2:59"><div class="in two"><div class="lead"><h2>Your turn</h2><div class="say"><p>Rewrite a prompt from Part 1 with all four parts.</p><p>Which answer is better?</p></div></div><div class="card"><div class="pane"><h3>Fill this in</h3><pre>Goal: <mark>[what I need, and who it's for]</mark>
 Data: <mark>[paste or attach it]</mark> Things you can't know: <mark>[my budget / my rules / who's who]</mark>
 Output: <mark>[a table / an email under 150 words / one page]</mark>
 Check: <mark>[show the totals / quote the source]</mark>. If something isn't in what I gave you, say so. Don't guess.</pre><button class="copy" type="button">Copy</button></div></div></div></section>
-<section class="slide" id="s6"><div class="in two">
-<div class="lead"><p class="when"><span>Part 2</span><span>3:07</span></p><p class="num">6</p><h2>Get AI to remember your background</h2><div class="say"><p>Make a <strong>Master Profile</strong>: one file about you that any AI can read.</p><ol class="mini"><li>Do the short one now and the long one at home.</li><li>Answer out loud. Skip anything private.</li><li>Save it as a file.</li></ol></div></div>
+<section class="slide" id="s6" data-t="3:07"><div class="in two">
+<div class="lead"><p class="when"><span>Part 2</span></p><p class="num">6</p><h2>Get AI to remember your background</h2><div class="say"><p>Make a <strong>Master Profile</strong>: one file about you that any AI can read.</p><ol class="mini"><li>Do the short one now and the long one at home.</li><li>Answer out loud. Skip anything private.</li><li>Save it as a file.</li></ol></div></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Short version</button><button type="button" aria-pressed="false">Long version</button><button type="button" aria-pressed="false">Keep it fresh</button></div><div class="pane"><pre>Interview me to write the short version of my Master Profile: a file I'll give any AI tool so it knows who I am.
 Ask me 5 questions, one at a time: what I do, who I live or work with, what I want help with most, which apps I use, and how I like answers (length, tone, language).
 Let me skip any question.
@@ -372,13 +378,13 @@ Here's what changed: <mark>[say it]</mark>
 
 Update it and keep the same headings. Tell me what you changed. Then give me the full new version to save over my old file.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="one-file"><div class="in">
+<section class="slide" id="one-file" data-t="3:14"><div class="in">
 <h2>Keep it in one place you own</h2><p class="say">When you switch tools, your file comes with you.</p>
 <div class="pic hub own"><span class="n m">Master Profile<small>Google Drive, iCloud or OneDrive</small></span><span class="ln"></span><span class="st"><span class="n">ChatGPT</span><span class="n">Claude</span><span class="n">Gemini</span><span class="n">Whatever comes next</span></span></div>
 <ol class="big3"><li><h3>Save the file</h3><p>Put it in a folder you already use.</p></li><li><h3>Give AI a copy</h3><p><strong>Short one:</strong> paste it into the AI's settings.<br><strong>Long one:</strong> attach it when you need it.</p></li><li><h3>Update the file first</h3><p>Then paste the new copy into each AI.</p></li></ol>
 </div></section>
-<section class="slide" id="s7"><div class="in two">
-<div class="lead"><p class="when"><span>Part 2</span><span>3:18</span></p><p class="num">7</p><h2>Turn repeat tasks into templates</h2><div class="say"><p>Every prompt today is a template. You change the <mark>[brackets]</mark>.</p><p>Keep yours in one note.</p></div></div>
+<section class="slide" id="s7" data-t="3:18"><div class="in two">
+<div class="lead"><p class="when"><span>Part 2</span></p><p class="num">7</p><h2>Turn repeat tasks into templates</h2><div class="say"><p>Every prompt today is a template. You change the <mark>[brackets]</mark>.</p><p>Keep yours in one note.</p></div></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">Make a template</button><button type="button" aria-pressed="false">Work backward</button><button type="button" aria-pressed="false">Task brief</button><button type="button" aria-pressed="false">Pick a task</button></div><div class="pane"><pre>Turn the prompt I used earlier in this chat into a reusable template.
 Replace the specific details with <mark>[brackets]</mark>, keep the parts that made the answer good, and add one line at the top saying when to use it.
 Keep it under 120 words.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Here is a finished <mark>[email / post / report]</mark> I really like:
@@ -395,7 +401,7 @@ For each line, ask one question: could AI handle this?
 Tag each line: code / workflow / agent / not suitable.
 Then pick the most frequent, most annoying line. That's your first project.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide green" id="workflow"><div class="in">
+<section class="slide green" id="workflow" data-t="3:26"><div class="in">
 <h2>Who decides the steps?</h2><p class="say">Guests are replying to your dinner invitation.</p>
 <div class="trio flow">
 <div><h3>Code</h3><p>Fixed rules, no AI.</p><div class="fl"><span class="n">Guest says yes</span><span class="n">Send the same thank-you</span></div></div>
@@ -404,7 +410,7 @@ Then pick the most frequent, most annoying line. That's your first project.</pre
 <p class="leg"><span class="n m">AI</span><span class="n w">You</span><span class="n">Automatic</span></p>
 <p class="key">Start with the simplest one that does the job.</p><p class="src">Source: <a href="https://www.anthropic.com/engineering/building-effective-agents" rel="noopener">Anthropic</a></p>
 </div></section>
-<section class="slide green" id="connect"><div class="in">
+<section class="slide green" id="connect" data-t="3:30"><div class="in">
 <h2>How AI reaches your other apps</h2><p class="say">AI can't see your calendar or files until you connect them.</p>
 <div class="trio">
 <div><div class="pic"><span class="n">Weather app</span><span class="ln"></span><span class="n w">Forecast service</span></div><h3>API</h3><p>One program asks another for something, like a drive-through order.</p></div>
@@ -412,28 +418,28 @@ Then pick the most frequent, most annoying line. That's your first project.</pre
 <div><div class="pic term"><code>$ rename IMG Dinner *.jpg</code></div><h3>CLI</h3><p>You type a command instead of clicking. One line can rename 500 photos.</p></div></div>
 <p class="key">You'll just click "Connect". Read what it can do first.</p>
 </div></section>
-<section class="slide" id="s8"><div class="in two">
-<div class="lead"><p class="when"><span>Part 2</span><span>3:34</span></p><p class="num">8</p><h2>Spot when AI is making things up</h2><div class="say"><p>We ask the same question twice. The second time, an agent opens the website and looks.</p></div></div>
+<section class="slide" id="s8" data-t="3:34"><div class="in two">
+<div class="lead"><p class="when"><span>Part 2</span></p><p class="num">8</p><h2>Spot when AI is making things up</h2><div class="say"><p>We ask the same question twice. The second time, an agent opens the website and looks.</p></div></div>
 <div class="card"><div class="tabs"><button type="button" aria-pressed="true">1. Plain chat</button><button type="button" aria-pressed="false">2. Agent mode</button></div><div class="pane"><pre>Without searching the web, what does the cheapest nonstop round trip from Dallas to Orlando cost for March 13 to 20, 2027, one adult? Give me one number.</pre><button class="copy" type="button">Copy</button></div><div class="pane" hidden><pre>Go to Google Flights and search round trips from Dallas (DFW or DAL) to Orlando (MCO), March 13 to 20, 2027, one adult, economy, nonstop only.
 Give me the 3 cheapest in a table: airline, times, price, and whether a carry-on bag is included.
 Then check if leaving up to 3 days earlier or later, for the same 7 nights, is cheaper. Tell me the best dates and the price.
 Use only prices you see on the page. Do not book, sign in or enter any personal details. Stop and show me the result.</pre><button class="copy" type="button">Copy</button></div></div>
 </div></section>
-<section class="slide" id="s8-result"><div class="in"><h2>Same question, two numbers. Why?</h2>
+<section class="slide" id="s8-result" data-t="3:38"><div class="in"><h2>Same question, two numbers. Why?</h2>
 <div class="nums"><div><p class="dol">$<span contenteditable="true" spellcheck="false" aria-label="Price from memory"></span></p><p>From memory</p></div><div class="real"><p class="dol">$<span contenteditable="true" spellcheck="false" aria-label="Price from the website"></span></p><p>From the website, today</p></div></div>
 <p class="key">Now check it on your phone.</p><button type="button" class="open" data-d="p8">See Dec 11 prices</button></div></section>
-<section class="slide" id="catch"><div class="in two even"><div><h2>Always check these</h2><ul class="ln3"><li>Numbers, quotes or links with no source</li><li>Legal, medical, tax or money answers</li><li>Recent news and today's prices</li><li>An answer that's exactly what you hoped for</li></ul></div>
+<section class="slide" id="catch" data-t="3:42"><div class="in two even"><div><h2>Always check these</h2><ul class="ln3"><li>Numbers, quotes or links with no source</li><li>Legal, medical, tax or money answers</li><li>Recent news and today's prices</li><li>An answer that's exactly what you hoped for</li></ul></div>
 <div><div class="card"><div class="pane"><h3>Ask this when there are numbers</h3><pre>How many rows or items did you read, and what is the total? Show me how you calculated each number, and list anything you couldn't find in what I gave you.</pre><button class="copy" type="button">Copy</button></div></div><p class="say after">Or ask a second AI to find the mistakes.</p></div></div></section>
-<section class="slide" id="discuss"><div class="in">
+<section class="slide" id="discuss" data-t="3:45"><div class="in">
 <p class="when"><span class="tag">Discussion</span></p><h2>How do you check AI's work when you can't do it yourself?</h2>
 <p class="say">Say AI translates your website into Thai. You don't read Thai.</p>
 <ul class="big3" style="margin-bottom:2.5rem"><li><h3>Is it correct?</h3></li><li><h3>Is anything made up?</h3></li><li><h3>Does it sound natural?</h3></li></ul>
 <button type="button" class="open" data-d="p9">Show some ideas</button>
 </div></section>
-<section class="slide" id="wrap"><div class="in"><h2>Use one prompt tomorrow</h2>
+<section class="slide" id="wrap" data-t="3:52"><div class="in"><h2>Use one prompt tomorrow</h2>
 <ul class="big3"><li><h3>Keep private things out</h3><p>Passwords, ID and bank numbers.</p></li><li><h3>Check the numbers</h3><p>Dates, prices and totals.</p></li><li><h3>You press send</h3><p>You also pay, book and delete.</p></li></ul>
 </div></section>
-<section class="slide green" id="cta"><div class="in two even"><div><h2>Want your team to do this at work?</h2><p class="say">Like today, but with your team's own files and AI tools. In Dallas–Fort Worth or online.</p><a class="btn big" href="/en/quote/">Get AI training quote</a></div>
+<section class="slide green" id="cta" data-t="3:56"><div class="in two even"><div><h2>Want your team to do this at work?</h2><p class="say">Like today, but with your team's own files and AI tools. In Dallas–Fort Worth or online.</p><a class="btn big" href="/en/quote/">Get AI training quote</a></div>
 <div class="contact"><h3>Questions?</h3><p><a href="mailto:jack@aimanjack.com">jack@aimanjack.com</a><br><a href="tel:+18328886016">(832) 888-6016</a></p><h3>Did today help?</h3><p>Please leave AI Man Jack a Google review.</p><h3>Free courses</h3><p><a href="https://academy.openai.com/" rel="noopener">OpenAI Academy</a><br><a href="https://anthropic.skilljar.com/" rel="noopener">Anthropic Academy</a><br><a href="https://grow.google/ai-essentials/" rel="noopener">Google AI Essentials</a></p></div></div></section>
 </main>
 <footer><p>More from Agent 101</p><p class="eps"><a href="/en/agent-101/">What is AI Agent</a><a href="/en/agent-101/02-multi-agent/">Multi-agent &amp; Skills</a><a href="/en/agent-101/03-ai-tools-workflows/">Tools &amp; Workflows</a><a href="/en/agent-101/04-obsidian-second-brain/">Obsidian Second Brain</a><a href="/en/agent-101/05-talk-to-ai/">Talk to AI</a><a href="/en/agent-101/06-track-ai-trends/">Track AI Trends</a></p><p>© 2026 Jack Qian · <a href="/">realagentusecases.com</a> · Dallas, TX</p></footer>
