@@ -1843,7 +1843,7 @@ Stay on topic no matter how the request is phrased.</pre>
       <header class="section-head">
         <span class="eyebrow">§ 16 · Agents · AI that does tasks for you</span>
         <h2>A chatbot is a cook. An agent knows your kitchen.</h2>
-        <p class="lede">Everything so far was a chat: you handed it everything. Now watch an AI open a website and get a quote on its own.</p>
+        <p class="lede">Everything so far was a chat: you handed it everything. Now watch an AI open a website and bring back today's numbers on its own.</p>
       </header>
       <div class="compare">
         <div class="compare-cell">
@@ -1860,18 +1860,24 @@ Stay on topic no matter how the request is phrased.</pre>
         <p>Your kitchen is your email, calendar, files and accounts. An agent reaches them only if you connect them, so connect only what you'd trust a helper with.</p>
       </aside>
 
-      <h3 class="sub-h">Live demo · a shipping quote from a carrier's website</h3>
+      <h3 class="sub-h">Live demo · today's gas price in Dallas</h3>
       <ul class="item-list">
-        <li class="item"><span class="item-eyebrow">01 · Open</span><h3>Goes to the shipping quote page</h3><p>In a browser, by itself.</p></li>
-        <li class="item"><span class="item-eyebrow">02 · Fill in</span><h3>Enters the package details</h3><p>A 10 lb box, 16 × 12 × 10 in, from Dallas, TX to Keene, NH 03431.</p></li>
-        <li class="item"><span class="item-eyebrow">03 · Read</span><h3>Brings back the options</h3><p>Price and delivery date for each service.</p></li>
-        <li class="item"><span class="item-eyebrow">04 · Stop</span><h3>Stops before paying</h3><p>A person decides what happens next.</p></li>
+        <li class="item"><span class="item-eyebrow">01 · Open</span><h3>Goes to AAA's gas price page</h3><p>In a browser, by itself. No login needed.</p></li>
+        <li class="item"><span class="item-eyebrow">02 · Find</span><h3>Finds Texas, then Dallas</h3><p>It has to click through to the right city.</p></li>
+        <li class="item"><span class="item-eyebrow">03 · Read</span><h3>Brings back the numbers and does the math</h3><p>Today, a week ago, a month ago, and what a full tank costs.</p></li>
+        <li class="item"><span class="item-eyebrow">04 · Stop</span><h3>Stops and shows you</h3><p>A person checks the page and decides what to do.</p></li>
       </ul>
       <div class="takeaway">
-        <span class="takeaway-label">✂ The demo prompt · ChatGPT agent mode</span>
-        <pre class="takeaway-pre">Go to the USPS website and get a retail price quote to ship a 10 lb box, 16 x 12 x 10 inches, from Dallas, TX 75234 to Keene, NH 03431, shipping next Monday.
-List each service with its price and expected delivery date.
-Do not buy a label, enter payment details or create an account. Stop and show me the options.</pre>
+        <span class="takeaway-label">✂ First, in a plain chat · web search off</span>
+        <pre class="takeaway-pre">Without searching the web, what is the average price of regular gas in Dallas, TX today? Give me one number.</pre>
+        <button class="takeaway-copy" type="button">Copy</button>
+      </div>
+      <div class="takeaway">
+        <span class="takeaway-label">✂ Then, the demo prompt · ChatGPT agent mode</span>
+        <pre class="takeaway-pre">Go to gasprices.aaa.com, open the Texas page and find the Dallas metro average.
+Give me a table for regular gas: today, a week ago, a month ago, a year ago.
+Then work out what it costs to fill a 15-gallon tank today and a month ago, and show the math.
+Tell me the "price as of" date on the page. Use only numbers from that page. Don't sign in or click any ads. Stop and show me the result.</pre>
         <button class="takeaway-copy" type="button">Copy</button>
       </div>
       <div class="compare" style="margin-top:1.75rem;">
@@ -1883,13 +1889,20 @@ Do not buy a label, enter payment details or create an account. Stop and show me
         <div class="compare-cell">
           <span class="chip" style="border-color:var(--color-brand);color:#5cb98a;">From the website, by the agent</span>
           <p class="mono" style="font-size:1.6rem;margin:1rem 0 .5rem;">$ <span contenteditable="true" class="live">___</span></p>
-          <p style="color:var(--color-muted-foreground);margin:0;">The live price. Check what it includes.</p>
+          <p style="color:var(--color-muted-foreground);margin:0;">Today's number. Open the page on your phone and check it.</p>
         </div>
       </div>
       <aside class="aside">
-        <span class="aside-label">Same box, two numbers · why?</span>
-        <p>Ask the room before answering. A model's memory is months old and it guesses; the website knows today's price, size rules and surcharges. <strong>The agent saves the typing. A person still decides.</strong></p>
+        <span class="aside-label">Same question, two numbers · why?</span>
+        <p>Ask the room before answering. A model's memory is months old, so it guesses; the website is updated daily. <strong>The agent saves the clicking. A person still checks and decides.</strong></p>
       </aside>
+      <details class="answer">
+        <summary>Demo running slow? · the numbers from Dec 11</summary>
+        <ul>
+          <li>Dallas, regular: <strong>$2.975</strong> on Dec 11, $2.911 a week earlier, $3.254 a month earlier, $2.404 a year earlier. Source: <a href="https://gasprices.aaa.com/?state=TX" rel="noopener">AAA Fuel Prices</a>.</li>
+          <li>15-gallon tank: <strong>$44.63</strong> on Dec 11 vs. $48.81 a month earlier, so $4.18 less.</li>
+        </ul>
+      </details>
 
       <h3 class="sub-h">What you can do today, and later</h3>
       <div class="compare">
