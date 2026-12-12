@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { CONTACT_EMAIL, QUOTE_FORM_URL, type Locale } from "@/lib/config";
+import { CONTACT_EMAIL, QUOTE_FORM_URL, SITE_CONFIG, type Locale } from "@/lib/config";
 import type { Dict } from "@/lib/i18n";
 
 const fieldClass =
@@ -9,9 +9,24 @@ const fieldClass =
   "text-(--color-foreground) transition-[border-color,box-shadow] duration-150 " +
   "focus:border-(--color-brand-hover) focus:outline-none focus:ring-2 focus:ring-(--color-brand-hover)/40";
 
+// Same order as `formats` in the dictionaries; the values aimanjack.com's endpoint knows.
+const FORMAT_VALUES = ["workshop_90", "onsite_day", "four_session", "workflow_build", "not_sure"];
+
+/** The page the visitor came from: a path on this site, or another site's address. */
+function cameFrom() {
+  if (!document.referrer) return { path: "", host: "" };
+  const url = new URL(document.referrer);
+  return url.host === location.host ? { path: url.pathname, host: "" } : { path: "", host: url.host };
+}
+
 export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
   const [status, setStatus] = useState<"idle" | "sending" | "error" | "done">("idle");
   const doneRef = useRef<HTMLHeadingElement>(null);
+  const openedAt = useRef(0);
+
+  useEffect(() => {
+    openedAt.current = Date.now();
+  }, []);
 
   useEffect(() => {
     if (status === "done") doneRef.current?.focus();
@@ -21,17 +36,34 @@ export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
     event.preventDefault();
     if (status === "sending") return;
     const data = new FormData(event.currentTarget);
-    data.set("came_from", document.referrer || "direct");
-    data.set("_subject", `Training quote request: ${data.get("company")}`);
+    const { path, host } = cameFrom();
+    // The endpoint has no fields for place and time, so they go at the end of the message.
+    const details = [
+      `Where: ${data.get("location")}`,
+      data.get("timing") && `When: ${data.get("timing")}`,
+      `Sent from: ${SITE_CONFIG.domain}${path}`,
+    ];
+    const body = {
+      ...Object.fromEntries(data),
+      workflows: `${data.get("workflows")}\n\n${details.filter(Boolean).join("\n")}`,
+      consent_request: data.get("consent_request") === "yes",
+      fill_ms: String(Date.now() - openedAt.current),
+      page: path || location.pathname,
+      ft_utm_source: "realagentusecases",
+      ft_utm_medium: "website",
+      ft_ref: host,
+    };
     setStatus("sending");
     try {
       const response = await fetch(QUOTE_FORM_URL, {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: data,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
         signal: AbortSignal.timeout(15000),
       });
-      setStatus(response.ok ? "done" : "error");
+      // Only a receipt means the request was stored.
+      const result = await response.json();
+      setStatus(response.ok && result.receipt_id ? "done" : "error");
     } catch {
       setStatus("error");
     }
@@ -51,15 +83,17 @@ export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
     );
   }
 
-  const select = (name: "format" | "location" | "timing", options: string[], required: boolean) => (
+  const select = (name: "format" | "location" | "timing", options: string[], required: boolean, values = options) => (
     <label className="block text-sm font-medium">
       {t.fields[name]}
       <select name={name} required={required} defaultValue="" className={`${fieldClass} h-12`}>
         <option value="" disabled={required}>
           {t.choose}
         </option>
-        {options.map((option) => (
-          <option key={option}>{option}</option>
+        {options.map((option, i) => (
+          <option key={option} value={values[i]}>
+            {option}
+          </option>
         ))}
       </select>
     </label>
@@ -67,7 +101,10 @@ export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
 
   return (
     <form action={QUOTE_FORM_URL} method="post" onSubmit={handleSubmit} className="grid gap-6 sm:grid-cols-2">
-      <input type="hidden" name="language" value={locale} />
+      <input type="hidden" name="kind" value="quick" />
+      <input type="hidden" name="tool" value="general" />
+      <input type="hidden" name="lang" value={locale} />
+      <input type="hidden" name="form_version" value="intake-2026-12-11" />
       <label className="block text-sm font-medium">
         {t.fields.name}
         <input name="name" required maxLength={100} autoComplete="name" className={`${fieldClass} h-12`} />
@@ -90,24 +127,24 @@ export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
       <label className="block text-sm font-medium">
         {t.fields.people}
         <input
-          name="people"
+          name="attendees"
           type="number"
           required
           min={1}
-          max={5000}
+          max={500}
           inputMode="numeric"
           className={`${fieldClass} h-12`}
         />
       </label>
-      {select("format", t.formats, true)}
+      {select("format", t.formats, true, FORMAT_VALUES)}
       {select("location", t.locations, true)}
       <label className="block text-sm font-medium sm:col-span-2">
         {t.fields.work}
         <textarea
-          name="work"
+          name="workflows"
           required
           rows={5}
-          maxLength={2000}
+          maxLength={1500}
           aria-describedby="work-hint"
           className={`${fieldClass} py-3 leading-relaxed`}
         />
@@ -117,8 +154,19 @@ export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
       </label>
       {select("timing", t.timings, false)}
 
-      {/* Formspree drops anything that fills this in. */}
-      <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+      {/* Left empty by people; the endpoint drops anything that fills it in. */}
+      <input type="text" name="company_url" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+
+      <label className="flex items-start gap-3 text-sm sm:col-span-2">
+        <input
+          type="checkbox"
+          name="consent_request"
+          value="yes"
+          required
+          className="mt-0.5 size-4 shrink-0 accent-(--color-brand-hover)"
+        />
+        {t.consent}
+      </label>
 
       <div className="sm:col-span-2">
         <button
@@ -138,7 +186,15 @@ export function QuoteForm({ locale, t }: { locale: Locale; t: Dict["quote"] }) {
             </>
           )}
         </p>
-        <p className="mt-4 text-sm text-(--color-muted-foreground)">{t.privacy}</p>
+        <p className="mt-4 text-sm text-(--color-muted-foreground)">
+          {t.privacy}{" "}
+          <a
+            href={`https://aimanjack.com${locale === "zh" ? "/zh" : ""}/privacy`}
+            className="underline underline-offset-4"
+          >
+            {t.privacyLink}
+          </a>
+        </p>
       </div>
     </form>
   );

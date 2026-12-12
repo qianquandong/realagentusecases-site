@@ -38,7 +38,9 @@ export interface Dict {
     formats: string[];
     locations: string[];
     timings: string[];
+    consent: string;
     privacy: string;
+    privacyLink: string;
     submit: string;
     sending: string;
     /** Followed by the contact email address. */

@@ -1,6 +1,6 @@
 # CLAUDE.md — realagentusecases-site
 
-Funnel site for **Real Agent Use Cases** (Jack Qian's weekly interview series about AI agents professionals actually run). Single purpose: turn visitors into AI training quote requests through the site's own form (`/en/quote/`, `/zh/quote/`; the logo goes to this site's home, not aimanjack.com). Requests go to Formspree (`QUOTE_FORM_URL` in `lib/config.ts`), which emails Jack. There is no newsletter sign-up anywhere on the site (dropped 2026-12-11). Full SOP: `docs/WORKFLOW.md`.
+Funnel site for **Real Agent Use Cases** (Jack Qian's weekly interview series about AI agents professionals actually run). Single purpose: turn visitors into AI training quote requests through the site's own form (`/en/quote/`, `/zh/quote/`; the logo goes to this site's home, not aimanjack.com). Requests post to aimanjack.com's `/v1/intake` (`QUOTE_FORM_URL` in `lib/config.ts`), which emails jack@aimanjack.com and creates a CRM lead. There is no newsletter sign-up anywhere on the site (dropped 2026-12-11). Full SOP: `docs/WORKFLOW.md`.
 
 ## Commands
 

@@ -21,8 +21,11 @@ export function quoteUrl(locale: Locale): string {
   return `/${locale}/quote/`;
 }
 
-/** Receives quote requests and emails them to Jack (Formspree, free plan: 50 a month). */
-export const QUOTE_FORM_URL = "https://formspree.io/f/xkoypjdo";
+/**
+ * aimanjack.com's quote endpoint: stores the request, emails jack@aimanjack.com and creates a CRM lead.
+ * It accepts this site's origin explicitly (functions/v1/[[route]].js in the aimanjack-site repo).
+ */
+export const QUOTE_FORM_URL = "https://aimanjack.com/v1/intake";
 
 /** Shown when a request can't be sent. */
 export const CONTACT_EMAIL = "jack@aimanjack.com";

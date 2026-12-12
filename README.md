@@ -152,7 +152,7 @@ This site is a **static export** (`output: 'export'` in next.config.ts) plus a s
 - `https://realagentusecases.com/sitemap.xml` lists every page
 - `https://realagentusecases.com/opengraph-image` returns a PNG
 - Hit `/` from a Chinese-locale browser → redirects to `/zh/`; from English → `/en/`
-- Click "Get a quote" → this site's quote form opens. Requests are emailed to Jack by Formspree (`QUOTE_FORM_URL` in `lib/config.ts`, 50 a month on the free plan)
+- Click "Get a quote" → this site's quote form opens. Requests post to aimanjack.com's `/v1/intake` (`QUOTE_FORM_URL` in `lib/config.ts`), which emails jack@aimanjack.com and creates a CRM lead; that endpoint must allow this site's origin
 - Open in iPhone Safari, Android Chrome, desktop Chrome
 
 ### Future deploys
