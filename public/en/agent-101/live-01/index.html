@@ -133,7 +133,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 .warn{font-size:1.5rem;padding:1.5rem 1.9rem;margin-top:3.5rem}
 .rev{grid-template-columns:1fr 1.15fr 1.5fr;gap:3rem;margin-top:2.5rem;align-items:start}.b{font-size:1.3rem;margin-top:.9rem;padding:.8rem 1.2rem}
 .tok{flex-wrap:nowrap;gap:.45rem;margin-top:3rem}.tok span{font-size:2.5rem;padding:.6rem .85rem}#token .big3{margin-top:2.5rem}
-.rankw{grid-template-columns:24rem 1fr}.rank{margin:0}.rank li{grid-template-columns:18rem 1fr 2.5rem;gap:1.25rem;padding:.42rem 0}.rank .nm{font-size:1.35rem}.rank small{display:inline;font-size:1rem;margin-left:.6rem}.rank li .nm{white-space:nowrap}.rank b{font-size:1.5rem}.bar i{height:1.5rem}
+.rankw{grid-template-columns:24rem 1fr}#local-rank .rank li{padding:.8rem 0;grid-template-columns:22rem 1fr 2.5rem}#local-rank small{font-size:1.25rem;color:#fff}.rank .ref{opacity:.6}#local-pc .big3 p{font-size:1.5rem;line-height:1.6}#local-pc .key{margin-top:2.5rem}.rank{margin:0}.rank li{grid-template-columns:18rem 1fr 2.5rem;gap:1.25rem;padding:.42rem 0}.rank .nm{font-size:1.35rem}.rank small{display:inline;font-size:1rem;margin-left:.6rem}.rank li .nm{white-space:nowrap}.rank b{font-size:1.5rem}.bar i{height:1.5rem}
 .duo{grid-template-columns:1fr 1fr;gap:5rem;margin-top:3rem}.trio{grid-template-columns:repeat(3,1fr);gap:3.5rem;margin-top:2.5rem}.duo>div>p,.trio>div>p{font-size:1.35rem;line-height:1.4}.duo h3,.trio h3{font-size:2.4rem}.duo .b.ai{font-size:1.5rem}.duo .then{font-size:1.5rem}.tick li{font-size:1.6rem}.tick svg{width:2rem}
 .n{font-size:1.25rem;padding:.6rem 1rem}.pic{min-height:11.5rem}.st{gap:.5rem}.st .n{padding:.35rem .9rem}.term code{font-size:1.25rem}.loc .pic{min-height:8.5rem;margin:1.25rem 0}
 .flow .fl{min-height:18.5rem}.leg{margin-top:.5rem}.leg .n{font-size:1.1rem}.flow+.leg+.key,.flow~.key{margin-top:1.25rem}#workflow .key{margin-top:1.25rem}#workflow .src{margin-top:.75rem}
@@ -177,7 +177,7 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <section class="slide" id="plan"><div class="in">
 <h2>Today</h2>
 <div class="plan">
-<div><p class="ph"><strong>First: the basics</strong><span>1:30</span></p><ul class="base"><li><a href="#welcome">What AI is like</a></li><li><a href="#index">Which AI is smartest?</a></li><li><a href="#agent">Chatbot or agent?</a></li><li><a href="#token">Tokens and context window</a></li><li><a href="#local">Cloud or local?</a></li><li><a href="#never">What never to paste</a></li><li><a href="#voice">Talk, don't type</a></li><li><a href="#reverse">Give me the prompt for...</a></li></ul></div>
+<div><p class="ph"><strong>First: the basics</strong><span>1:30</span></p><ul class="base"><li><a href="#welcome">What AI is like</a></li><li><a href="#index">Which AI is smartest?</a></li><li><a href="#agent">Chatbot or agent?</a></li><li><a href="#token">Tokens and context window</a></li><li><a href="#local">Cloud or local?</a> <a class="g" href="#local-rank">Local AI ranking</a></li><li><a href="#never">What never to paste</a></li><li><a href="#voice">Talk, don't type</a></li><li><a href="#reverse">Give me the prompt for...</a></li></ul></div>
 <div><p class="ph"><strong>Part 1: Beginner</strong><span>1:50</span></p><ol start="1"><li><a href="#s1">Write emails that sound like you</a><a class="g" href="#skill">Install a skill</a></li><li><a href="#s2">Read long documents and contracts</a></li><li><a href="#s3">Compare two options and decide</a></li><li><a href="#s4">Turn a messy to-do list into a plan</a></li></ol></div>
 <div><p class="ph"><strong>Part 2: Advanced</strong><span>2:55</span></p><ol start="5"><li><a href="#s5">A simple question formula</a></li><li><a href="#s6">Get AI to remember your background</a></li><li><a href="#s7">Turn tasks into reusable templates</a><a class="g" href="#workflow">Code, workflow, agent</a> <a class="g" href="#connect">API, MCP, CLI</a></li><li><a href="#s8">Spot when AI is making things up</a><a class="g" href="#discuss">Discussion</a></li></ol></div>
 </div>
@@ -223,6 +223,19 @@ h1{font-size:6.4rem;line-height:.98}h2{font-size:3.9rem}h3{font-size:1.9rem}
 <div><h3>Cloud</h3><div class="pic"><span class="n w">Your laptop</span><span class="ln"></span><span class="n m">AI on the company's computers</span></div><p>ChatGPT, Claude and Gemini. Stronger, and works on any device. The company gets what you type.</p></div>
 <div><h3>Local</h3><div class="pic"><span class="n w box">Your laptop<span class="n m">AI runs in here</span></span></div><p>Free apps like <a href="https://ollama.com/" rel="noopener">Ollama</a> or <a href="https://lmstudio.ai/" rel="noopener">LM Studio</a>. Works offline, and your words stay with you. Needs a strong computer.</p></div></div>
 <p class="key">If you're just starting, use the cloud.</p>
+</div></section>
+<section class="slide green" id="local-rank"><div class="in two rankw">
+<div class="lead"><h2>Which local AI is best?</h2><p class="key">Free to download. Check how much memory it needs.</p></div>
+<div><ol class="rank"><li class="ref"><span class="nm">Claude Fable 5.2<small>in the cloud</small></span><span class="bar"><i style="width:99.8%"></i></span><b>65</b></li><li><span class="nm">Qwen4 35B<small>needs 22 GB</small></span><span class="bar"><i style="width:38.0%"></i></span><b>25</b></li><li><span class="nm">Inkling 2 Mini<small>needs 18 GB</small></span><span class="bar"><i style="width:30.9%"></i></span><b>20</b></li><li><span class="nm">Muse Glimmer<small>needs 26 GB</small></span><span class="bar"><i style="width:9.7%"></i></span><b>6</b></li><li><span class="nm">LFM3 1.7B<small>needs 1 GB</small></span><span class="bar"><i style="width:9.2%"></i></span><b>6</b></li><li><span class="nm">Gemma 4 E4B<small>needs 6 GB</small></span><span class="bar"><i style="width:7.4%"></i></span><b>5</b></li></ol>
+<p class="src"><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener">Artificial Analysis Intelligence Index</a>, Dec 12. Memory: <a href="https://lmstudio.ai/models" rel="noopener">LM Studio</a></p></div>
+</div></section>
+<section class="slide green" id="local-pc"><div class="in">
+<h2>What your computer needs</h2>
+<ul class="big3"><li><h3>Mac</h3><p>M1 chip or newer<br>macOS 14 or newer<br><strong>16 GB memory</strong></p></li>
+<li><h3>Windows</h3><p>Windows 10 or 11<br>Graphics card with 4 GB<br><strong>16 GB memory</strong></p></li>
+<li><h3>Linux</h3><p>Ubuntu 20.04 or newer<br><strong>16 GB memory</strong></p></li></ul>
+<p class="key">With 8 GB, stick to the small ones. For Qwen4, get 32 GB.</p>
+<p class="src">Source: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio</a>, <a href="https://docs.ollama.com/windows" rel="noopener">Ollama</a></p>
 </div></section>
 <section class="slide green" id="never"><div class="in"><h2>Never paste these</h2><ul class="never"><li><h3>Passwords and login codes</h3></li><li><h3>Social Security, bank, card and ID numbers</h3><p>Type XXXX instead.</p></li><li><h3>Other people's private details</h3><p>Like their health or money.</p></li><li><h3>Confidential work files</h3><p>Unless your company says it's OK.</p></li></ul></div></section>
 <section class="slide" id="how"><div class="in">
