@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1724,6 +1724,86 @@
       "status": "new",
       "addedAt": "2026-12-06",
       "note": "Sunday ideation 2026-12-06. How teams use ChatGPT Projects (shared instructions + files + chats scoped to a workstream) as a lightweight team-adoption on-ramp. Broader sibling of chatgpt-projects-for-sales-teams. Ground in OpenAI's Projects help docs at write time. Slug keeps the 'chatgpt' + 'teams' words for the training-CTA mapping."
+    },
+    {
+      "term": "Gemini in Google Workspace for teams",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. How a team actually puts Gemini to work across Gmail/Docs/Sheets/Slides — side-panel drafting, thread summaries, cross-app 'help me' tasks — behind the review-before-send gate. Linkable primaries: workspace.google.com/blog (Workspace Intelligence; 'less switching, more flow' agentic capabilities, Sep 2026), workspaceupdates.googleblog.com (Gemini in Gmail expansion, Nov 10 2026, on-by-default + admin toggle; English-only at launch, usage-capped). Team-adoption on-ramp sibling of microsoft-copilot-rollout-for-teams and chatgpt-rollout-for-teams; Google side of the big-three. Slug keeps 'teams'; no tool word in the training-CTA map so it falls to the hub — fine. NOT an 'AI training' term."
+    },
+    {
+      "term": "NotebookLM for teams",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. NotebookLM as a grounded, source-cited research assistant teams share (shared team notebooks in NotebookLM Plus via Workspace) — the keep-the-human-checking-citations frame fits this site. Linkable primaries: workspace.google.com/products/notebooklm, blog.google/technology/google-labs/notebooklm-business-tips ('5 ways to use NotebookLM Plus for your business'), workspaceupdates.googleblog.com (NotebookLM Plus for Workspace customers). Pairs with the notebooklm skill angle; clusters with how-to-choose-ai-tools and gemini-in-google-workspace. Everyday-task adoption, not a dev platform."
+    },
+    {
+      "term": "Copilot Cowork for teams",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. Microsoft 365 Copilot's agentic 'Cowork' that plans and finishes multistep work — what it does for an ordinary team and where the review gate goes. Linkable primaries: microsoft.com/microsoft-365/blog (Copilot Cowork GA; 'from conversation to action'), techcommunity.microsoft.com (what's new in Copilot Cowork at Ignite 2026 — Auto, proactive recommendations, business-value analytics). Built with Anthropic; sibling of claude-cowork-for-recurring-work and microsoft-copilot-rollout-for-teams. Slug keeps 'copilot' so the training-CTA maps to the Copilot page. Verify feature list at write time — some roundups listed unverifiable model names; cite only Microsoft's own posts for specifics."
+    },
+    {
+      "term": "how to choose AI tools for your team",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. Decision guide for a manager picking a stack (Copilot vs ChatGPT vs Gemini vs Claude vs point tools) without creating sprawl — criteria: where the work already lives, data/security, review gates, measurable pilot. Groundable in adoption reporting (Gartner scaling survey via techtarget; Zapier AI agents survey on HITL + security barriers) and this site's own role/dept articles. Distinct from ai-tool-sprawl-at-work (problem) — this is the selection method. Clusters with chatgpt-vs-copilot-for-teams, how-to-run-an-ai-pilot-at-work, department-ai-use-cases. NOT 'AI training'."
+    },
+    {
+      "term": "AI use cases for leadership teams",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. Extends the 'AI use cases for X teams' series (marketing/customer-service/IT/operations/HR/finance all published) to the exec/leadership layer: board-prep synthesis, strategy-doc drafting, meeting prep, cross-dept status roll-ups — all human-reviewed. Slug keeps 'leadership' so the training-CTA maps to the leadership page. Clusters with department-ai-use-cases, ai-business-case-for-managers, how-to-measure-ai-adoption-at-work. Ground in real role workload + Issue #001; skip any unsourced ROI number."
+    },
+    {
+      "term": "AI use cases for engineering teams",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. Fills the gap in the 'AI use cases for X teams' series for software/engineering groups beyond pure coding: PR review summaries, incident writeups, on-call runbooks, spec drafting, ticket triage — with the coding-assistant part linking out to ai-coding-agents-for-developers. Groundable in vendor docs (GitHub Copilot, Claude Code) + this site's spec-driven-development piece. Clusters with ai-coding-agents-for-developers, spec-driven-development-ai-agents, department-ai-use-cases."
+    },
+    {
+      "term": "Gemini vs Copilot for work",
+      "intent": "commercial",
+      "funnel": "MOFU",
+      "cluster": "comparison",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. Side-by-side for teams already on Google Workspace vs Microsoft 365 — where each lives, agentic 'do-the-task' modes (Workspace Intelligence vs Copilot Cowork), admin controls, data boundary. Linkable primaries: workspace.google.com/blog + microsoft.com/microsoft-365/blog (both vendors' own agentic-feature posts). Distinct from chatgpt-vs-copilot-for-teams (that's the non-Google pairing). Clusters with that article, gemini-in-google-workspace-for-teams, copilot-cowork-for-teams. Keep it a fit-for-your-stack call, not a winner declaration."
+    },
+    {
+      "term": "best AI meeting notetaker",
+      "intent": "commercial",
+      "funnel": "MOFU",
+      "cluster": "comparison",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-13",
+      "note": "Sunday ideation 2026-12-13. Buyer-intent roundup: Fathom / Otter / Fireflies / Granola / Circleback by fit (individual vs sales-CRM vs bot-free capture), plus the build-your-own angle linking to ai-agent-for-meeting-notes (08-05) and Issue #001. Linkable primary: TechRepublic '6 Best AI Meeting Note Takers for 2026'; cite each tool's own pricing/feature page (pricing changes fast — verify at write time). Note bot-free/consent angle (some clients ask the bot off). Distinct from ai-meeting-notes-for-managers (adoption) and the meeting-notes build article (how-to). Clusters with both."
     }
   ]
 }
