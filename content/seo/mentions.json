@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-15",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1413,6 +1413,18 @@
           "url": null,
           "position": null,
           "note": "Thursday run (publish day). GEO probe = the least-recently-probed prompt (never probed; earliest-added never-probed, addedAt 2026-10-11). Web search (verbatim, standard mode) returned a SERP owned entirely by Microsoft's own properties + one independent explainer, with ZERO realagentusecases.com presence (position null): devblogs.microsoft.com (Introducing Microsoft Agent Framework), learn.microsoft.com/agent-framework (overview + migration guides from Semantic Kernel and AutoGen), techcommunity.microsoft.com, labs.ai.azure.com, atlan.com, infoworld.com (what's next for Semantic Kernel). Not cited — a developer/framework-architecture query (Agent Framework = OSS successor combining AutoGen's agent abstractions + Semantic Kernel's enterprise layer; adds graph workflows, checkpointing, HITL), outside this site's real-professional-desk-build niche; not a gap to chase. On-topic baseline for today's publish is implicit: today's keyword 'AI use cases for finance teams' (team-adoption TOFU) had no matching prompt in prompts.json to probe. Marked this prompt status new -> covered."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "probes": [
+        {
+          "prompt": "怎么用 Claude 搭一个读 Gmail 的 agent？",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Tuesday run (publish day). GEO probe = least-recently-probed prompt (never probed; earliest-added never-probed, addedAt 2026-05-14). Web-searched verbatim (standard mode). SERP owned by third-party how-tos and docs with ZERO realagentusecases.com presence (position null): composio.dev (Gmail MCP + Claude Agent SDK / Claude Code tutorials), developers.google.com/workspace/gmail (configure MCP server), claude.com/docs/connectors/google/gmail, medium.com, agentmail.to, nango.dev, socket.dev (gmail-agent PyPI). Not cited despite this site owning the canonical real build on exactly this query — Issue #001 at /en(/zh)/posts/2026-05-13-gmail-ai-agent/. ZH GEO content gap: the Gmail-agent build has no ZH news-article surface targeting the how-to phrasing, and the posts URL is not ranking for the ZH query. Candidate fix for a future Thursday: a ZH-first news piece grounding the build in official Claude/Gmail connector + MCP docs and linking Issue #001, or strengthen the post's ZH internal-link surface."
         }
       ]
     }
