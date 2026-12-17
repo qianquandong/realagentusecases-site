@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1425,6 +1425,18 @@
           "url": null,
           "position": null,
           "note": "Tuesday run (publish day). GEO probe = least-recently-probed prompt (never probed; earliest-added never-probed, addedAt 2026-05-14). Web-searched verbatim (standard mode). SERP owned by third-party how-tos and docs with ZERO realagentusecases.com presence (position null): composio.dev (Gmail MCP + Claude Agent SDK / Claude Code tutorials), developers.google.com/workspace/gmail (configure MCP server), claude.com/docs/connectors/google/gmail, medium.com, agentmail.to, nango.dev, socket.dev (gmail-agent PyPI). Not cited despite this site owning the canonical real build on exactly this query — Issue #001 at /en(/zh)/posts/2026-05-13-gmail-ai-agent/. ZH GEO content gap: the Gmail-agent build has no ZH news-article surface targeting the how-to phrasing, and the posts URL is not ranking for the ZH query. Candidate fix for a future Thursday: a ZH-first news piece grounding the build in official Claude/Gmail connector + MCP docs and linking Issue #001, or strengthen the post's ZH internal-link surface."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "probes": [
+        {
+          "prompt": "What is an AI Center of Excellence and does my company need one?",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Thursday run (publish day). GEO probe = the prompt paired with today's keyword 'AI center of excellence' (never probed; team-adoption, addedAt 2026-12-06). Web-searched verbatim (standard mode). SERP owned entirely by vendor/analyst CoE explainers with ZERO realagentusecases.com presence (position null): oracle.com (What Is an AI CoE / How to Establish One, multiple regional mirrors + a CIO 'build your AI CoE checklist' PDF), learn.microsoft.com (Cloud Adoption Framework — AI center of excellence), idc.com (organizations seek competitive edge with AI CoEs, Jun 2025), kpmg.com (executive guide to establishing an AI CoE), atlan.com (how to build an AI CoE), mlflow.org (role of AI CoE), cio.com (what successful AI centers of excellence actually do), automationanywhere.com, sqlservercentral.com (build one in 90 days). Not cited. Field = vendor definition pages + consultancy how-tos (several vendor-interested, e.g. Oracle/Microsoft) with no independent do-you-need-one-yet / enable-not-gatekeep / plan-to-shrink-it angle grounded in a real desk build — this site's gap to own. Notably the same SERP independently corroborates the article's own thesis (a CoE that only says 'no' gets routed around within a quarter; start small; most early-stage companies don't need a formal one). Shipped content/news/2026-12-17-ai-center-of-excellence (en+zh), which answers this prompt verbatim in its first FAQ; prompt marked covered, keyword marked used; added to llms.txt; wove an upward link from the champions hub (11-03, en+zh). Health: live fetch of realagentusecases.com/en/ + /sitemap.xml + /llms.txt egress-blocked again (curl 403 CONNECT + WebFetch ENOTFOUND — host outside the sandbox network allowlist), the known recurring per-run denial; origin/main shows deploys still landing via auto-merge (latest 029d858), so treated as proxy/DNS egress, not a site outage; relied on local audit + build gate for verification. cio.com + learn.microsoft.com WebFetch also ENOTFOUND, but WebSearch retrieved + quoted their pages (sources real, linkable, attributed)."
         }
       ]
     }

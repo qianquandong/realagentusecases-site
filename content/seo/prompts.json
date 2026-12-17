@@ -1018,9 +1018,9 @@
       "prompt": "What is an AI Center of Excellence and does my company need one?",
       "cluster": "team-adoption",
       "locale": "en",
-      "status": "new",
+      "status": "covered",
       "addedAt": "2026-12-06",
-      "note": "Sunday ideation 2026-12-06. Pairs with keyword 'AI center of excellence'. Buyers ask whether the CoE structure is worth it; answer with the honest when-you-need-it / when-it-stalls line (Gartner, CIO, Oracle)."
+      "note": "Sunday ideation 2026-12-06. Pairs with keyword 'AI center of excellence'. Buyers ask whether the CoE structure is worth it; answer with the honest when-you-need-it / when-it-stalls line (Gartner, CIO, Oracle). | GEO-probed 2026-12-17 (Thursday publish-day baseline, verbatim standard web search): not cited (position null) — SERP owned by vendor/analyst CoE explainers with ZERO realagentusecases.com presence: oracle.com (What Is an AI CoE), learn.microsoft.com (Cloud Adoption Framework CoE), idc.com (organizations seek competitive edge with AI CoEs), kpmg.com (executive guide), cio.com (what successful AI CoEs actually do), atlan.com, mlflow.org, automationanywhere.com, sqlservercentral.com. The field is vendor definition pages + consultancy how-tos with no independent do-you-need-one-yet / enable-not-gatekeep / plan-to-shrink-it angle grounded in a real desk build, this site's gap to own. Covered 2026-12-17 by content/news/2026-12-17-ai-center-of-excellence (en+zh); the article answers this prompt verbatim in its first FAQ. Re-probe post-index to track lift."
     },
     {
       "prompt": "Can Claude edit my Excel spreadsheets?",
