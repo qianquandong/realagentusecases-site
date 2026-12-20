@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1804,6 +1804,66 @@
       "status": "new",
       "addedAt": "2026-12-13",
       "note": "Sunday ideation 2026-12-13. Buyer-intent roundup: Fathom / Otter / Fireflies / Granola / Circleback by fit (individual vs sales-CRM vs bot-free capture), plus the build-your-own angle linking to ai-agent-for-meeting-notes (08-05) and Issue #001. Linkable primary: TechRepublic '6 Best AI Meeting Note Takers for 2026'; cite each tool's own pricing/feature page (pricing changes fast — verify at write time). Note bot-free/consent angle (some clients ask the bot off). Distinct from ai-meeting-notes-for-managers (adoption) and the meeting-notes build article (how-to). Clusters with both."
+    },
+    {
+      "term": "shadow AI at work",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. The 2026 governance problem one layer below 'AI tool sprawl' (too many sanctioned tools) and distinct from the policy keyword: employees running UNSANCTIONED AI tools and now unsanctioned agents off personal accounts. Honest answer = ban-tends-to-backfire; the fix is visibility + a sanctioned approved-tools path + a data line + a light review gate, not blanket prohibition. Linkable primaries to verify at write time: Google Cloud 'these 4 AI governance tips help counter shadow agents' (cloud.google.com/transform), InformationWeek 'Shadow AI has gone agentic. Are organizations ready?', Okta newsroom 'How C-suite leaders are taming shadow AI' (+ Cloud Security Alliance reprint), Microsoft survey on employees using unsanctioned AI. NO invented percentages — attribute each stat to its named survey. Clusters with workplace-ai-use-policy (11-12), ai-tool-sprawl-at-work, ai-agent-governance-for-enterprises, ai-agent-security-risks (08-25), human-in-the-loop (08-13). Team-adoption, NOT an 'AI training' term."
+    },
+    {
+      "term": "AI agent trends 2027",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. Seasonal year-ahead piece for managers (late-Dec search intent). Frame around what a non-technical team should actually watch, grounded ONLY in primary surveys — McKinsey State of AI 2026 (~40% of >$1B-revenue orgs scaling agents, up from 27%; ~6% high performers unchanged), Gartner (buyers report limited realized value so far), Deloitte State of AI 2026 (only ~20% have a mature agent-governance model), BCG managers survey (agents appearing on org charts). NO invented forecasts or ROI math; every number carries its named source link or gets cut. Honest thesis = 2027 is an operations year (redesign one workflow, measure outcomes, govern access) not a magic-swarm year. Clusters with ai-agent-adoption-statistics, why-ai-adoption-stalls-at-work (11-26), redesigning-workflows-for-ai, department-ai-use-cases (11-17). Team-adoption, NOT an 'AI training' term."
+    },
+    {
+      "term": "AI agents on the org chart",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. The 'agent as teammate' framing managers keep hitting as vendors give agents their own identities. Honest answer = an agent is a scoped tool with an owner and a review gate, not a headcount; put the OWNER on the org chart, not the agent. Linkable primaries at write time: BCG managers survey (share of orgs placing AI agents on corporate org charts), Google Cloud / VentureBeat on Gemini Enterprise coworker agents getting their own Workspace account + directory seat (permissions-scoped, approval gates before send), Microsoft Work Trend Index 'agent boss'. Distinct from (and should link) the existing 'AI coworker' keyword and the 'What is an agent boss' prompt. Clusters with how-to-manage-ai-agents-as-a-manager, ai-agent-supervision-for-teams, ai-agent-identity-access-management (10-01), human-in-the-loop (08-13). Team-adoption, NOT an 'AI training' term."
+    },
+    {
+      "term": "AI use cases for customer success teams",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. Fills the 'AI use cases for X teams' department series gap for Customer Success (retention/QBRs/health-scoring/renewals) — distinct from the customer-service hub (09-14, inbound support/deflection). Start-with-one-measurable-task frame: draft QBR decks, summarize account health from CRM+tickets, flag churn-risk accounts for a human, prep renewal talking points — all human-reviewed; the renewal/save decision stays human. Groundable in Gainsight AI / vendor CS-agent docs + Microsoft Copilot scenario library + Issue #001; skip any unsourced retention-lift number. Slug keeps the plain role word. Clusters with department-ai-use-cases (11-17), ai-agents-for-sales-teams (09-17), ai-agents-for-customer-service (09-14), how-to-measure-ai-adoption-at-work (10-22). Team-adoption, NOT an 'AI training' term."
+    },
+    {
+      "term": "Gemini Enterprise agents",
+      "intent": "commercial",
+      "funnel": "MOFU",
+      "cluster": "tool-stack",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday feed research 2026-12-20. Google's Oct–Dec 2026 push: Gemini Enterprise as a universal enterprise agent + 'minis' for individual employees, multi-model (runs Anthropic + OpenAI models alongside Google's), and coworker agents that hold their own Workspace identity (email/calendar/Drive/directory seat) with Workspace-permission-scoped access and approval gates before sending. What-it-is + where-the-review-gate-goes angle; honest line = it's an agent platform with real guardrails, scope it least-privilege. Linkable primaries at write time: cloud.google.com/blog (Introducing Gemini Enterprise / What's new in Gemini Enterprise / partner-built agents), VentureBeat (minis + Anthropic/OpenAI support; persistent agents get Gmail/Calendar/Drive), CNBC 2026-12-09 (Gemini 'minis' virtual co-workers across Microsoft 365 + Slack). Verify feature list against Google's own posts only; several roundups overstate. Slug: no tool word in the training-CTA map → falls to the training hub (fine). Clusters with gemini-in-google-workspace-for-teams, enterprise-ai-agent-platforms (Agent 365 / Gemini Enterprise / Bedrock AgentCore comparison), ai-agent-identity-access-management (10-01), copilot-cowork-for-teams."
+    },
+    {
+      "term": "persistent AI agents",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "tool-stack",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday feed research 2026-12-20. Emerging 2026 concept distinct from memory-and-context (09-05, within/across a task's window): a persistent agent runs long-running work across sessions with its own durable compute + storage + identity, vs an ephemeral agent spun up per request. Where-does-it-live + what-persists angle; the honest caveat = persistence widens the standing risk surface (long-lived credentials, accumulating access), so least-privilege + audit the standing permissions. Linkable primaries at write time: Google Cloud / VentureBeat on persistent Gemini agents for long-running tasks (own Gmail/Calendar/Drive), Amazon Bedrock AgentCore Runtime (session isolation) + Runtime instances (persistent compute, GA Aug 2026 — ties the existing 'AI agent runtime platforms' prompt), Anthropic/OpenAI long-running agent docs. Clusters with ai-agent-memory-and-context (09-05), ai-agent-identity-access-management (10-01), how-to-deploy-ai-agents-in-production (08-26), ai-agent-observability (08-31)."
     }
   ]
 }

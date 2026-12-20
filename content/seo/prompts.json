@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -1077,6 +1077,46 @@
       "status": "new",
       "addedAt": "2026-12-13",
       "note": "Sunday ideation 2026-12-13. ZH pair for 'how to choose AI tools for your team'; grows the underweight ZH prompt feed (29 zh vs 96 en). 面向经理/团队负责人的选型方法：工作在哪就用哪、数据安全、审核关卡、小范围试点衡量，而非盲目堆工具。"
+    },
+    {
+      "prompt": "Is shadow AI a risk for my team?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. Pairs with the new 'shadow AI at work' keyword; the ban-backfires / give-a-sanctioned-path answer. Ground in Google Cloud shadow-agents governance tips, InformationWeek 'Shadow AI has gone agentic', Okta/CSA; attribute every stat to its named survey, no invented percentages."
+    },
+    {
+      "prompt": "What are the AI agent trends for 2027?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. Pairs with the new 'AI agent trends 2027' keyword; seasonal year-ahead query. Answer = an operations year (redesign one workflow, measure outcomes, govern access), grounded only in primary surveys (McKinsey State of AI 2026, Gartner, Deloitte State of AI 2026, BCG org-chart). No invented forecasts."
+    },
+    {
+      "prompt": "What is a Gemini Enterprise agent and what can it do?",
+      "cluster": "tool-stack",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday feed research 2026-12-20. Pairs with the new 'Gemini Enterprise agents' keyword; what-it-is + where-the-review-gate-goes. Cite Google's own posts for feature claims (cloud.google.com/blog) plus VentureBeat/CNBC 2026-12-09 for the minis + multi-model + own-Workspace-identity details; verify at write time, several roundups overstate."
+    },
+    {
+      "prompt": "员工私自使用 AI 工具或 agent 有什么风险？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. ZH pair for the 'shadow AI at work' keyword; grows the underweight ZH prompt feed. 一刀切禁止往往适得其反——给一条合规可用的工具通道、画好数据红线、加一个轻量审核关卡，比全面封禁更有效；数据以 Google Cloud、InformationWeek、Okta 等具名来源为准，不编造比例。"
+    },
+    {
+      "prompt": "客户成功团队可以用 AI 做哪些事？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-20",
+      "note": "Sunday ideation 2026-12-20. ZH pair for the 'AI use cases for customer success teams' keyword; grows the underweight ZH feed. 从高频可衡量的任务起步：根据 CRM+工单汇总客户健康度、起草 QBR 材料、标记流失风险账户给人工跟进、准备续约要点——写操作与续约/挽留决策保留人工；以 Gainsight/Copilot 场景库 + 真实搭建（Issue #001）为准，不编造留存率数字。"
     }
   ]
 }
