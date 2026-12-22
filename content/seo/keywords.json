@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1811,9 +1811,9 @@
       "funnel": "TOFU",
       "cluster": "team-adoption",
       "locale": "both",
-      "status": "new",
+      "status": "used",
       "addedAt": "2026-12-20",
-      "note": "Sunday ideation 2026-12-20. The 2026 governance problem one layer below 'AI tool sprawl' (too many sanctioned tools) and distinct from the policy keyword: employees running UNSANCTIONED AI tools and now unsanctioned agents off personal accounts. Honest answer = ban-tends-to-backfire; the fix is visibility + a sanctioned approved-tools path + a data line + a light review gate, not blanket prohibition. Linkable primaries to verify at write time: Google Cloud 'these 4 AI governance tips help counter shadow agents' (cloud.google.com/transform), InformationWeek 'Shadow AI has gone agentic. Are organizations ready?', Okta newsroom 'How C-suite leaders are taming shadow AI' (+ Cloud Security Alliance reprint), Microsoft survey on employees using unsanctioned AI. NO invented percentages — attribute each stat to its named survey. Clusters with workplace-ai-use-policy (11-12), ai-tool-sprawl-at-work, ai-agent-governance-for-enterprises, ai-agent-security-risks (08-25), human-in-the-loop (08-13). Team-adoption, NOT an 'AI training' term."
+      "note": "Sunday ideation 2026-12-20. The 2026 governance problem one layer below 'AI tool sprawl' (too many sanctioned tools) and distinct from the policy keyword: employees running UNSANCTIONED AI tools and now unsanctioned agents off personal accounts. Honest answer = ban-tends-to-backfire; the fix is visibility + a sanctioned approved-tools path + a data line + a light review gate, not blanket prohibition. Linkable primaries to verify at write time: Google Cloud 'these 4 AI governance tips help counter shadow agents' (cloud.google.com/transform), InformationWeek 'Shadow AI has gone agentic. Are organizations ready?', Okta newsroom 'How C-suite leaders are taming shadow AI' (+ Cloud Security Alliance reprint), Microsoft survey on employees using unsanctioned AI. NO invented percentages — attribute each stat to its named survey. Clusters with workplace-ai-use-policy (11-12), ai-tool-sprawl-at-work, ai-agent-governance-for-enterprises, ai-agent-security-risks (08-25), human-in-the-loop (08-13). Team-adoption, NOT an 'AI training' term. Used 2026-12-22 → content/news/2026-12-22-shadow-ai-at-work (en+zh), title 'Shadow AI at Work: Risk, or Adoption Signal?'. Angle: risk AND adoption signal (differentiator vs the security-vendor SERP) — ban backfires, fix is contain-the-data + read-the-map + make-the-sanctioned-path-easy. Sources used: Microsoft/LinkedIn 2024 Work Trend Index (75% KW use AI, 78% of AI users BYOAI, 52% reluctant to admit; 31k/31 countries), IBM 'What is shadow AI?', Cyberhaven AI Adoption & Risk Report, Netskope 2026 Cloud & Threat Report (47% personal accounts; company-approved 25%→62%), Deloitte 2026 GenAI Workforce Survey (31% unsanctioned, 46% free consumer tools). Wove inbound link from workplace-ai-use-policy (11-12, en+zh). Added to llms.txt."
     },
     {
       "term": "AI agent trends 2027",

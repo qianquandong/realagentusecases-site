@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-22",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1437,6 +1437,18 @@
           "url": null,
           "position": null,
           "note": "Thursday run (publish day). GEO probe = the prompt paired with today's keyword 'AI center of excellence' (never probed; team-adoption, addedAt 2026-12-06). Web-searched verbatim (standard mode). SERP owned entirely by vendor/analyst CoE explainers with ZERO realagentusecases.com presence (position null): oracle.com (What Is an AI CoE / How to Establish One, multiple regional mirrors + a CIO 'build your AI CoE checklist' PDF), learn.microsoft.com (Cloud Adoption Framework — AI center of excellence), idc.com (organizations seek competitive edge with AI CoEs, Jun 2025), kpmg.com (executive guide to establishing an AI CoE), atlan.com (how to build an AI CoE), mlflow.org (role of AI CoE), cio.com (what successful AI centers of excellence actually do), automationanywhere.com, sqlservercentral.com (build one in 90 days). Not cited. Field = vendor definition pages + consultancy how-tos (several vendor-interested, e.g. Oracle/Microsoft) with no independent do-you-need-one-yet / enable-not-gatekeep / plan-to-shrink-it angle grounded in a real desk build — this site's gap to own. Notably the same SERP independently corroborates the article's own thesis (a CoE that only says 'no' gets routed around within a quarter; start small; most early-stage companies don't need a formal one). Shipped content/news/2026-12-17-ai-center-of-excellence (en+zh), which answers this prompt verbatim in its first FAQ; prompt marked covered, keyword marked used; added to llms.txt; wove an upward link from the champions hub (11-03, en+zh). Health: live fetch of realagentusecases.com/en/ + /sitemap.xml + /llms.txt egress-blocked again (curl 403 CONNECT + WebFetch ENOTFOUND — host outside the sandbox network allowlist), the known recurring per-run denial; origin/main shows deploys still landing via auto-merge (latest 029d858), so treated as proxy/DNS egress, not a site outage; relied on local audit + build gate for verification. cio.com + learn.microsoft.com WebFetch also ENOTFOUND, but WebSearch retrieved + quoted their pages (sources real, linkable, attributed)."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "probes": [
+        {
+          "prompt": "Is shadow AI a risk for my team?",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Tuesday run (publish day). GEO probe = least-recently-probed prompt, chosen never-probed and matched to today's keyword 'shadow AI at work' (team-adoption). Web-searched verbatim (standard mode). SERP owned entirely by security-vendor + analyst explainers with ZERO realagentusecases.com presence (position null): ibm.com (What is shadow AI? / AI blind spot), eset.com (shadow AI security blind spot), proton.me, techtarget.com (Shadow AI: How CISOs can regain control), workday.com (turn shadow AI into your asset), outshift.cisco.com (enterprise AI risk management), freecodecamp.org, cacm.acm.org. Not cited. Field = security/CISO framing (data-exposure, compliance, DLP) with no independent 'risk AND adoption signal / ban-backfires / read-it-as-demand' angle grounded in a real desk build — this site's gap to own, which the shipped article takes. Shipped content/news/2026-12-22-shadow-ai-at-work (en+zh), whose first FAQ answers this prompt verbatim; prompt marked covered, keyword marked used; added to llms.txt; wove inbound link from workplace-ai-use-policy (11-12, en+zh). Sources verified via WebSearch (WebFetch egress-blocked): Microsoft/LinkedIn 2024 Work Trend Index, IBM, Cyberhaven AI Adoption & Risk Report, Netskope 2026 Cloud & Threat Report, Deloitte 2026 GenAI Workforce Survey — all real, linkable, each stat attributed. Health: live fetch of realagentusecases.com/en/ + /sitemap.xml + /llms.txt egress-blocked again (WebFetch ENOTFOUND — host outside the sandbox network allowlist), the known recurring per-run denial; origin/main shows deploys still landing via auto-merge (latest d9d1469), so treated as proxy/DNS egress, not a site outage; relied on local audit + build gate for verification."
         }
       ]
     }
