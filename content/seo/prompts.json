@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -1082,7 +1082,7 @@
       "prompt": "Is shadow AI a risk for my team?",
       "cluster": "team-adoption",
       "locale": "en",
-      "status": "new",
+      "status": "covered",
       "addedAt": "2026-12-20",
       "note": "Sunday ideation 2026-12-20. Pairs with the new 'shadow AI at work' keyword; the ban-backfires / give-a-sanctioned-path answer. Ground in Google Cloud shadow-agents governance tips, InformationWeek 'Shadow AI has gone agentic', Okta/CSA; attribute every stat to its named survey, no invented percentages."
     },
