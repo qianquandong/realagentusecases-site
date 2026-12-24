@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1449,6 +1449,18 @@
           "url": null,
           "position": null,
           "note": "Tuesday run (publish day). GEO probe = least-recently-probed prompt, chosen never-probed and matched to today's keyword 'shadow AI at work' (team-adoption). Web-searched verbatim (standard mode). SERP owned entirely by security-vendor + analyst explainers with ZERO realagentusecases.com presence (position null): ibm.com (What is shadow AI? / AI blind spot), eset.com (shadow AI security blind spot), proton.me, techtarget.com (Shadow AI: How CISOs can regain control), workday.com (turn shadow AI into your asset), outshift.cisco.com (enterprise AI risk management), freecodecamp.org, cacm.acm.org. Not cited. Field = security/CISO framing (data-exposure, compliance, DLP) with no independent 'risk AND adoption signal / ban-backfires / read-it-as-demand' angle grounded in a real desk build — this site's gap to own, which the shipped article takes. Shipped content/news/2026-12-22-shadow-ai-at-work (en+zh), whose first FAQ answers this prompt verbatim; prompt marked covered, keyword marked used; added to llms.txt; wove inbound link from workplace-ai-use-policy (11-12, en+zh). Sources verified via WebSearch (WebFetch egress-blocked): Microsoft/LinkedIn 2024 Work Trend Index, IBM, Cyberhaven AI Adoption & Risk Report, Netskope 2026 Cloud & Threat Report, Deloitte 2026 GenAI Workforce Survey — all real, linkable, each stat attributed. Health: live fetch of realagentusecases.com/en/ + /sitemap.xml + /llms.txt egress-blocked again (WebFetch ENOTFOUND — host outside the sandbox network allowlist), the known recurring per-run denial; origin/main shows deploys still landing via auto-merge (latest d9d1469), so treated as proxy/DNS egress, not a site outage; relied on local audit + build gate for verification."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "probes": [
+        {
+          "prompt": "AI agent 能帮销售团队做什么工作？",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Thursday run (publish day). GEO probe = least-recently-probed prompt (never probed before; ZH, industry cluster, aligned to the department team-use-case series). Web-searched verbatim (standard mode). SERP owned entirely by CRM/LLM vendor product + explainer pages with ZERO realagentusecases.com presence (position null): zoho.com.cn, openai.com (sales solutions), ibm.com (AI for sales), zoom.com, salesforce.com (ai-sales-agent), adoption.microsoft.com, ai-indeed.com, sina.cn. Consistent with prior ZH probes: Chinese-language SERP for AI-agent business queries is dominated by vendor/CRM pages, not independent case studies — GEO gap, not a loss."
         }
       ]
     }

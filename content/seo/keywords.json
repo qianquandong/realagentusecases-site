@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1771,9 +1771,9 @@
       "funnel": "TOFU",
       "cluster": "team-adoption",
       "locale": "both",
-      "status": "new",
+      "status": "used",
       "addedAt": "2026-12-13",
-      "note": "Sunday ideation 2026-12-13. Extends the 'AI use cases for X teams' series (marketing/customer-service/IT/operations/HR/finance all published) to the exec/leadership layer: board-prep synthesis, strategy-doc drafting, meeting prep, cross-dept status roll-ups — all human-reviewed. Slug keeps 'leadership' so the training-CTA maps to the leadership page. Clusters with department-ai-use-cases, ai-business-case-for-managers, how-to-measure-ai-adoption-at-work. Ground in real role workload + Issue #001; skip any unsourced ROI number."
+      "note": "Published 2026-12-24: content/news/2026-12-24-ai-use-cases-for-leadership-teams-{en,zh}.mdx. Closes the department-use-cases exemplar series (marketing/CS/IT/ops/HR/finance). Grounded in Microsoft executive + business-review Copilot scenarios, OpenAI scaling-use-cases guide, Diligent + Deloitte board-AI governance surveys (attributed, with vendor/small-n caveat), and the site own builds; slug keeps leadership for the training-CTA."
     },
     {
       "term": "AI use cases for engineering teams",
