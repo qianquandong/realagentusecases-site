@@ -1,6 +1,6 @@
 {
   "$comment": "GEO prompt feed — the questions working professionals ask ChatGPT / Perplexity / Gemini. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them. cluster: use-case|template|comparison|industry|tool-stack. status: new|covered (covered = a published article targets it). Phase 7 tracks whether the brand is cited for each.",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-27",
   "prompts": [
     {
       "prompt": "What are real examples of AI agents at work?",
@@ -1117,6 +1117,46 @@
       "status": "new",
       "addedAt": "2026-12-20",
       "note": "Sunday ideation 2026-12-20. ZH pair for the 'AI use cases for customer success teams' keyword; grows the underweight ZH feed. 从高频可衡量的任务起步：根据 CRM+工单汇总客户健康度、起草 QBR 材料、标记流失风险账户给人工跟进、准备续约要点——写操作与续约/挽留决策保留人工；以 Gainsight/Copilot 场景库 + 真实搭建（Issue #001）为准，不编造留存率数字。"
+    },
+    {
+      "prompt": "AI agent 出错了谁来负责？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday ideation 2026-12-27. ZH pair for 'AI agent accountability at work'; grows the underweight ZH feed. 核心答案：责任永远在具名的人，而非 agent——按任务风险匹配复核深度，不可逆/对外动作必须保留审批关口。以 Zapier 问责文 + 我们自己 human-in-the-loop 的真实做法为准，不编造数字。"
+    },
+    {
+      "prompt": "怎么知道团队有没有真在用 AI 工具？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday ideation 2026-12-27. ZH pair for 'running an AI adoption survey'; grows ZH feed. 答案框架：先看使用数据（活跃用户/提示数，只是先行信号不等于价值），再配一份简短脉搏调查三角验证；ROI 数字当作方向性估算。以 Microsoft adoption / Viva Insights Copilot 仪表盘 + Forrester 为准。"
+    },
+    {
+      "prompt": "AI agent 可以放进 Microsoft Teams 里用吗？",
+      "cluster": "team-adoption",
+      "locale": "zh",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday ideation 2026-12-27. ZH pair for 'AI agents in Microsoft Teams'; grows ZH feed. 答案：可以——agent 正以队友形式出现在 Teams/Outlook 里；但聊天入口会放大访问范围，最小权限与治理照旧。以 n8n 回顾 + Microsoft 365 Copilot agent dashboard 为准。"
+    },
+    {
+      "prompt": "Who is accountable when an AI agent makes a mistake at work?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday ideation 2026-12-27. EN GEO prompt for 'AI agent accountability at work'. Extraction target: a named human owner stays accountable; match oversight to task risk; keep an approval gate on irreversible/outward actions. Ground in Zapier accountability post + our human-in-the-loop builds; no invented stats."
+    },
+    {
+      "prompt": "How do I know if my team is actually using AI?",
+      "cluster": "team-adoption",
+      "locale": "en",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday ideation 2026-12-27. EN GEO prompt for 'running an AI adoption survey'. Extraction target: track active users/prompts as a leading signal (usage != value, per Microsoft), read the Copilot/Viva dashboard, and pair it with a short pulse survey; treat dollar-ROI as directional (Forrester)."
     }
   ]
 }
