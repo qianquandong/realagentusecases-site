@@ -1,6 +1,6 @@
 {
   "$comment": "SEO keyword feed — a living file. The scheduled Cowork routine ideates entries; scripts/seo/feeds.mjs persists them (dedupe + status + timestamps). intent: informational|commercial|transactional. funnel: TOFU|MOFU|BOFU. cluster: use-case|template|comparison|industry|tool-stack. status: new|used.",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
   "keywords": [
     {
       "term": "AI agent use cases",
@@ -1864,6 +1864,76 @@
       "status": "new",
       "addedAt": "2026-12-20",
       "note": "Sunday feed research 2026-12-20. Emerging 2026 concept distinct from memory-and-context (09-05, within/across a task's window): a persistent agent runs long-running work across sessions with its own durable compute + storage + identity, vs an ephemeral agent spun up per request. Where-does-it-live + what-persists angle; the honest caveat = persistence widens the standing risk surface (long-lived credentials, accumulating access), so least-privilege + audit the standing permissions. Linkable primaries at write time: Google Cloud / VentureBeat on persistent Gemini agents for long-running tasks (own Gmail/Calendar/Drive), Amazon Bedrock AgentCore Runtime (session isolation) + Runtime instances (persistent compute, GA Aug 2026 — ties the existing 'AI agent runtime platforms' prompt), Anthropic/OpenAI long-running agent docs. Clusters with ai-agent-memory-and-context (09-05), ai-agent-identity-access-management (10-01), how-to-deploy-ai-agents-in-production (08-26), ai-agent-observability (08-31)."
+    },
+    {
+      "term": "AI agent accountability at work",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. The 'who owns the output' question, distinct from 'AI agent supervision for teams' (oversight mechanics) — this is about accountability/RACI when an agent acts: a person, not the agent, carries the blame; match review depth to task risk. Linkable primaries: Zapier blog 'You Can Hand AI the Work. You Can't Hand it the Blame.' (Dec 2026, cites their survey where 74% hit at least one negative consequence from low-quality AI output) https://zapier.com/blog/ai-accountability/ ; n8n 'Easy today, costly tomorrow' on deterministic steps for known processes https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/ . Honest frame: keep a named human owner + an approval gate for irreversible/outward actions; this is the same human-in-the-loop lesson as our own builds. Clusters with AI agent supervision for teams, workplace AI use policy (news 11-12), why AI adoption stalls at work."
+    },
+    {
+      "term": "AI agents in Microsoft Teams",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. Agents surfacing as teammates inside Teams/Outlook — a plain where-do-they-live rollout question for non-technical teams, distinct from 'Microsoft Copilot rollout for teams' (licensing/change mgmt). Linkable primaries: n8n partner-ecosystem retrospective noting agents appearing in Teams/Outlook https://blog.n8n.io/partner-ecosystem-2026/ ; Microsoft 365 Copilot centralized agent dashboard + reporting https://techcommunity.microsoft.com/blog/microsoft365copilotblog/new-centralized-agent-dashboard-and-enhanced-reporting/4476162 . Honest caveat: agents in a chat surface widen access scope — governance/least-privilege still applies. Clusters with Copilot Cowork for teams, department AI use cases (news 11-17)."
+    },
+    {
+      "term": "running an AI adoption survey",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. How a manager measures whether a team is actually using AI (and sentiment), distinct from 'AI readiness assessment for teams' (pre-rollout) and from pure license/usage dashboards. Linkable primaries: Microsoft adoption 'measure business impact' (usage != impact; pair active-users/prompts with outcomes) https://adoption.microsoft.com/copilot/measure-business-impact/ ; Microsoft 365 Copilot Dashboard in Viva Insights https://learn.microsoft.com/viva/insights/org-team-insights/copilot-dashboard ; Forrester note that most Copilot customers can't yet quantify hard-dollar ROI https://www.forrester.com/blogs/quantifying-microsoft-copilot-for-microsoft-365-use-just-got-easier . Honest frame: usage counts are a leading signal, not proof of value; triangulate dashboard data with a short pulse survey. Clusters with AI productivity metrics for teams, how to measure AI adoption at work (used), why AI adoption stalls at work (news 11-26)."
+    },
+    {
+      "term": "replacing status meetings with AI",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "cluster": "team-adoption",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. Concrete everyday use case: an agent collects async updates and synthesizes the status report, so the standing meeting shrinks — distinct from 'AI meeting notes for managers' (notes DURING a meeting). Linkable primaries: Anthropic 'Working with AI' research (a construction firm replaced morning check-in calls with an agent that synthesizes responses, reviews prior reports, drafts and sends) https://www.anthropic.com/research/working-with-ai ; Anthropic 2026 State of AI Agents report (data analysis + report generation = top impactful use case, 60%) https://resources.anthropic.com/hubfs/State%20of%20AI%20Agents%20Report.pdf . Also ties our own Issue #001 Gmail agent (async intake). Honest caveat: keep a human read before anything is sent to a customer/exec. Clusters with AI meeting notes for managers (news 12-15), department AI use cases."
+    },
+    {
+      "term": "deterministic workflow vs AI agent",
+      "intent": "commercial",
+      "funnel": "MOFU",
+      "cluster": "comparison",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. Decision guide: when a fixed/deterministic automation beats a free-running agent (known steps, high volume, needs auditability) vs when agent flexibility earns its cost. GEO support already in feed: prompt 'Should I build an AI agent or a workflow?' (new). Linkable primaries: n8n 'Easy today, costly tomorrow' (argues deterministic workflows for team-wide processes with known steps) https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/ ; Make 'What is AI agent orchestration?' https://www.make.com/blog/ai-agent-orchestration ; Anthropic 'Building Effective AI Agents' (workflows vs agents distinction) https://www.anthropic.com/engineering/building-effective-agents . Honest frame: most reliable team automations are workflows with an LLM step, not autonomous agents. Clusters with redesigning workflows for AI, how to run an AI pilot at work (news 11-05)."
+    },
+    {
+      "term": "AI agent build vs buy",
+      "intent": "commercial",
+      "funnel": "MOFU",
+      "cluster": "comparison",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. Build-your-own vs adopt-a-platform decision for a team standing up its first agent — distinct from the workflow-vs-agent question above. Linkable primaries: n8n 'Build vs. Buy: An AI Agent Infrastructure Decision Guide' (Dec 2026) https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/ ; Make 'Best AI agent platforms of 2026: ranked and reviewed' (Dec 2026, groups visual orchestrators / vendor-native builders / dev frameworks) https://www.make.com/blog/best-ai-agent-platforms ; OpenAI 'Identifying and Scaling AI Use Cases' guide https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases . Honest frame: start by buying for a narrow, measurable task; build only when the workflow is proven and buy-options don't fit. Clusters with how to choose AI tools for your team, no-code AI agent workflows."
+    },
+    {
+      "term": "AI agent cost management",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "cluster": "tool-stack",
+      "locale": "both",
+      "status": "new",
+      "addedAt": "2026-12-27",
+      "note": "Sunday feed research 2026-12-27. FinOps-for-agents angle — tracking and controlling ongoing agent spend (tokens/credits/compute), distinct from 'how much does an AI agent cost?' (sticker price) and from 'how to measure AI agent ROI' (value). Linkable primaries: Make orchestration guide citing KPMG Q2 2026 (orchestration of multiple agents doubled to 18% of large US firms, yet only 26% see AI costs in real time) https://www.make.com/blog/ai-agent-orchestration ; GitHub Copilot impact dashboard ROI section (estimates cost from credit consumption + salary inputs; treat as directional) https://github.blog/changelog/2026-08-07-copilot-impact-dashboard-adds-a-return-on-investment-section . Honest caveat: metered agent costs scale with usage; set per-task budgets + alerts before scaling. Clusters with how to measure AI agent ROI (used), AI adoption ROI gap."
     }
   ]
 }
