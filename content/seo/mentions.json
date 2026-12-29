@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1461,6 +1461,18 @@
           "url": null,
           "position": null,
           "note": "Thursday run (publish day). GEO probe = least-recently-probed prompt (never probed before; ZH, industry cluster, aligned to the department team-use-case series). Web-searched verbatim (standard mode). SERP owned entirely by CRM/LLM vendor product + explainer pages with ZERO realagentusecases.com presence (position null): zoho.com.cn, openai.com (sales solutions), ibm.com (AI for sales), zoom.com, salesforce.com (ai-sales-agent), adoption.microsoft.com, ai-indeed.com, sina.cn. Consistent with prior ZH probes: Chinese-language SERP for AI-agent business queries is dominated by vendor/CRM pages, not independent case studies — GEO gap, not a loss."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "probes": [
+        {
+          "prompt": "法务团队有哪些 AI 使用场景？",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Tuesday publish-day run. GEO probe = the never-before-probed, on-topic ZH legal pair for today's keyword ('AI use cases for legal teams', team-adoption TOFU; status new -> used this run). Web search (verbatim, standard mode) returned a SERP owned entirely by vendor/consultancy legal-AI pages with ZERO realagentusecases.com presence (position null): mitratech.com (7 practical legal AI use cases for in-house teams), workspace.google.com (AI for legal: contract review/negotiation, research, meeting notes), microsoft.com Copilot-101 (AI for legal), foley.com (GC AI-ROI discussion: teams already using AI for contract review/due diligence/research/drafting; warns one undetected hallucinated citation can wipe out efficiency gains, keep human review), kpmg.com (AI transforming in-house legal), glean.com (speed legal work without risk; keep lawyer final approval on high-impact decisions), typingmind.com (legal compliance). Not cited — the field is vendor scenario catalogs + consultancy explainers with no real-desk-build / start-with-one-verifiable-task-grounded-in-a-build angle, this site's gap to own. Today's article targets exactly that gap."
         }
       ]
     }
