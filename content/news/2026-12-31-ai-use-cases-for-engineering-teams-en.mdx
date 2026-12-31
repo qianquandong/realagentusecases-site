@@ -1,0 +1,53 @@
+---
+title: "AI Use Cases for Engineering Teams: Where to Start"
+date: "2026-12-31"
+excerpt: "Where an engineering team starts with AI: draft and review code, write PR summaries, draft runbooks and tests — an engineer owns what merges and ships."
+---
+
+AI use cases for an engineering team are the everyday tasks a developer can hand to AI today: draft and refactor code, review a pull request for issues to flag, write the PR summary, draft a runbook or a test, and summarize an incident. AI drafts, reviews, and summarizes; an engineer verifies every output and owns what merges and ships.
+
+Engineering is the one department that has been using AI coding tools the longest, so its starting question is different from the rest of the [department map](/en/news/2026-11-17-department-ai-use-cases/): not "will this help?" but "where do we let it, and where does a human stay the gate?" The honest answer is in the data. Google's [2025 DORA report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report) — built on nearly 5,000 technology professionals — found AI adoption among developers near 90% and most respondents reporting a productivity lift, but it also frames AI as an *amplifier*: it magnifies the strengths of high-performing teams and the dysfunctions of struggling ones, and it still shows a negative relationship with delivery stability. That's the whole starting shape in one sentence: let AI draft and review freely, and keep an engineer on what merges, because the failure mode here isn't an awkward sentence — it's a change that breaks production.
+
+## The everyday tasks to start with
+
+These are the tasks an engineering team can run inside the AI tools it already has — IDE assistants and the review surface in GitHub — not a bespoke platform. Each one below is tied to where the vendor documents it.
+
+- **Draft and refactor code.** The oldest and best-documented use. Anthropic's case study, [How Anthropic teams use Claude Code](https://www.anthropic.com/news/how-anthropic-teams-use-claude-code), reports that its Product Engineering team treats the agent as its "first stop" for any programming task. This is the tool-by-tool subject of our [AI coding agents for developers](/en/news/2026-09-12-ai-coding-agents-for-developers/) guide — start there for the stack.
+- **Review a pull request and write its summary.** GitHub documents [Copilot code review](https://docs.github.com/en/copilot/concepts/agents/code-review) as a reviewer you add alongside humans, and [PR summaries](https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary) that describe the change, the files touched, and what a reviewer should focus on. GitHub's own docs are explicit that this is a tool for authors and reviewers, not a replacement for human review — the summary and the first-pass flags are assistance; a person still approves the merge.
+- **Draft runbooks, docs, and tests.** Anthropic's same case study notes its Security Engineering team has Claude ingest multiple documentation sources to produce markdown runbooks and troubleshooting guides. The pattern generalizes: point the assistant at the code and ask for the first-draft test, the API doc, or the on-call runbook, then an engineer edits for correctness.
+- **Investigate and summarize an incident.** Atlassian's [incident management and AIOps guide](https://www.atlassian.com/collections/service/guides/incident-management-aiops) documents an AI agent that investigates incidents, suggests likely root causes, and drafts the post-incident review from the incident record — the same triage-and-summarize shape IT teams use, applied to on-call. (These are vendor-documented capabilities, not independently benchmarked results.) The judgment on root cause and the fix stays with the responder.
+
+Notice what's shared: the task differs, the shape doesn't. AI does the draft, the review, the summary, the runbook — an engineer keeps the merge, the deploy, and the call on what's actually correct.
+
+## What stays an engineer's job: draft vs. merge-and-ship
+
+For every other department the boundary is *draft vs. decide*. For engineering it's sharper, because code runs: *draft vs. merge-and-ship*. Let AI write, refactor, review, and document freely — and keep an engineer on what gets merged and deployed, with the existing gates (code review, tests, CI) doing exactly the job they already did.
+
+That boundary isn't a house preference — it's what the DORA data points to. The 2025 report describes a "trust paradox" (high usage, guarded trust) and ties AI adoption to higher throughput but continued pressure on stability, with more rework when the surrounding system is weak. [Google's write-up of the report](https://blog.google/technology/developers/dora-report-2025/) draws the practical lesson: the value of AI is unlocked not by the tools alone but by the platform and engineering discipline around them. So the human gate isn't friction to remove — it's the thing that turns a fast draft into a safe ship. This site's general treatment of where to put that gate is [human-in-the-loop](/en/news/2026-08-13-human-in-the-loop-ai-agents/): decide up front which outputs are safe to use as-is and which need a review before they merge. For engineering, "goes to production" is the clean dividing line.
+
+## Turn it into one measurable start
+
+A list of tasks is not a rollout. Pick **one** — usually PR summaries and AI-assisted review (high frequency, low blast radius, since a human still approves the merge) or first-draft tests and docs — and run it like a small [AI pilot](/en/news/2026-11-05-how-to-run-an-ai-pilot-at-work/): set a baseline from how the team works today, give it a few weeks, and decide whether it earned a place. Then [measure whether it's actually used](/en/news/2026-10-22-how-to-measure-ai-adoption-at-work/) — and, for engineering specifically, watch your delivery stability alongside throughput, since that's exactly the trade-off DORA flags. The gap between a license provisioned and a tool used is [why most AI adoption stalls](/en/news/2026-11-26-why-ai-adoption-stalls-at-work/).
+
+For the desk-level version of this draft-and-verify pattern on an ordinary task, see the [Gmail triage agent in Issue #001](/en/posts/2026-05-13-gmail-ai-agent/); for the shape every team's version shares, [AI agents for work](/en/news/2026-08-04-ai-agents-for-work/); and if the vocabulary is new, the [agent basics](/en/agent-101/) primer.
+
+## FAQ
+
+**What AI use cases should an engineering team start with?**
+The everyday, lower-risk ones you can run in the tools you already have: drafting and refactoring code, reviewing a pull request and writing its summary, drafting runbooks, docs, and tests, and investigating and summarizing an incident. GitHub documents Copilot code review and PR summaries as assistance for authors and reviewers; Anthropic's Claude Code case study documents the drafting and runbook uses. The common thread is that AI does the draft, the review, and the summary, and an engineer owns what merges and ships.
+
+**Where should an engineering team start with AI?**
+PR summaries and AI-assisted review, or first-draft tests and docs. Review assistance is high-frequency and low blast radius because a human still approves the merge, and drafting tests and docs is the chore engineers most often skip. Pick one, run it as a short pilot against your current cycle time, and add the next only once the first clearly helps.
+
+**Should AI be allowed to merge or deploy code on its own?**
+No — keep an engineer on what merges and ships. Let AI write, refactor, review, and document freely, but route everything through your existing review, test, and CI gates. The 2025 DORA report ties AI adoption to higher throughput but continued pressure on delivery stability, which is the concrete reason the human gate stays: a fast draft only becomes a safe ship after a person and the pipeline sign off.
+
+**Is this different from just giving everyone Copilot or Claude Code?**
+It's the same tools, used deliberately. "Everyone gets a license" is a procurement event, not adoption — DORA and this site's own [adoption data](/en/news/2026-10-22-how-to-measure-ai-adoption-at-work/) both show usage, not seats, is what moves the needle. Starting with one measurable task and watching stability as well as speed is what turns the license into a result.
+
+**Where do these use cases come from?**
+Vendors' own documentation and primary research — [GitHub's Copilot code review and PR summary docs](https://docs.github.com/en/copilot/concepts/agents/code-review), Anthropic's [How Anthropic teams use Claude Code](https://www.anthropic.com/news/how-anthropic-teams-use-claude-code) case study, and Atlassian's [incident management and AIOps guide](https://www.atlassian.com/collections/service/guides/incident-management-aiops) — bounded by the findings in [Google's 2025 DORA report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), so each starting task is one engineering teams are actually running, not a demo.
+
+---
+
+Every post on this site is one real, documented AI build — the task, the exact setup, and the honest result. Want your team running workflows like this? [Get an AI training quote](/en/quote/).

@@ -1781,9 +1781,9 @@
       "funnel": "TOFU",
       "cluster": "team-adoption",
       "locale": "both",
-      "status": "new",
+      "status": "used",
       "addedAt": "2026-12-13",
-      "note": "Sunday ideation 2026-12-13. Fills the gap in the 'AI use cases for X teams' series for software/engineering groups beyond pure coding: PR review summaries, incident writeups, on-call runbooks, spec drafting, ticket triage — with the coding-assistant part linking out to ai-coding-agents-for-developers. Groundable in vendor docs (GitHub Copilot, Claude Code) + this site's spec-driven-development piece. Clusters with ai-coding-agents-for-developers, spec-driven-development-ai-agents, department-ai-use-cases."
+      "note": "Used 2026-12-31 → content/news/2026-12-31-ai-use-cases-for-engineering-teams (en+zh). The engineering entry in the 'AI use cases for X teams' department series, boundary = draft vs. merge-and-ship (sharper than other depts because code runs). Everyday tasks: draft/refactor code, Copilot code review + PR summaries, draft runbooks/docs/tests, investigate+summarize incidents. Grounded in Google 2025 DORA report (adoption ~90%, amplifier framing, trust paradox, throughput↑ but stability pressure), GitHub Copilot code-review + PR-summary docs (assistance not replacement), Anthropic 'How Anthropic teams use Claude Code' case study (Product Eng first-stop; Security Eng markdown runbooks), Atlassian incident-management/AIOps guide. Links to ai-coding-agents-for-developers (09-12) for the tool stack; inbound Engineering row woven into department-ai-use-cases hub (11-17, en+zh). Slug carries no CTA token → training hub."
     },
     {
       "term": "Gemini vs Copilot for work",

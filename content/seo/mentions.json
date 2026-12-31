@@ -1,6 +1,6 @@
 {
   "$comment": "LLM brand-mention tracking time series. The scheduled Cowork routine appends one snapshot per run: which target prompts surfaced the brand, in which LLMs, with what sentiment.",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-31",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -1473,6 +1473,18 @@
           "url": null,
           "position": null,
           "note": "Tuesday publish-day run. GEO probe = the never-before-probed, on-topic ZH legal pair for today's keyword ('AI use cases for legal teams', team-adoption TOFU; status new -> used this run). Web search (verbatim, standard mode) returned a SERP owned entirely by vendor/consultancy legal-AI pages with ZERO realagentusecases.com presence (position null): mitratech.com (7 practical legal AI use cases for in-house teams), workspace.google.com (AI for legal: contract review/negotiation, research, meeting notes), microsoft.com Copilot-101 (AI for legal), foley.com (GC AI-ROI discussion: teams already using AI for contract review/due diligence/research/drafting; warns one undetected hallucinated citation can wipe out efficiency gains, keep human review), kpmg.com (AI transforming in-house legal), glean.com (speed legal work without risk; keep lawyer final approval on high-impact decisions), typingmind.com (legal compliance). Not cited — the field is vendor scenario catalogs + consultancy explainers with no real-desk-build / start-with-one-verifiable-task-grounded-in-a-build angle, this site's gap to own. Today's article targets exactly that gap."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "probes": [
+        {
+          "prompt": "Can AI summarize my Slack channels?",
+          "cited": false,
+          "url": null,
+          "position": null,
+          "note": "Thursday publish-day run. GEO probe = least-recently-probed prompt (last probed 2026-07-14; EN, use-case, status covered by content/news/2026-07-14-ai-agent-slack-summaries — a standing-win recheck). Web search (verbatim, standard mode) returned a SERP owned entirely by Slack/Salesforce first-party + .edu IT pages with ZERO realagentusecases.com presence (position null): salesforce.com/blog (AI Summarist), slack.com + api.slack.com help ('Guide to AI features in Slack', summarize channel/unread/date-range, daily recap for followed channels, paid add-on), uit.stanford.edu (Slack AI rollout), trailhead.salesforce.com. Not cited — unchanged since the 2026-07 baseline: a product-feature question is owned by the vendor's own help docs; our Slack-summaries article competes on the how-to-build-it-yourself angle, not the native-feature explainer. GEO gap persists for native-capability queries, consistent with prior probes."
         }
       ]
     }

@@ -1,0 +1,53 @@
+---
+title: "工程团队的 AI 用例：从哪开始"
+date: "2026-12-31"
+excerpt: "工程团队现在就能上手的 AI 日常任务：写代码、审 PR、写 PR 摘要、起草 runbook 和测试、汇总故障——由工程师核验，并对合并和上线负责。"
+---
+
+工程团队的 AI 用例，就是一位开发者现在就能交给 AI 的日常任务：写代码和重构，审一个 PR 挑出要标记的问题，写 PR 摘要，起草一份 runbook 或一条测试，以及汇总一次故障。AI 起草、审查、总结；工程师核验每一条输出，并对合并和上线的内容负责。
+
+工程是用 AI 编程工具最久的那个部门，所以它的起步问题和[部门地图](/zh/news/2026-11-17-department-ai-use-cases/)上别的团队不一样：不是「这会不会有帮助」，而是「哪里放手让它干，哪里要让人守住闸门」。诚实的答案在数据里。谷歌的 [2025 DORA 报告](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report)——基于近 5000 名技术从业者——发现开发者的 AI 采用率接近 90%，多数人报告生产力有所提升，但它也把 AI 框定为一台*放大器*：它放大高绩效团队的长处，也放大挣扎团队的失调，而且它与交付稳定性仍是负相关。整个起步形状就是这一句话：让 AI 自由地起草和审查，而工程师守住合并这一关，因为这里的翻车不是一句别扭的话——而是一次把生产环境搞挂的改动。
+
+## 该从哪些日常任务起步
+
+这些任务，工程团队都能在已有的 AI 工具里跑——IDE 助手和 GitHub 的审查界面——不用上专门平台。下面每一条都对应到厂商记录它的地方。
+
+- **写代码和重构。** 最老、记录最充分的用法。Anthropic 的案例研究 [How Anthropic teams use Claude Code](https://www.anthropic.com/news/how-anthropic-teams-use-claude-code) 写道，它的产品工程团队把这个 agent 当作任何编程任务的「第一站」。这是本站[面向开发者的 AI 编程 agent](/zh/news/2026-09-12-ai-coding-agents-for-developers/)指南逐一讲工具的主题——想了解技术栈从那里开始。
+- **审一个 PR 并写它的摘要。** GitHub 把 [Copilot 代码审查](https://docs.github.com/en/copilot/concepts/agents/code-review)记录为一个与真人并列加入的审查者，把 [PR 摘要](https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary)记录为描述改动、涉及文件、以及审查者该关注什么。GitHub 自己的文档明确写这是给作者和审查者的工具，不是替代真人审查——摘要和初筛是辅助，合并仍由人批准。
+- **起草 runbook、文档和测试。** Anthropic 同一份案例研究提到，它的安全工程团队让 Claude 吃进多份文档源，产出 markdown 的 runbook 和排障指南。这个模式可以推广：把助手指向代码，让它出初版测试、API 文档或值班 runbook，再由工程师改对。
+- **排查并汇总一次故障。** Atlassian 的[事件管理与 AIOps 指南](https://www.atlassian.com/collections/service/guides/incident-management-aiops)记录了一个 AI agent：它排查事件、给出可能的根因、并从事件记录里起草事后复盘——和 IT 团队用的那套分诊加汇总是同一形状，只是用到了值班上。（这些是厂商记录的能力，不是独立基准测试结果。）根因的判断和修复方案，仍归响应者。
+
+注意共同点：任务不同，形状不变。AI 干起草、审查、汇总、runbook——工程师守住合并、上线，以及「到底对不对」这个判断。
+
+## 什么仍是工程师的活：起草 vs. 合并上线
+
+对别的每个部门，边界是*起草 vs. 决定*。对工程，边界更锋利，因为代码会跑起来：*起草 vs. 合并上线*。让 AI 自由地写、重构、审查、写文档——而工程师守住合并和部署的内容，让已有的闸门（代码审查、测试、CI）继续干它们本来就在干的活。
+
+这条边界不是本站的偏好——而是 DORA 数据指向的方向。2025 报告描述了一个「信任悖论」（高使用、低信任），并把 AI 采用与更高吞吐联系起来，同时交付稳定性仍承压，当周边系统薄弱时返工更多。[谷歌对报告的解读](https://blog.google/technology/developers/dora-report-2025/)给出实用结论：AI 的价值不是光靠工具解锁的，而是靠围绕它的平台和工程纪律。所以这个人的闸门不是要消除的摩擦——它正是把一份快速初稿变成一次安全上线的那个东西。本站对这个闸门放哪的通用处理是[人在回路](/zh/news/2026-08-13-human-in-the-loop-ai-agents/)：事先定好哪些输出可以原样用、哪些要先审再合。对工程，「会进生产环境」就是那条干净的分界线。
+
+## 把它变成一个可衡量的起点
+
+一张任务清单不是一次落地。挑**一个**——通常是 PR 摘要和 AI 辅助审查（高频、爆炸半径小，因为合并仍由人批准），或初版测试和文档——然后像一次小型 [AI 试点](/zh/news/2026-11-05-how-to-run-an-ai-pilot-at-work/)那样跑：从团队今天怎么干定一个基线，给它几周，再决定它值不值得留下。然后[衡量它到底有没有被用](/zh/news/2026-10-22-how-to-measure-ai-adoption-at-work/)——而且对工程来说，要把交付稳定性和吞吐一起盯着，因为那正是 DORA 点出的那个取舍。发了许可证却没人用，这中间的落差就是[大多数 AI 落地卡壳的原因](/zh/news/2026-11-26-why-ai-adoption-stalls-at-work/)。
+
+这套「起草再核验」的模式在一个普通任务上的桌面级版本，见[第 001 期的 Gmail 分诊 agent](/zh/posts/2026-05-13-gmail-ai-agent/)；每个团队的版本共有的形状，见 [AI agents 用于工作](/zh/news/2026-08-04-ai-agents-for-work/)；如果这套词还陌生，看 [agent 基础](/zh/agent-101/)入门。
+
+## FAQ
+
+**工程团队该从哪些 AI 用例起步？**
+从已有工具里就能跑的、风险较低的那几个：写代码和重构，审一个 PR 并写它的摘要，起草 runbook、文档和测试，以及排查并汇总一次故障。GitHub 把 Copilot 代码审查和 PR 摘要记录为给作者和审查者的辅助；Anthropic 的 Claude Code 案例研究记录了起草和 runbook 的用法。共同点是 AI 干起草、审查、汇总，工程师对合并和上线的内容负责。
+
+**工程团队该从哪开始上 AI？**
+PR 摘要和 AI 辅助审查，或初版测试和文档。审查辅助高频且爆炸半径小，因为合并仍由人批准；起草测试和文档又是工程师最常省掉的那摊活。挑一个，拿当前的周期时间做基线跑个短试点，等第一个明显见效，再加下一个。
+
+**该让 AI 自己合并或部署代码吗？**
+不该——合并和上线的内容让工程师守着。让 AI 自由地写、重构、审查、写文档，但把一切都走你已有的审查、测试、CI 闸门。2025 DORA 报告把 AI 采用与更高吞吐联系起来，但交付稳定性仍承压，这正是人的闸门要留下的具体理由：一份快速初稿，只有在人和流水线签过字之后，才变成一次安全上线。
+
+**这跟直接给每个人发 Copilot 或 Claude Code 有什么不同？**
+是同一批工具，只是用得更有章法。「人人一个许可证」是一次采购事件，不是落地——DORA 和本站自己的[落地数据](/zh/news/2026-10-22-how-to-measure-ai-adoption-at-work/)都显示，推动指标的是使用，不是席位。从一个可衡量的任务起步、并把稳定性和速度一起盯着，才是把许可证变成结果的那一步。
+
+**这些用例是哪来的？**
+取自厂商自己的文档和一手研究——[GitHub 的 Copilot 代码审查和 PR 摘要文档](https://docs.github.com/en/copilot/concepts/agents/code-review)、Anthropic 的 [How Anthropic teams use Claude Code](https://www.anthropic.com/news/how-anthropic-teams-use-claude-code) 案例研究、以及 Atlassian 的[事件管理与 AIOps 指南](https://www.atlassian.com/collections/service/guides/incident-management-aiops)——并以[谷歌的 2025 DORA 报告](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report)的发现划定边界，所以每个起步任务都是工程团队真的在跑的，不是演示。
+
+---
+
+本站每一篇都是一个真实、有记录的 AI 搭建——任务、确切配置、诚实的结果。想让你的团队也跑起这样的工作流？[获取 AI 培训报价](/zh/quote/)。
