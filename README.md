@@ -1,7 +1,7 @@
 # Real Agent Use Cases
 
 The funnel site for **Real Agent Use Cases** — Jack Qian's weekly interview series with working professionals about how they actually use AI agents.
-**Single purpose of this site:** turn visitors into AI training quote requests on aimanjack.com. No newsletter sign-up.
+The site helps readers explore [AI Man Jack’s training for teams](https://aimanjack.com/ai-training/) and request a quote. No newsletter sign-up.
 
 If you're reading this, this is *not* the podcast / video — it's the doormat.
 
